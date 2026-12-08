@@ -4,8 +4,8 @@
     "id": "2026-12-08-aksam",
     "date": "2026-12-08",
     "slot": "aksam",
-    "generatedAt": "2026-12-08T21:30:00+03:00",
-    "publishedAt": "2026-12-08T21:30:00+03:00"
+    "generatedAt": "2026-12-08T21:55:00+03:00",
+    "publishedAt": "2026-12-08T21:55:00+03:00"
   },
   "regions": [
     {
@@ -18,34 +18,41 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Bartın Amasra'da maden ocağında patlama: 1 işçi hayatını kaybetti.",
+              "text": "Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı; ölü ve yaralılar var.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-2997066"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-43406875"
+                }
+              ],
+              "time": "18:33"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "tr-gundem-1",
+              "text": "Kar nedeniyle bazı illerde eğitime ara verildi.",
               "unverified": false,
               "sources": [
                 {
                   "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/bartinda-ozel-maden-ocaginda-parlama-sonucu-gocuk-meydana-geldi/4150928"
+                  "url": "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-nedeniyle-egitime-ara-verildi/4152219"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/bartinda-maden-ocagindaki-patlamada-aci-haber-bir-isci-yasamini-yitirdi-1754507"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/live-istanbulda-kar-yagisinda-son-durum-kar-kalinligi-30-santimetreyi-asti-bircok-ilde-okullar-tatil-edildi-istanbulda-kar-nedeniyle-43405742"
                 }
               ],
-              "time": "11:59"
-            },
-            {
-              "id": "tr-son-dakika-2",
-              "text": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/bekir-bozdag-hayatini-kaybetti-1754429"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-3933157"
-                }
-              ]
+              "time": "19:37"
             }
           ]
         },
@@ -55,6 +62,38 @@
           "items": [
             {
               "id": "tr-politika-1",
+              "text": "Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu/4152195"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu-1754564"
+                }
+              ],
+              "time": "19:25"
+            },
+            {
+              "id": "tr-politika-2",
+              "text": "Fidan, Bağdat ve Erbil yönetimlerine diyalog mesajını taşıdı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bagdat-ve-erbil-yonetimlerine-diyalog-mesajini-tasidi/4152076"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/disisleri-bakani-fidan-bagdat-ve-erbil-yonetimlerine-diyalog-mesajini-tasidi-1754569"
+                }
+              ],
+              "time": "18:01"
+            },
+            {
+              "id": "tr-politika-3",
               "text": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile telefonda görüştü.",
               "unverified": false,
               "sources": [
@@ -66,22 +105,8 @@
                   "title": "NTV",
                   "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-sara-ile-telefonda-gorustu-1754560"
                 }
-              ]
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu-1754564"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/son-dakika-bakan-fidan-abd-li-mevkidasi-ile-gorustu-3933350"
-                }
-              ]
+              ],
+              "time": "18:00"
             }
           ]
         },
@@ -91,18 +116,19 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "Galatasaray bu akşam 23.00'te AEK Atina deplasmanında (TRT 1).",
+              "text": "Beşiktaş'ta Agbadou'nun sağ ayak bileğinde kırık tespit edildi.",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-devler-liginde-aek-deplasmaninda-macin-heyecani-canli-sohbet-ile-mislide-43405993"
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/spor/besiktasta-agbadounun-sag-ayak-bileginde-kirik-tespit-edildi/4151791"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/bilgi/foto/galatasaray-sampiyonlar-ligi-maci-yayin-bilgileri-aek-galatasaray-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-3933218"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/besiktasta-agbadou-soku-evinde-gecirdigi-kaza-sonucu-ayak-bileginde-kirik-tespit-edildi-43406295"
                 }
-              ]
+              ],
+              "time": "14:28"
             }
           ]
         },
@@ -112,33 +138,7 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "BIST 100 günü yüzde 0,25 düşüşle kapattı.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134"
-                }
-              ]
-            },
-            {
-              "id": "tr-ekonomi-2",
-              "text": "Asgari ücret için ilk toplantı yarın.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-p386084"
-                },
-                {
-                  "title": "Hürriyet Bigpara",
-                  "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/asgari-ucret-maratonu-basliyor_ID102298314/"
-                }
-              ]
-            },
-            {
-              "id": "tr-ekonomi-3",
-              "text": "THY 11 ayda 88,7 milyon yolcu taşıdı.",
+              "text": "THY'nin taşıdığı yolcu sayısı 11 ayda 88,7 milyona ulaştı.",
               "unverified": false,
               "sources": [
                 {
@@ -149,7 +149,8 @@
                   "title": "DHA",
                   "url": "https://www.dha.com.tr/ekonomi/thy-11-ayda-88-7-milyon-yolcuya-hizmet-verdi-2997036"
                 }
-              ]
+              ],
+              "time": "20:33"
             }
           ]
         }
@@ -160,74 +161,24 @@
       "title": "Dünya",
       "sections": [
         {
-          "id": "son-dakika",
-          "title": "Son dakika",
-          "items": [
-            {
-              "id": "dn-son-dakika-1",
-              "text": "Pakistan, Afganistan'ın Nimruz vilayetine hava saldırısı düzenledi.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/"
-                }
-              ]
-            },
-            {
-              "id": "dn-son-dakika-2",
-              "text": "Almanya'da aşırı sağcı AfD ilk kez bir eyalette başbakanlığı kazandı.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "France 24",
-                  "url": "https://www.france24.com/en/"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/just-in"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
             {
-              "id": "dn-gundem-1",
-              "text": "Suriye'de Esad rejiminin devrilmesinin ikinci yılı kutlandı.",
+              "id": "dunya-gundem-1",
+              "text": "ABD'de Nvidia çipli sunucuları Çin'e yasa dışı aktarmaktan suçlama yapıldı.",
               "unverified": false,
               "sources": [
                 {
-                  "title": "France 24",
-                  "url": "https://www.france24.com/en/"
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdde-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-cine-aktarmakla-suclandi/4152303"
                 },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/foto/esad-rejiminin-devrilmesinin-ikinci-yili-3933151"
-                }
-              ]
-            },
-            {
-              "id": "dn-gundem-2",
-              "text": "İngiltere'de 16 yaş altına sosyal medya yasağı Mayıs 2027'de başlayacak.",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/"
-                },
-                {
-                  "title": "France 24",
-                  "url": "https://www.france24.com/en/"
+                  "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
                 }
-              ]
+              ],
+              "time": "21:04"
             }
           ]
         },
@@ -236,60 +187,28 @@
           "title": "Politika",
           "items": [
             {
-              "id": "dn-politika-1",
-              "text": "Trump, hükümet kapanırsa yurt dışından asker çekeceği uyarısını yaptı.",
+              "id": "dunya-politika-1",
+              "text": "Almanya'da AfD'li Siegmund, Saksonya-Anhalt eyaletinin başbakanı seçildi.",
               "unverified": false,
               "sources": [
                 {
                   "title": "Anadolu Ajansı",
-                  "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+                  "url": "https://www.aa.com.tr/tr/dunya/almanya-da-afd-li-siyasetci-siegmund-saksonya-anhalt-eyaletinin-basbakani-secildi/4151849"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/just-in"
-                }
-              ]
-            },
-            {
-              "id": "dn-politika-2",
-              "text": "Avrupa ülkeleri Ukrayna'da sivil savunma için 100 milyon euro sözü verdi.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "France 24",
-                  "url": "https://www.france24.com/en/"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/ulrich-siegmund-kazandi-almanyada-asiri-sag-ilk-kez-bir-eyalette-iktidara-geldi-43406578"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/just-in"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii"
                 }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "ekonomi",
-          "title": "Ekonomi",
-          "items": [
-            {
-              "id": "dn-ekonomi-1",
-              "text": "ABD Merkez Bankası faiz kararını yarın 22.00'de açıklayacak.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/bilgi/foto/fed-faiz-karari-aralik-2026-amerikan-merkez-bankasi-fed-toplantisi-ne-zaman-fed-faiz-karari-saat-kacta-aciklanacak-faiz-beklentisi-ne-yonde-3933246"
-                },
-                {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/abdnin-surpriz-istihdam-verilerinin-ardindan-dikkatler-fedin-faiz-kararina-cevrildi/4148653"
-                }
-              ]
+              ],
+              "time": "15:06"
             }
           ]
         }
       ]
     }
-  ],
-  "corrections": []
+  ]
 }

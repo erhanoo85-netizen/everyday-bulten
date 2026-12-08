@@ -13,6 +13,15 @@ Sürümler: sabah (08:00) ve akşam (20:00), Türkiye saati. Bu depoda yalnızca
 5. `python dogrula.py docs/<slot>.json` çalıştır. "Geçti" demeden yayınlama.
 6. Değişikliği ana dala gönder. Başaramazsan hiçbir şeyi zorlama, nedenini bildir.
 
+## Kapsam (yayından önce kontrol et)
+- Önce depodaki mevcut docs/sabah.json ve docs/aksam.json dosyalarını oku. Son 24 saatin ölüm, büyük kaza, afet ve ülke çapında önemli haberleri önceki sürümde geçmiş olsa da yeni sürümde kalsın (yeniden doğrulayarak, varsa güncel bilgiyle).
+- Seçmeden önce kaynakların son dakika ve manşet sayfalarını tara; yalnızca RSS akışıyla yetinme.
+- Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi ve en az 6 madde hedefle.
+- Hedefe ulaşmak için doğrulama kuralları gevşetilmez. Ulaşamazsan eksik yayınla ve raporda nedenini yaz.
+
+## Kaynak bağımsızlığı
+- Ajans metnini veya başlığını aynen yayınlayan site ikinci kaynak sayılmaz (ör. DHA haberinin Hürriyet'teki kopyası). AA/DHA'nın aktardığı resmî açıklama veya veri tek başına yeterlidir; bu durumda kaynak olarak ajansı göster.
+
 ## Yayın kuralları
 - Her maddeye `time` alanı ekle ("SS:DD", Türkiye saati): kaynak sayfasında görünen yayın saati. Sayfada saat yoksa alanı hiç koyma; saat tahmin etme.
 - Her haberi doğru kategoriye koy; widget ve uygulama başlıkları kategoriye göre gruplar. Kategori içinde en yeni haber üstte.

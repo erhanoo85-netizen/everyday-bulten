@@ -1,5 +1,6 @@
 """Yayından önce bülteni denetler. Kullanım: python dogrula.py docs/aksam.json"""
 import json
+import re
 import sys
 from urllib.parse import urlparse
 
@@ -38,6 +39,9 @@ def denetle(b):
                     hata.append(f"{ad}: metin boş veya {EN_UZUN} karakterden uzun")
                 if m.get("unverified"):
                     hata.append(f"{ad}: doğrulanmamış haber yayınlanmaz")
+                saat = m.get("time")
+                if saat is not None and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(saat)):
+                    hata.append(f"{ad}: time SS:DD biçiminde olmalı")
                 if not m.get("sources"):
                     hata.append(f"{ad}: kaynak yok")
                 for k in m.get("sources", []):

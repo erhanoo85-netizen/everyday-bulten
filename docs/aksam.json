@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "id": "2026-12-08-aksam",
+    "date": "2026-12-08",
+    "slot": "aksam",
+    "generatedAt": "2026-12-08T21:30:00+03:00",
+    "publishedAt": "2026-12-08T21:30:00+03:00"
+  },
+  "regions": [
+    {
+      "id": "turkiye",
+      "title": "Türkiye",
+      "sections": [
+        {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "tr-son-dakika-1",
+              "text": "Bartın Amasra'da maden ocağında patlama: 1 işçi hayatını kaybetti.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/gundem/bartinda-ozel-maden-ocaginda-parlama-sonucu-gocuk-meydana-geldi/4150928"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/bartinda-maden-ocagindaki-patlamada-aci-haber-bir-isci-yasamini-yitirdi-1754507"
+                }
+              ]
+            },
+            {
+              "id": "tr-son-dakika-2",
+              "text": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/bekir-bozdag-hayatini-kaybetti-1754429"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-3933157"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "tr-politika-1",
+              "text": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile telefonda görüştü.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-suriye-cumhurbaskani-sara-ile-telefonda-gorustu/4152072"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-sara-ile-telefonda-gorustu-1754560"
+                }
+              ]
+            },
+            {
+              "id": "tr-politika-2",
+              "text": "Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu-1754564"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/son-dakika-bakan-fidan-abd-li-mevkidasi-ile-gorustu-3933350"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "tr-spor-1",
+              "text": "Galatasaray bu akşam 23.00'te AEK Atina deplasmanında (TRT 1).",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-devler-liginde-aek-deplasmaninda-macin-heyecani-canli-sohbet-ile-mislide-43405993"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/bilgi/foto/galatasaray-sampiyonlar-ligi-maci-yayin-bilgileri-aek-galatasaray-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-3933218"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "tr-ekonomi-1",
+              "text": "BIST 100 günü yüzde 0,25 düşüşle kapattı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134"
+                }
+              ]
+            },
+            {
+              "id": "tr-ekonomi-2",
+              "text": "Asgari ücret için ilk toplantı yarın.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-p386084"
+                },
+                {
+                  "title": "Hürriyet Bigpara",
+                  "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/asgari-ucret-maratonu-basliyor_ID102298314/"
+                }
+              ]
+            },
+            {
+              "id": "tr-ekonomi-3",
+              "text": "THY 11 ayda 88,7 milyon yolcu taşıdı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-7-milyona-ulasti/4152267"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/ekonomi/thy-11-ayda-88-7-milyon-yolcuya-hizmet-verdi-2997036"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "sections": [
+        {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "dn-son-dakika-1",
+              "text": "Pakistan, Afganistan'ın Nimruz vilayetine hava saldırısı düzenledi.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/"
+                }
+              ]
+            },
+            {
+              "id": "dn-son-dakika-2",
+              "text": "Almanya'da aşırı sağcı AfD ilk kez bir eyalette başbakanlığı kazandı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/just-in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "dn-gundem-1",
+              "text": "Suriye'de Esad rejiminin devrilmesinin ikinci yılı kutlandı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/foto/esad-rejiminin-devrilmesinin-ikinci-yili-3933151"
+                }
+              ]
+            },
+            {
+              "id": "dn-gundem-2",
+              "text": "İngiltere'de 16 yaş altına sosyal medya yasağı Mayıs 2027'de başlayacak.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/"
+                },
+                {
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "dn-politika-1",
+              "text": "Trump, hükümet kapanırsa yurt dışından asker çekeceği uyarısını yaptı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/just-in"
+                }
+              ]
+            },
+            {
+              "id": "dn-politika-2",
+              "text": "Avrupa ülkeleri Ukrayna'da sivil savunma için 100 milyon euro sözü verdi.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/just-in"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "dn-ekonomi-1",
+              "text": "ABD Merkez Bankası faiz kararını yarın 22.00'de açıklayacak.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/bilgi/foto/fed-faiz-karari-aralik-2026-amerikan-merkez-bankasi-fed-toplantisi-ne-zaman-fed-faiz-karari-saat-kacta-aciklanacak-faiz-beklentisi-ne-yonde-3933246"
+                },
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/abdnin-surpriz-istihdam-verilerinin-ardindan-dikkatler-fedin-faiz-kararina-cevrildi/4148653"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "corrections": []
+}

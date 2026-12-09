@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-08-aksam",
-    "date": "2026-12-08",
+    "id": "2026-12-09-aksam",
+    "date": "2026-12-09",
     "slot": "aksam",
-    "generatedAt": "2026-12-08T21:55:00+03:00",
-    "publishedAt": "2026-12-08T21:55:00+03:00"
+    "generatedAt": "2026-12-09T20:25:00+03:00",
+    "publishedAt": "2026-12-09T20:25:00+03:00"
   },
   "regions": [
     {
@@ -18,41 +18,35 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı; ölü ve yaralılar var.",
+              "text": "Bartın Amasra'daki maden faciasında ölü sayısı 2'ye yükseldi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-2997066"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-maden-ocagindaki-faciada-bir-aci-haber-daha-3933665"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-43406875"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/bartin-da-maden-ocagindaki-parlamada-olu-sayisi-2-ye-yukseldi-p388211"
                 }
               ],
-              "time": "18:33"
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
+              "time": "17:21"
+            },
             {
-              "id": "tr-gundem-1",
-              "text": "Kar nedeniyle bazı illerde eğitime ara verildi.",
+              "id": "tr-son-dakika-2",
+              "text": "Bayrampaşa'da 5 katlı binada kısmi çökme; 35 kişi tahliye edildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-nedeniyle-egitime-ara-verildi/4152219"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/istanbulda-5-katli-binada-kismi-cokme-mahsur-kalanlar-var-p388194"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/live-istanbulda-kar-yagisinda-son-durum-kar-kalinligi-30-santimetreyi-asti-bircok-ilde-okullar-tatil-edildi-istanbulda-kar-nedeniyle-43405742"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/bayrampasa-da-5-katli-binada-kismi-cokme-meydana-geldi-3933686"
                 }
               ],
-              "time": "19:37"
+              "time": "16:46"
             }
           ]
         },
@@ -62,73 +56,47 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü.",
+              "text": "Milli Savunma Bakanı Güler, Suudi mevkidaşı Prens Halid ile telefonda görüştü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu/4152195"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu-1754564"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/msb-milli-savunma-bakani-guler-suudi-arabistan-savunma-bakani-el-suud-ile-gorustu-2997820"
                 }
               ],
-              "time": "19:25"
+              "time": "20:08"
             },
             {
               "id": "tr-politika-2",
-              "text": "Fidan, Bağdat ve Erbil yönetimlerine diyalog mesajını taşıdı.",
+              "text": "Erdoğan, Gagavuzya'da seçimi kazanan Stoyanoglo'yu tebrik etti",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bagdat-ve-erbil-yonetimlerine-diyalog-mesajini-tasidi/4152076"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-gagauzda-baskanlik-secimini-kazanan-stoyanogloyu-kutladi-43408225"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/disisleri-bakani-fidan-bagdat-ve-erbil-yonetimlerine-diyalog-mesajini-tasidi-1754569"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-dan-stoyanoglo-ya-tebrik-3933687"
                 }
               ],
-              "time": "18:01"
+              "time": "19:09"
             },
             {
               "id": "tr-politika-3",
-              "text": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile telefonda görüştü.",
+              "text": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-suriye-cumhurbaskani-sara-ile-telefonda-gorustu/4152072"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-sara-ile-telefonda-gorustu-1754560"
-                }
-              ],
-              "time": "18:00"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "tr-spor-1",
-              "text": "Beşiktaş'ta Agbadou'nun sağ ayak bileğinde kırık tespit edildi.",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/spor/besiktasta-agbadounun-sag-ayak-bileginde-kirik-tespit-edildi/4151791"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/aym-baskani-belli-oldu-p388052"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/besiktasta-agbadou-soku-evinde-gecirdigi-kaza-sonucu-ayak-bileginde-kirik-tespit-edildi-43406295"
+                  "url": "https://www.hurriyet.com.tr/bilgi/galeri/muhterem-ince-kimdir-kac-yasinda-nereli-yeni-anayasa-mahkemesi-baskani-muhterem-incenin-hayati-biyografisi-ve-gorevleri-43407692"
                 }
               ],
-              "time": "14:28"
+              "time": "10:21"
             }
           ]
         },
@@ -138,19 +106,19 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "THY'nin taşıdığı yolcu sayısı 11 ayda 88,7 milyona ulaştı.",
+              "text": "Asgari Ücret Tespit Komisyonu toplandı; ikinci toplantı 15 Aralık'ta",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-7-milyona-ulasti/4152267"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-toplandi-2997320"
                 },
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/ekonomi/thy-11-ayda-88-7-milyon-yolcuya-hizmet-verdi-2997036"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/son-dakika-asgari-ucrette-2-toplantinin-tarihi-aciklandi-3933567"
                 }
               ],
-              "time": "20:33"
+              "time": "10:31"
             }
           ]
         }
@@ -161,24 +129,46 @@
       "title": "Dünya",
       "sections": [
         {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "dn-son-dakika-1",
+              "text": "Husilerin Riyad'daki Kingdom Centre kulesine saldırısında 13 kişi yaralandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/suudi-arabistanin-baskenti-riyadda-kuleye-saldiri-13-yarali-2997267"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+                }
+              ],
+              "time": "09:59"
+            }
+          ]
+        },
+        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
             {
-              "id": "dunya-gundem-1",
-              "text": "ABD'de Nvidia çipli sunucuları Çin'e yasa dışı aktarmaktan suçlama yapıldı.",
+              "id": "dn-gundem-1",
+              "text": "Batman ve Daredevil'ın yazarı Frank Miller 69 yaşında öldü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdde-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-cine-aktarmakla-suclandi/4152303"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/batman-ve-daredevilin-yazarlarindan-frank-miller-hayatini-kaybetti-1754638"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
+                  "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69"
                 }
               ],
-              "time": "21:04"
+              "time": "09:41"
             }
           ]
         },
@@ -187,24 +177,40 @@
           "title": "Politika",
           "items": [
             {
-              "id": "dunya-politika-1",
-              "text": "Almanya'da AfD'li Siegmund, Saksonya-Anhalt eyaletinin başbakanı seçildi.",
+              "id": "dn-politika-1",
+              "text": "ABD'nin 2027 savunma yasa taslağından İsrail ile iş birliği maddesi çıkarıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/dunya/almanya-da-afd-li-siyasetci-siegmund-saksonya-anhalt-eyaletinin-basbakani-secildi/4151849"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/ulrich-siegmund-kazandi-almanyada-asiri-sag-ilk-kez-bir-eyalette-iktidara-geldi-43406578"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/israil-ile-is-birligi-maddesi-abdnin-2027-savunma-butcesi-taslagindan-dusuruldu-1754671"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii"
+                  "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package"
                 }
               ],
-              "time": "15:06"
+              "time": "11:42"
+            },
+            {
+              "id": "dn-politika-2",
+              "text": "İsrail'de Eisenkot hükümeti için güven oylaması yarın yapılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-2997413"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-1754705"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+                }
+              ],
+              "time": "11:25"
             }
           ]
         }

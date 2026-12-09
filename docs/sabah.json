@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "id": "2026-12-09-sabah",
+    "date": "2026-12-09",
+    "slot": "sabah",
+    "generatedAt": "2026-12-09T08:15:33+03:00",
+    "publishedAt": "2026-12-09T08:15:33+03:00"
+  },
+  "regions": [
+    {
+      "id": "turkiye",
+      "title": "Türkiye",
+      "sections": [
+        {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "tr-son-dakika-1",
+              "text": "26 yıl önceki bir kız çocuğu cinayetinde 5 gözaltı; Adalet Bakanı duyurdu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasi-kapsaminda-5-supheli-gozaltina-alindi/4152575"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-haberi-cagla-tugaltay-cinayetinde-26-yil-sonra-operasyon-5-gozalti-3933433"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/26-yillik-sir-cinayet-cagla-tugaltay-dosyasi-acildi-5-supheli-gozaltina-alindi-43407192"
+                }
+              ],
+              "time": "07:56"
+            },
+            {
+              "id": "tr-son-dakika-2",
+              "text": "Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı: 1 ölü, 22 yaralı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-2997066"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-43406875"
+                }
+              ],
+              "time": "18:33"
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "tr-politika-1",
+              "text": "Dışişleri Bakanlığı, Katar'a ait ticari gemiye yönelik saldırıyı kınadı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-katara-ait-sivil-nitelikli-ticari-bir-deniz-aracina-saldiriyi-kinadi/4152473"
+                }
+              ],
+              "time": "00:05"
+            },
+            {
+              "id": "tr-politika-2",
+              "text": "Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu/4152195"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu-1754564"
+                }
+              ],
+              "time": "19:25"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "tr-spor-1",
+              "text": "Galatasaray, AEK deplasmanında son dakika golüyle galibiyeti kaçırdı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-aek-deplasmaninda-son-dakikada-yedigi-golle-galibiyeti-kacirdi/4152517"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/aek-galatasaray-macini-yazdi-super-ligde-5-lige-oynar-hayal-kirikligi-43407203"
+                }
+              ],
+              "time": "01:03"
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "tr-ekonomi-1",
+              "text": "THY'nin taşıdığı yolcu sayısı 11 ayda 88,7 milyona ulaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-7-milyona-ulasti/4152267"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/ekonomi/thy-11-ayda-88-7-milyon-yolcuya-hizmet-verdi-2997036"
+                }
+              ],
+              "time": "20:33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "sections": [
+        {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "dn-son-dakika-1",
+              "text": "Husilerin Riyad'daki Kingdom Centre Tower'a füze saldırısında 13 kişi yaralandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/dunya/husilerin-suudi-arabistanin-baskenti-riyada-saldirisinda-kingdom-centre-towerda-hasar-olustu/4152498"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13"
+                }
+              ],
+              "time": "00:25"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "dn-gundem-1",
+              "text": "Katar, İran'ın LNG tankerine saldırısını BM Genel Sekreteri ve BMGK Başkanı'na bildirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/dunya/-katar-lng-tankerine-yonelik-saldiri-ile-ilgili-bm-ye-mektup-gonderdi/4152503"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
+                }
+              ],
+              "time": "00:35"
+            },
+            {
+              "id": "dn-gundem-2",
+              "text": "ABD'de Nvidia çipli sunucuları Çin'e yasa dışı aktarmaktan suçlama yapıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdde-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-cine-aktarmakla-suclandi/4152303"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china"
+                }
+              ],
+              "time": "21:04"
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "dn-politika-1",
+              "text": "Almanya'da AfD'li Siegmund, Saksonya-Anhalt eyaletinin başbakanı seçildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/dunya/almanya-da-afd-li-siyasetci-siegmund-saksonya-anhalt-eyaletinin-basbakani-secildi/4151849"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/ulrich-siegmund-kazandi-almanyada-asiri-sag-ilk-kez-bir-eyalette-iktidara-geldi-43406578"
+                }
+              ],
+              "time": "15:06"
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "dn-ekonomi-1",
+              "text": "Volkswagen 7 bin 500 pozisyonu azaltacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/volkswagenden-7-bin-500-pozisyonu-azaltma-ve-gelir-tahmini-revizyonu/4152423"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/alman-otomotiv-devi-volkswage-de-yeni-isten-cikarma-dalgasi-3933434"
+                }
+              ],
+              "time": "23:25"
+            },
+            {
+              "id": "dn-ekonomi-2",
+              "text": "ABD, İran petrolünün taşınmasına aracılık eden uluslararası ağa yaptırım uyguladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Anadolu Ajansı",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/abdden-iran-petrolunun-tasinmasina-aracilik-eden-uluslararasi-aga-yaptirim/4152187"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+                }
+              ],
+              "time": "19:12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

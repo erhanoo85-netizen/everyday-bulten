@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-09-sabah",
-    "date": "2026-12-09",
+    "id": "2026-12-10-sabah",
+    "date": "2026-12-10",
     "slot": "sabah",
-    "generatedAt": "2026-12-09T08:15:33+03:00",
-    "publishedAt": "2026-12-09T08:15:33+03:00"
+    "generatedAt": "2026-12-10T08:19:22+03:00",
+    "publishedAt": "2026-12-10T08:19:22+03:00"
   },
   "regions": [
     {
@@ -18,39 +18,105 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "26 yıl önceki bir kız çocuğu cinayetinde 5 gözaltı; Adalet Bakanı duyurdu",
+              "text": "Silivri Belediye Başkanı Balcıoğlu yaklaşık 6 ay sonra tahliye edildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasi-kapsaminda-5-supheli-gozaltina-alindi/4152575"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/son-dakika-silivri-belediye-baskani-balcioglu-tahliye-edildi-p388262"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-haberi-cagla-tugaltay-cinayetinde-26-yil-sonra-operasyon-5-gozalti-3933433"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/26-yillik-sir-cinayet-cagla-tugaltay-dosyasi-acildi-5-supheli-gozaltina-alindi-43407192"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-bora-balcioglu-tahliye-edildi-3933738"
                 }
               ],
-              "time": "07:56"
+              "time": "23:42"
             },
             {
               "id": "tr-son-dakika-2",
-              "text": "Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı: 1 ölü, 22 yaralı",
+              "text": "Bartın Amasra'daki maden patlamasında 2 kişi öldü; 4 kişi gözaltına alındı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-2997066"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/bartin-daki-faciaya-iliskin-4-gozalti-p388250"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-43406875"
+                  "url": "https://www.hurriyet.com.tr/gundem/2-kisi-hayatini-kaybetmisti-maden-ocagindaki-patlamaya-iliskin-4-isletme-sorumlusu-gozaltina-alindi-43408342"
                 }
               ],
-              "time": "18:33"
+              "time": "21:59"
+            },
+            {
+              "id": "tr-son-dakika-3",
+              "text": "Bayrampaşa'da 5 katlı iş hanında kısmi çökme; 35 kişi tahliye edildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/istanbulda-5-katli-binada-kismi-cokme-mahsur-kalanlar-var-p388194"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/bayrampasa-da-5-katli-binada-kismi-cokme-meydana-geldi-3933686"
+                }
+              ],
+              "time": "19:28"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "tr-gundem-1",
+              "text": "Kar ve don nedeniyle birçok il ve ilçede eğitime ara verildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/olumsuz-hava-kosullari-nedeniyle-bircok-il-ve-ilcede-okullar-tatil-edildi-p388290"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/galeri-dondurucu-soguklar-suruyor-hangi-il-ve-ilcelerde-okullar-tatil-1754749"
+                }
+              ],
+              "time": "03:26"
+            },
+            {
+              "id": "tr-gundem-2",
+              "text": "26 yıl önceki 14 yaşındaki kız çocuğunun cinayetinde gözaltı sayısı 7'ye yükseldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/cagla-tugaltay-cinayetinde-gozalti-sayisi-artti-bakan-gurlek-duyurdu-2563553"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/cagla-tugaltay-sorusturmasinda-yeni-gelisme-gozalti-sayisi-7ye-yukseldi-43408317"
+                }
+              ],
+              "time": "21:21"
+            },
+            {
+              "id": "tr-gundem-3",
+              "text": "Eski Adalet Bakanı Bozdağ'ın vefatına ilişkin paylaşımlara soruşturma; 69 hesaba erişim engeli",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/bekir-bozdag-paylasimlarina-sorusturma-p388236"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/bekir-bozdag-in-olumunun-ardindan-sosyal-medya-paylasimlarina-sorusturma-2563528"
+                }
+              ],
+              "time": "20:22"
             }
           ]
         },
@@ -60,31 +126,19 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Dışişleri Bakanlığı, Katar'a ait ticari gemiye yönelik saldırıyı kınadı",
+              "text": "AYM Başkanlığına Muhterem İnce'nin seçilmesi Resmi Gazete'de yayımlandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-katara-ait-sivil-nitelikli-ticari-bir-deniz-aracina-saldiriyi-kinadi/4152473"
-                }
-              ],
-              "time": "00:05"
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu/4152195"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/muhterem-incenin-aym-baskanligina-secilmesi-resmi-gazetede-p388270"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu-1754564"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/siyaset/aym-baskanligi-na-muhterem-ince-nin-secilmesine-iliskin-karar-resmi-gazete-de-2563600"
                 }
               ],
-              "time": "19:25"
+              "time": "01:09"
             }
           ]
         },
@@ -94,19 +148,19 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "Galatasaray, AEK deplasmanında son dakika golüyle galibiyeti kaçırdı",
+              "text": "Fenerbahçe, Şampiyonlar Ligi'nde LASK deplasmanında 2-2 berabere kaldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-aek-deplasmaninda-son-dakikada-yedigi-golle-galibiyeti-kacirdi/4152517"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-lask-ile-yenisemedi-lask-2-2-fenerbahce-2563509"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/aek-galatasaray-macini-yazdi-super-ligde-5-lige-oynar-hayal-kirikligi-43407203"
+                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-lask-beraberligi-sonrasi-sert-elestiri-onlarla-bu-sorunu-asmak-guc-takimin-derdi-acik-43408538"
                 }
               ],
-              "time": "01:03"
+              "time": "21:51"
             }
           ]
         },
@@ -116,19 +170,19 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "THY'nin taşıdığı yolcu sayısı 11 ayda 88,7 milyona ulaştı",
+              "text": "GSS prim borçlarının silinmesini öngören kanun Resmi Gazete'de yayımlandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-7-milyona-ulasti/4152267"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/gss-borclarini-silen-kanun-resmi-gazetede-yayimlandi-p388277"
                 },
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/ekonomi/thy-11-ayda-88-7-milyon-yolcuya-hizmet-verdi-2997036"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/bilgi/foto/gss-borclari-silindi-mi-resmi-gazete-de-yayimlandi-gss-borclari-kimleri-kapsiyor-hangi-borclar-silindi-3933769"
                 }
               ],
-              "time": "20:33"
+              "time": "01:33"
             }
           ]
         }
@@ -144,23 +198,35 @@
           "items": [
             {
               "id": "dn-son-dakika-1",
-              "text": "Husilerin Riyad'daki Kingdom Centre Tower'a füze saldırısında 13 kişi yaralandı",
+              "text": "İsrail'de Eisenkot hükümeti için Meclis'te bugün güven oylaması yapılacak",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/dunya/husilerin-suudi-arabistanin-baskenti-riyada-saldirisinda-kingdom-centre-towerda-hasar-olustu/4152498"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/israilde-netanyahu-donemi-kapaniyor-eisenkot-cogunlugu-sagladi-1754761"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/israilde-koalisyon-gorusmeleri-tamamlandi-hukumet-bugun-mecliste-oylanacak-43408478"
                 }
               ],
-              "time": "00:25"
+              "time": "01:36"
+            },
+            {
+              "id": "dn-son-dakika-2",
+              "text": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 tanker patlama ve yangına maruz kaldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-duyurdu-hurmuz-bogazi-nda-2-tankerde-siddetli-patlama-3933708"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-2-tankerde-patlama-meydana-geldi-43408221"
+                }
+              ],
+              "time": "19:02"
             }
           ]
         },
@@ -170,35 +236,31 @@
           "items": [
             {
               "id": "dn-gundem-1",
-              "text": "Katar, İran'ın LNG tankerine saldırısını BM Genel Sekreteri ve BMGK Başkanı'na bildirdi",
+              "text": "Suudi devlet televizyonu: Husi saldırılarında ağustostan bu yana 24 kişi öldü",
               "unverified": false,
               "sources": [
                 {
                   "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/dunya/-katar-lng-tankerine-yonelik-saldiri-ile-ilgili-bm-ye-mektup-gonderdi/4152503"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
+                  "url": "https://www.aa.com.tr/tr/dunya/suudi-arabistan-devlet-televizyonu-husi-saldirilarinda-agustostan-bu-yana-24-kisi-oldu-513-kisi-yaralandi/4153577"
                 }
               ],
-              "time": "00:35"
+              "time": "21:44"
             },
             {
               "id": "dn-gundem-2",
-              "text": "ABD'de Nvidia çipli sunucuları Çin'e yasa dışı aktarmaktan suçlama yapıldı",
+              "text": "Irak, GTA 6 oyununu yasakladı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdde-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-cine-aktarmakla-suclandi/4152303"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/irakta-gta-6-oyunu-yasaklandi-yasagi-ihlal-edene-20-bin-dolar-ceza-43408213"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/gta-6-irakta-yasaklandi-1754719"
                 }
               ],
-              "time": "21:04"
+              "time": "18:50"
             }
           ]
         },
@@ -208,19 +270,19 @@
           "items": [
             {
               "id": "dn-politika-1",
-              "text": "Almanya'da AfD'li Siegmund, Saksonya-Anhalt eyaletinin başbakanı seçildi",
+              "text": "ABD Dışişleri Bakanı Rubio, Zelenski'yi nankörlükle suçladı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/dunya/almanya-da-afd-li-siyasetci-siegmund-saksonya-anhalt-eyaletinin-basbakani-secildi/4151849"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/abd-disisleri-bakani-rubiodan-zelenskiye-nankor-1754763"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/ulrich-siegmund-kazandi-almanyada-asiri-sag-ilk-kez-bir-eyalette-iktidara-geldi-43406578"
+                  "url": "https://www.hurriyet.com.tr/dunya/rubiodan-ukrayna-devlet-baskani-zelenskiye-nankorluk-suclamasi-43408520"
                 }
               ],
-              "time": "15:06"
+              "time": "07:00"
             }
           ]
         },
@@ -230,35 +292,35 @@
           "items": [
             {
               "id": "dn-ekonomi-1",
-              "text": "Volkswagen 7 bin 500 pozisyonu azaltacak",
+              "text": "ABD Temsilciler Meclisi, Çin menşeli araçların ithalatını yasaklayan tasarıyı kabul etti",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/volkswagenden-7-bin-500-pozisyonu-azaltma-ve-gelir-tahmini-revizyonu/4152423"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/abd-de-cin-otomobilleri-yasaklaniyor-3933759"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/alman-otomotiv-devi-volkswage-de-yeni-isten-cikarma-dalgasi-3933434"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/abdde-cin-otomobillerine-yasak-1754760"
                 }
               ],
-              "time": "23:25"
+              "time": "06:26"
             },
             {
               "id": "dn-ekonomi-2",
-              "text": "ABD, İran petrolünün taşınmasına aracılık eden uluslararası ağa yaptırım uyguladı",
+              "text": "Fed politika faizini 25 baz puan artırdı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/abdden-iran-petrolunun-tasinmasina-aracilik-eden-uluslararasi-aga-yaptirim/4152187"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/dunya/son-dakika-fed-yilin-son-faiz-kararini-acikladi-2563562"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/fed-yilin-son-faiz-kararini-acikladi-3933695"
                 }
               ],
-              "time": "19:12"
+              "time": "22:00"
             }
           ]
         }

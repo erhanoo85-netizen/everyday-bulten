@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-09-aksam",
-    "date": "2026-12-09",
+    "id": "2026-12-11-aksam",
+    "date": "2026-12-11",
     "slot": "aksam",
-    "generatedAt": "2026-12-09T20:25:00+03:00",
-    "publishedAt": "2026-12-09T20:25:00+03:00"
+    "generatedAt": "2026-12-11T20:30:00+03:00",
+    "publishedAt": "2026-12-11T20:30:00+03:00"
   },
   "regions": [
     {
@@ -18,35 +18,57 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Bartın Amasra'daki maden faciasında ölü sayısı 2'ye yükseldi",
+              "text": "FETÖ'den hükümlü eski Danıştay Genel Sekreteri Hasan Demir Antalya'da yakalandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-maden-ocagindaki-faciada-bir-aci-haber-daha-3933665"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/eski-danistay-genel-sekreteri-hasan-demir-antalyanin-manavgat-ilcesinde-duzenlenen-operasyonla-yakalandi-2999155"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/bartin-da-maden-ocagindaki-parlamada-olu-sayisi-2-ye-yukseldi-p388211"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/feto-uyeliginden-ihrac-edilen-eski-danistay-genel-sekreteri-hasan-demir-yakalandi-1755062"
                 }
               ],
-              "time": "17:21"
+              "time": "19:51"
             },
             {
               "id": "tr-son-dakika-2",
-              "text": "Bayrampaşa'da 5 katlı binada kısmi çökme; 35 kişi tahliye edildi",
+              "text": "İBB soruşturmasında 20 şüpheliden 13'ü için tutuklama talebiyle hakimliğe sevk",
               "unverified": false,
               "sources": [
                 {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/istanbulda-5-katli-binada-kismi-cokme-mahsur-kalanlar-var-p388194"
+                  "url": "https://www.sozcu.com.tr/son-dakika-ibb-sorusturmasinda-13-tutuklama-7-adli-kontrol-talebi-p388862"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/bayrampasa-da-5-katli-binada-kismi-cokme-meydana-geldi-3933686"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-ibb-davasinda-13-tutuklama-talebi-3934313"
                 }
               ],
-              "time": "16:46"
+              "time": "18:52"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "tr-gundem-1",
+              "text": "İçişleri Bakanlığı 81 ile kış genelgesi gönderdi; riskli günlerde etkinlikler ertelenecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/icisleri-bakanligindan-81-ile-kis-genelgesi-2998986"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/icisleri-bakanligindan-81-ile-kis-genelgesi-plani-olanlar-dikkat-bu-etkinlikler-erteleniyor-1755049"
+                }
+              ],
+              "time": "15:09"
             }
           ]
         },
@@ -56,47 +78,53 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Milli Savunma Bakanı Güler, Suudi mevkidaşı Prens Halid ile telefonda görüştü",
+              "text": "Karakeçili Belediye Başkanı Özçelik tahliye edildi, görevine iade edildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/msb-milli-savunma-bakani-guler-suudi-arabistan-savunma-bakani-el-suud-ile-gorustu-2997820"
+                  "url": "https://www.dha.com.tr/gundem/icisleri-bakanligi-kirikkale-ili-karakecili-belediye-baskani-huseyin-ozcelik-gorevine-iade-edilmistir-2999154"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/karakecili-belediye-baskani-huseyin-ozcelik-gorevine-iade-edildi-1755061"
                 }
               ],
-              "time": "20:08"
+              "time": "19:47"
             },
             {
               "id": "tr-politika-2",
-              "text": "Erdoğan, Gagavuzya'da seçimi kazanan Stoyanoglo'yu tebrik etti",
+              "text": "TBMM Başkanı Kurtulmuş: Terörsüz Türkiye, Suriye'ye büyük katkı sağlayacak",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-gagauzda-baskanlik-secimini-kazanan-stoyanogloyu-kutladi-43408225"
-                },
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/tbmm-baskani-kurtulmus-terorsuz-turkiye-suriyeye-buyuk-bir-katki-saglayacaktir-2999065"
+                }
+              ],
+              "time": "16:38"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "tr-spor-1",
+              "text": "Türk takımlarının bu sezon Avrupa kupalarından geliri yaklaşık 96 milyon euro",
+              "unverified": false,
+              "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-dan-stoyanoglo-ya-tebrik-3933687"
-                }
-              ],
-              "time": "19:09"
-            },
-            {
-              "id": "tr-politika-3",
-              "text": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/aym-baskani-belli-oldu-p388052"
+                  "url": "https://www.haberturk.com/spor/turk-takimlarinin-avrupa-kupalarindaki-geliri-96-milyon-euroya-ulasti-3934226"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/bilgi/galeri/muhterem-ince-kimdir-kac-yasinda-nereli-yeni-anayasa-mahkemesi-baskani-muhterem-incenin-hayati-biyografisi-ve-gorevleri-43407692"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/avrupa-kupalarinda-turk-takimlarinin-gelir-tablosu-belli-oldu-p388797"
                 }
               ],
-              "time": "10:21"
+              "time": "15:55"
             }
           ]
         },
@@ -106,19 +134,47 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "Asgari Ücret Tespit Komisyonu toplandı; ikinci toplantı 15 Aralık'ta",
+              "text": "Tarım ve Orman Bakanı Yumaklı: Çiftçilerin hesabına 922 milyon lira destek yattı",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-toplandi-2997320"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/son-dakika-asgari-ucrette-2-toplantinin-tarihi-aciklandi-3933567"
+                  "url": "https://www.dha.com.tr/gundem/ciftcilerin-hesabina-922-milyon-lira-destek-odemesi-yatirildi-2999134"
                 }
               ],
-              "time": "10:31"
+              "time": "18:22"
+            },
+            {
+              "id": "tr-ekonomi-2",
+              "text": "Rekabet Kurumu, Universal, Sony Music ve Warner Music hakkında soruşturma başlattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/rekabet-kurumu-ndan-uc-muzik-devine-sorusturma-p388817"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/rekabet-kurumundan-universal-sony-music-ve-warner-musice-sorusturma-1755057"
+                }
+              ],
+              "time": "15:12"
+            },
+            {
+              "id": "tr-ekonomi-3",
+              "text": "Bakan Şimşek: Ekimde cari işlemler dengesi 1 milyar dolar fazla verdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/ekonomi/bakan-simsek-ekimde-cari-denge-1-milyar-dolar-fazla-verdi-2998751"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/cari-islemler-hesabi-ekimde-fazla-verdi_ID102304533/"
+                }
+              ],
+              "time": "11:12"
             }
           ]
         }
@@ -134,41 +190,51 @@
           "items": [
             {
               "id": "dn-son-dakika-1",
-              "text": "Husilerin Riyad'daki Kingdom Centre kulesine saldırısında 13 kişi yaralandı",
+              "text": "Ukrayna'nın Zaporijya kentinde otobüse saldırı: ilk bilgilere göre 20 ölü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/rus-ordusunun-zaporijya-da-hedef-aldigi-otobuste-20-kisi-oldu-3934308"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+                }
+              ],
+              "time": "18:39"
+            },
+            {
+              "id": "dn-son-dakika-2",
+              "text": "Kiev'de araçta patlama: tuğgeneral dahil 4 kişi öldü",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/suudi-arabistanin-baskenti-riyadda-kuleye-saldiri-13-yarali-2997267"
+                  "url": "https://www.dha.com.tr/dunya/ukraynanin-baskenti-kievde-aracta-patlama-1i-tuggeneral-4-olu-1-yarali-2999106"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+                  "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
                 }
               ],
-              "time": "09:59"
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
+              "time": "17:30"
+            },
             {
-              "id": "dn-gundem-1",
-              "text": "Batman ve Daredevil'ın yazarı Frank Miller 69 yaşında öldü",
+              "id": "dn-son-dakika-3",
+              "text": "İran: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarptı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/batman-ve-daredevilin-yazarlarindan-frank-miller-hayatini-kaybetti-1754638"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/devrim-muhafizlari-hurmuz-bogazinda-2-tanker-mayina-carpti-43410462"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69"
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
                 }
               ],
-              "time": "09:41"
+              "time": "13:45"
             }
           ]
         },
@@ -178,39 +244,73 @@
           "items": [
             {
               "id": "dn-politika-1",
-              "text": "ABD'nin 2027 savunma yasa taslağından İsrail ile iş birliği maddesi çıkarıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/israil-ile-is-birligi-maddesi-abdnin-2027-savunma-butcesi-taslagindan-dusuruldu-1754671"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package"
-                }
-              ],
-              "time": "11:42"
-            },
-            {
-              "id": "dn-politika-2",
-              "text": "İsrail'de Eisenkot hükümeti için güven oylaması yarın yapılacak",
+              "text": "Netanyahu, Eisenkot hükümetine karşı protesto çağrısı yaptı",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-2997413"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-1754705"
+                  "url": "https://www.dha.com.tr/dunya/netanyahudan-yeni-hukumete-karsi-protesto-cagrisi-2999007"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+                  "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
                 }
               ],
-              "time": "11:25"
+              "time": "15:39"
+            },
+            {
+              "id": "dn-politika-2",
+              "text": "KKTC Cumhurbaşkanı Erhürman, Rum tarafına yeni bir öneri sundu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/kktc-cumhurbaskani-erhurman-rum-tarafina-sundugu-oneriyi-acikladi-oyun-degistirici-1755030"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/kktcden-rum-yonetimine-oyun-degistirici-oneri-43410396"
+                }
+              ],
+              "time": "14:33"
+            },
+            {
+              "id": "dn-politika-3",
+              "text": "ABD Temsilciler Meclisi, Kongre onaysız İran saldırısını engelleyen tasarıyı kabul etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/trump-kongre-nin-onayi-olmadan-iran-a-saldiri-duzenleyemeyecek-3934079"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+                }
+              ],
+              "time": "03:01"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "dn-spor-1",
+              "text": "Özbekistanlı Javokhir Sindarov, 21 yaşında satrançta dünya şampiyonu oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/sporskor/satrancta-yeni-dunya-sampiyonu-21-yasindaki-sindarov-tarihe-gecti-1755059"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
+                }
+              ],
+              "time": "19:28"
             }
           ]
         }

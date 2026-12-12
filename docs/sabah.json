@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-11-sabah",
-    "date": "2026-12-11",
+    "id": "2026-12-12-sabah",
+    "date": "2026-12-12",
     "slot": "sabah",
-    "generatedAt": "2026-12-11T08:30:00+03:00",
-    "publishedAt": "2026-12-11T08:30:00+03:00"
+    "generatedAt": "2026-12-12T08:30:00+03:00",
+    "publishedAt": "2026-12-12T08:30:00+03:00"
   },
   "regions": [
     {
@@ -18,35 +18,35 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "YENİ Parti Genel Başkan Yardımcısı Yavuzyılmaz parti görev ve üyeliğinden istifa etti",
+              "text": "Üsküdar Çengelköy'de kız öğrenci yurdunda yangın; öğrenciler tahliye edildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/deniz-yavuzyilmaz-yeni-partiden-istifa-etti-p388618"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-ogrenci-yurdunda-yangin-ogrenciler-tahliye-edildi-3934363"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-haberi-deniz-yavuzyilmaz-yeni-parti-den-istifa-etti-3934087"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-ogrenci-yurdunda-yangin-1755093"
                 }
               ],
-              "time": "06:22"
+              "time": "07:53"
             },
             {
               "id": "tr-son-dakika-2",
-              "text": "Bartın Amasra'daki maden ocağı patlamasında 4 şüpheli tutuklandı",
+              "text": "Beylikdüzü'ndeki 4 inşaat projesi soruşturmasında bir şüpheli tutuklandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/maden-faciasinda-4-tutuklama-p388578"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-mevlut-imamoglu-tutuklandi-3934345"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-bartin-da-maden-ocagindaki-parlamaya-iliskin-4-tutuklama-3934050"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/mevlut-imamoglu-tutuklandi-43411054"
                 }
               ],
-              "time": "23:30"
+              "time": "23:19"
             }
           ]
         },
@@ -56,57 +56,51 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "Meteoroloji 22 il için sarı kodlu uyarı verdi; sağanak, kar ve fırtına bekleniyor",
+              "text": "Cumhurbaşkanlığı 'Eğitim Süreçlerinin Güvenliği' genelgesi Resmi Gazete'de yayımlandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/meteorolojiden-22-il-icin-sari-kodlu-alarm-ankara-beyaza-burundu-03-00-15-00-saatleri-arasinda-yasak-geldi-saganak-kar-yagisi-ve-43409929"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazete-de-3934359"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/meteoroloji-den-22-il-icin-sari-kod-saganak-yagmur-kar-yagisi-ve-firtina-bekleniyor-3934088"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/gundem/cumhurbaskani-erdogandan-okul-guvenligi-genelgesi-1755080"
                 }
               ],
-              "time": "07:41"
+              "time": "03:45"
             },
             {
               "id": "tr-gundem-2",
-              "text": "Ankara'da kar ve buzlanma nedeniyle eğitime bugün ara verildi",
+              "text": "Küçükçekmece'de 482 kilo uyuşturucu ele geçirildi, 2 şüpheli tutuklandı",
               "unverified": false,
               "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900"
-                },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-baskent-te-egitime-kar-engeli-3934012"
+                  "url": "https://www.haberturk.com/gundem/kucukcekmece-de-482-kilo-700-gram-uyusturucunun-ele-gecirildigi-operasyonda-2-supheli-tutuklandi-3934333"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/kucukcekmecede-482-kilogram-uyusturucu-ele-gecirildi-2-supheli-tutuklandi-1755072"
                 }
               ],
-              "time": "18:50"
-            }
-          ]
-        },
-        {
-          "id": "politika",
-          "title": "Politika",
-          "items": [
+              "time": "21:48"
+            },
             {
-              "id": "tr-politika-1",
-              "text": "Trump: Erdoğan ile Miami'de görüşeceğim; S-400 alan ülkeye yaptırım muafiyeti verilebilir",
+              "id": "tr-gundem-3",
+              "text": "Amasra'daki maden ocağı parlamasında tutuklu sayısı 5'e yükseldi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/trump-erdogan-ile-miamide-gorusecegim-s-400-alacak-ulkeye-yaptirim-muafiyeti-taniyabiliriz-2998458"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/amasra-daki-maden-kazasinda-tutuklu-sayisi-5-e-yukseldi-3934327"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/erdoganin-hayraniyim-haftaya-gorusuyoruz-43409876"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/bartinda-maden-ocagindaki-parlama-tutuklu-sayisi-5e-cikti-1755069"
                 }
               ],
-              "time": "18:16"
+              "time": "20:57"
             }
           ]
         },
@@ -116,57 +110,35 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "Beşiktaş, Avrupa Ligi'nde Bayer Leverkusen deplasmanında 4-0 yenildi",
+              "text": "Süper Lig'de Amedspor, deplasmanda Çorum FK'yı 4-0 yendi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/foto/besiktas-deplasmandan-yine-eli-bos-dondu-3934073"
+                  "url": "https://www.haberturk.com/spor/corum-fk-0-amed-sk-4-mac-sonucu-ozeti-ve-golleri-3934334"
                 },
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/spor/bayer-leverkusen-besiktas-4-0-2998598"
-                }
-              ],
-              "time": "01:15"
-            }
-          ]
-        },
-        {
-          "id": "ekonomi",
-          "title": "Ekonomi",
-          "items": [
-            {
-              "id": "tr-ekonomi-1",
-              "text": "HGS'de tüm geçişlerin tek işlemle ödenebileceği yeni sistem duyuruldu",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/hgsde-yeni-donem-tum-gecisler-tek-islemle-odenebilecek-1754903"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/hgs-gecisleri-tek-ekrandan-goruntulenecek-odemeler-tek-islemle-yapilabilecek-3934021"
+                  "url": "https://www.ntv.com.tr/sporskor/corum-fk-ust-uste-5inci-yenilgisini-amedspordan-aldi-1755071"
                 }
               ],
-              "time": "22:06"
+              "time": "21:56"
             },
             {
-              "id": "tr-ekonomi-2",
-              "text": "Merkez Bankası politika faizini yüzde 36'da sabit tuttu",
+              "id": "tr-spor-2",
+              "text": "1. Lig'de Antalyaspor, Manisa FK'yı 2-1 yendi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/merkez-bankasi-yilin-son-faiz-kararini-acikladi-1754874"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/antalyaspor-2-manisa-fk-1-mac-sonucu-ozeti-ve-golleri-3934335"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/merkez-bankasi-yilin-son-faiz-kararini-acikladi-p388456"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/antalyaspor-manisa-fkyi-2-golle-devirdi-43411018"
                 }
               ],
-              "time": "14:00"
+              "time": "22:04"
             }
           ]
         }
@@ -182,19 +154,35 @@
           "items": [
             {
               "id": "dn-son-dakika-1",
-              "text": "İsrail'de Eisenkot hükümeti güvenoyu aldı; Netanyahu dönemi sona erdi",
+              "text": "ABD'de Maryland, siber saldırılar nedeniyle olağanüstü hal ilan etti",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/son-dakika-israil-de-netanyahu-donemi-sona-erdi-3934054"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/abdde-siber-saldirilar-nedeniyle-acil-durum-ilani-1755084"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/israilde-netanyahu-donemi-bitti-1754909"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226"
                 }
               ],
-              "time": "23:16"
+              "time": "07:24"
+            },
+            {
+              "id": "dn-son-dakika-2",
+              "text": "ABD'nin Milwaukee kentinde camiye silahlı saldırı; en az 1 kişi öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/abdde-camiye-silahli-saldiri-cok-sayida-kisinin-vuruldugu-bildirildi-1755076"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/son-dakika-milwaukee-deki-islami-dava-merkezi-ne-silahli-saldiri-duzenlendi-3934347"
+                }
+              ],
+              "time": "23:21"
             }
           ]
         },
@@ -204,19 +192,35 @@
           "items": [
             {
               "id": "dn-gundem-1",
-              "text": "Holokost tanığı Ginette Kolinka 101 yaşında hayatını kaybetti",
+              "text": "Ryanair, veri sızıntısından yaklaşık 500 bin müşterisinin etkilendiğini açıkladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/holokostun-son-taniklarindan-ginette-kolinka-101-yasinda-hayatini-kaybetti-1754872"
+                  "url": "https://www.ntv.com.tr/dunya/avrupanin-havacilik-devinde-veri-ihlali-500-bin-yolcu-etkilendi-1755075"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/10/auschwitz-birkenau-survivor-holocaust-remembrance-ginette-kolinka-dies"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
                 }
               ],
-              "time": "13:25"
+              "time": "23:19"
+            },
+            {
+              "id": "dn-gundem-2",
+              "text": "Time dergisi 2026 Yılın Kişisi'ni Dario Amodei seçti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/galeri-time-dergisi-yilin-kisisi-secti-dario-amodei-kimdir-1755021"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/yilin-kisisi-yapay-zeka-uzmani-amodei-43411061"
+                }
+              ],
+              "time": "13:44"
             }
           ]
         },
@@ -226,41 +230,19 @@
           "items": [
             {
               "id": "dn-politika-1",
-              "text": "ABD Temsilciler Meclisi, Trump'ın Kongre'siz İran saldırısını engelleyen tasarıyı kabul etti",
+              "text": "Trump: Putin yılbaşı için geçici ateşkesi kabul etti; Ukrayna da destekliyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Anadolu Ajansı",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisi-irana-saldirilari-engellemeyi-amaclayan-karar-tasarisini-onayladi/4155229"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
-                }
-              ],
-              "time": "02:45"
-            }
-          ]
-        },
-        {
-          "id": "ekonomi",
-          "title": "Ekonomi",
-          "items": [
-            {
-              "id": "dn-ekonomi-1",
-              "text": "Fed politika faizini 25 baz puan artırdı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/fed-faiz-oranini-25-baz-puan-artirdi-2998067"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/trump-putin-gorusmesinden-ateskes-karari-cikti-1755067"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/fed-yilin-son-faiz-kararini-acikladi-3933695"
+                  "url": "https://www.haberturk.com/dunya/son-dakika-putin-yilbasi-ateskesini-kabul-etti-3934324"
                 }
               ],
-              "time": "10:53"
+              "time": "21:02"
             }
           ]
         }

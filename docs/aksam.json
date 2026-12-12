@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-11-aksam",
-    "date": "2026-12-11",
+    "id": "2026-12-12-aksam",
+    "date": "2026-12-12",
     "slot": "aksam",
-    "generatedAt": "2026-12-11T20:30:00+03:00",
-    "publishedAt": "2026-12-11T20:30:00+03:00"
+    "generatedAt": "2026-12-12T20:15:00+03:00",
+    "publishedAt": "2026-12-12T20:15:00+03:00"
   },
   "regions": [
     {
@@ -18,35 +18,35 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "FETÖ'den hükümlü eski Danıştay Genel Sekreteri Hasan Demir Antalya'da yakalandı",
+              "text": "26 yıl önceki bir cinayet soruşturmasında 2 şüpheli tutuklandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/eski-danistay-genel-sekreteri-hasan-demir-antalyanin-manavgat-ilcesinde-duzenlenen-operasyonla-yakalandi-2999155"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-2-kisi-tutuklandi-1755220"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/feto-uyeliginden-ihrac-edilen-eski-danistay-genel-sekreteri-hasan-demir-yakalandi-1755062"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/son-dakika-cagla-tugaltay-sorusturmasinda-2-tutuklama-5-adli-kontrol-p389072"
                 }
               ],
-              "time": "19:51"
+              "time": "19:52"
             },
             {
               "id": "tr-son-dakika-2",
-              "text": "İBB soruşturmasında 20 şüpheliden 13'ü için tutuklama talebiyle hakimliğe sevk",
+              "text": "Büyükçekmece'de istinat duvarı çöktü; 10 apartman tahliye edildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/son-dakika-ibb-sorusturmasinda-13-tutuklama-7-adli-kontrol-talebi-p388862"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/buyukcekmecede-istinat-duvari-alarmi-10-apartman-tahliye-edildi-1755213"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-ibb-davasinda-13-tutuklama-talebi-3934313"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-haberler-istanbul-buyukcekmecede-istinat-duvari-coktu-10-apartman-tahliye-edildi-3934489"
                 }
               ],
-              "time": "18:52"
+              "time": "18:06"
             }
           ]
         },
@@ -56,19 +56,35 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "İçişleri Bakanlığı 81 ile kış genelgesi gönderdi; riskli günlerde etkinlikler ertelenecek",
+              "text": "Bakan Çiftçi: Kuvvetli yağışlara karşı 27 bin 895 personel teyakkuzda",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/icisleri-bakanligindan-81-ile-kis-genelgesi-2998986"
+                  "url": "https://www.dha.com.tr/gundem/bakan-ciftci-27-bin-895-personel-10-bin-360-arac-teyakkuz-halinde-2999705"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/icisleri-bakanligindan-81-ile-kis-genelgesi-plani-olanlar-dikkat-bu-etkinlikler-erteleniyor-1755049"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-27-bin-895-personel-10-bin-360-arac-teyakkuz-halinde-43411956"
                 }
               ],
-              "time": "15:09"
+              "time": "19:51"
+            },
+            {
+              "id": "tr-gundem-2",
+              "text": "Çevre Bakanlığı, imar affı hazırlığı yapıldığı iddialarını yalanladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/bakanlik-imar-affi-iddialarini-yalanladi-2999675"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/cevre-bakanligi-imar-affi-hazirligi-yapildigi-yonundeki-iddialari-yalanladi-3934503"
+                }
+              ],
+              "time": "18:30"
             }
           ]
         },
@@ -78,31 +94,35 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Karakeçili Belediye Başkanı Özçelik tahliye edildi, görevine iade edildi",
+              "text": "Beyaz Saray: Trump, Erdoğan ile Pazartesi günü görüşecek",
               "unverified": false,
               "sources": [
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/icisleri-bakanligi-kirikkale-ili-karakecili-belediye-baskani-huseyin-ozcelik-gorevine-iade-edilmistir-2999154"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/karakecili-belediye-baskani-huseyin-ozcelik-gorevine-iade-edildi-1755061"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-ile-baskan-trumpin-gorusecegi-tarih-belli-oldu-43411908"
                 }
               ],
-              "time": "19:47"
+              "time": "18:50"
             },
             {
               "id": "tr-politika-2",
-              "text": "TBMM Başkanı Kurtulmuş: Terörsüz Türkiye, Suriye'ye büyük katkı sağlayacak",
+              "text": "Cumhurbaşkanı Erdoğan, Suudi Arabistan Veliaht Prensi ile görüştü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/tbmm-baskani-kurtulmus-terorsuz-turkiye-suriyeye-buyuk-bir-katki-saglayacaktir-2999065"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-prens-selman-ile-gorustu-1755211"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-veliaht-prens-muhammed-bin-selman-ile-gorustu-43411805"
                 }
               ],
-              "time": "16:38"
+              "time": "17:13"
             }
           ]
         },
@@ -112,69 +132,35 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "Türk takımlarının bu sezon Avrupa kupalarından geliri yaklaşık 96 milyon euro",
+              "text": "Süper Lig'de Alanyaspor, Samsunspor'a 2-1 yenildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/spor/corendon-alanyaspor-samsunspor-1-2-2999666"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/alanyaspor-1-2-samsunspor-super-lig-maci-ozeti-43411501"
+                }
+              ],
+              "time": "18:10"
+            },
+            {
+              "id": "tr-spor-2",
+              "text": "Sivasspor, evinde Fatih Karagümrük'e 2-1 yenildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/turk-takimlarinin-avrupa-kupalarindaki-geliri-96-milyon-euroya-ulasti-3934226"
+                  "url": "https://www.haberturk.com/spor/sivasspor-1-fatih-karagumruk-2-mac-sonucu-3934471"
                 },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/avrupa-kupalarinda-turk-takimlarinin-gelir-tablosu-belli-oldu-p388797"
-                }
-              ],
-              "time": "15:55"
-            }
-          ]
-        },
-        {
-          "id": "ekonomi",
-          "title": "Ekonomi",
-          "items": [
-            {
-              "id": "tr-ekonomi-1",
-              "text": "Tarım ve Orman Bakanı Yumaklı: Çiftçilerin hesabına 922 milyon lira destek yattı",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/ciftcilerin-hesabina-922-milyon-lira-destek-odemesi-yatirildi-2999134"
+                  "url": "https://www.dha.com.tr/spor/sivasspor-fatih-karagumruk-1-2-2999576"
                 }
               ],
-              "time": "18:22"
-            },
-            {
-              "id": "tr-ekonomi-2",
-              "text": "Rekabet Kurumu, Universal, Sony Music ve Warner Music hakkında soruşturma başlattı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/rekabet-kurumu-ndan-uc-muzik-devine-sorusturma-p388817"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/rekabet-kurumundan-universal-sony-music-ve-warner-musice-sorusturma-1755057"
-                }
-              ],
-              "time": "15:12"
-            },
-            {
-              "id": "tr-ekonomi-3",
-              "text": "Bakan Şimşek: Ekimde cari işlemler dengesi 1 milyar dolar fazla verdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/ekonomi/bakan-simsek-ekimde-cari-denge-1-milyar-dolar-fazla-verdi-2998751"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/cari-islemler-hesabi-ekimde-fazla-verdi_ID102304533/"
-                }
-              ],
-              "time": "11:12"
+              "time": "15:58"
             }
           ]
         }
@@ -190,51 +176,35 @@
           "items": [
             {
               "id": "dn-son-dakika-1",
-              "text": "Ukrayna'nın Zaporijya kentinde otobüse saldırı: ilk bilgilere göre 20 ölü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/rus-ordusunun-zaporijya-da-hedef-aldigi-otobuste-20-kisi-oldu-3934308"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
-                }
-              ],
-              "time": "18:39"
-            },
-            {
-              "id": "dn-son-dakika-2",
-              "text": "Kiev'de araçta patlama: tuğgeneral dahil 4 kişi öldü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/ukraynanin-baskenti-kievde-aracta-patlama-1i-tuggeneral-4-olu-1-yarali-2999106"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
-                }
-              ],
-              "time": "17:30"
-            },
-            {
-              "id": "dn-son-dakika-3",
-              "text": "İran: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarptı",
+              "text": "ABD'de camiye silahlı saldırı düzenlendi; ölenler oldu",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/devrim-muhafizlari-hurmuz-bogazinda-2-tanker-mayina-carpti-43410462"
+                  "url": "https://www.hurriyet.com.tr/dunya/abdde-camiye-saldiri-cuma-namazinda-muslumanlari-hedef-aldi-43411537"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/abdde-camiye-silahli-saldiri-1i-supheli-2-olu-1-yarali-2999308"
+                }
+              ],
+              "time": "14:31"
+            },
+            {
+              "id": "dn-son-dakika-2",
+              "text": "Sırbistan'daki mühimmat fabrikası patlamasında en az 11 kişi öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/sirbistanda-savunma-sanayii-fabrikasinda-patlama-11-olu-1600u-askin-yarali-2999376"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+                  "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
                 }
               ],
-              "time": "13:45"
+              "time": "11:13"
             }
           ]
         },
@@ -244,73 +214,83 @@
           "items": [
             {
               "id": "dn-politika-1",
-              "text": "Netanyahu, Eisenkot hükümetine karşı protesto çağrısı yaptı",
+              "text": "Belçika Başbakanı De Wever istifa etti; hükümet düştü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-1755215"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/belcika-basbakani-de-weverin-istifasini-kral-philippe-kabul-etti-2999641"
+                }
+              ],
+              "time": "18:37"
+            },
+            {
+              "id": "dn-politika-2",
+              "text": "Irak, Rusya'dan S-400 almak istediği haberlerini yalanladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/iraktan-s-400-aciklamasi-talebimiz-yok-haberler-gercegi-yansitmiyor-1755209"
+                }
+              ],
+              "time": "17:39"
+            },
+            {
+              "id": "dn-politika-3",
+              "text": "Katalan lider Puigdemont, dokuz yıllık sürgünün ardından İspanya'ya döndü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/dokuz-yillik-surgunu-bitiren-carles-puigdemont-af-karariyla-ispanyaya-dondu-1755202"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"
+                }
+              ],
+              "time": "15:45"
+            },
+            {
+              "id": "dn-politika-4",
+              "text": "ABD Senatosu, hükümetin kapanmasını önleyen geçici bütçeyi onayladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/netanyahudan-yeni-hukumete-karsi-protesto-cagrisi-2999007"
+                  "url": "https://www.dha.com.tr/dunya/abd-senatosu-hukumetin-kapanmasini-onleyen-gecici-butce-tasarisini-onayladi-2999412"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+                  "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
                 }
               ],
-              "time": "15:39"
+              "time": "11:55"
             },
             {
-              "id": "dn-politika-2",
-              "text": "KKTC Cumhurbaşkanı Erhürman, Rum tarafına yeni bir öneri sundu",
+              "id": "dn-politika-5",
+              "text": "Trump: Putin, yılbaşı için geçici ateşkesi kabul etti",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/kktc-cumhurbaskani-erhurman-rum-tarafina-sundugu-oneriyi-acikladi-oyun-degistirici-1755030"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/trump-putin-yilbasi-ve-ortodoks-noeli-donemlerini-kapsayan-ateskesi-kabul-etti-2999319"
                 },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/kktcden-rum-yonetimine-oyun-degistirici-oneri-43410396"
-                }
-              ],
-              "time": "14:33"
-            },
-            {
-              "id": "dn-politika-3",
-              "text": "ABD Temsilciler Meclisi, Kongre onaysız İran saldırısını engelleyen tasarıyı kabul etti",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/trump-kongre-nin-onayi-olmadan-iran-a-saldiri-duzenleyemeyecek-3934079"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+                  "url": "https://www.haberturk.com/dunya/son-dakika-putin-yilbasi-ateskesini-kabul-etti-3934324"
                 }
               ],
-              "time": "03:01"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "dn-spor-1",
-              "text": "Özbekistanlı Javokhir Sindarov, 21 yaşında satrançta dünya şampiyonu oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/sporskor/satrancta-yeni-dunya-sampiyonu-21-yasindaki-sindarov-tarihe-gecti-1755059"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
-                }
-              ],
-              "time": "19:28"
+              "time": "10:39"
             }
           ]
         }

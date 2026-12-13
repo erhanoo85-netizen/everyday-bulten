@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-12-aksam",
-    "date": "2026-12-12",
+    "id": "2026-12-13-aksam",
+    "date": "2026-12-13",
     "slot": "aksam",
-    "generatedAt": "2026-12-12T20:15:00+03:00",
-    "publishedAt": "2026-12-12T20:15:00+03:00"
+    "generatedAt": "2026-12-13T20:25:00+03:00",
+    "publishedAt": "2026-12-13T20:25:00+03:00"
   },
   "regions": [
     {
@@ -18,35 +18,35 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "26 yıl önceki bir cinayet soruşturmasında 2 şüpheli tutuklandı",
+              "text": "İzmir'de karaya oturan teknede 429 kilo skunk ele geçirildi; 10 gözaltı",
               "unverified": false,
               "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-2-kisi-tutuklandi-1755220"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/son-dakika-cagla-tugaltay-sorusturmasinda-2-tutuklama-5-adli-kontrol-p389072"
-                }
-              ],
-              "time": "19:52"
-            },
-            {
-              "id": "tr-son-dakika-2",
-              "text": "Büyükçekmece'de istinat duvarı çöktü; 10 apartman tahliye edildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/buyukcekmecede-istinat-duvari-alarmi-10-apartman-tahliye-edildi-1755213"
+                  "url": "https://www.ntv.com.tr/turkiye/izmirde-yunan-bayrakli-tekne-karaya-oturdu-429-kilo-uyusturucu-ele-gecirildi-1755361"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-haberler-istanbul-buyukcekmecede-istinat-duvari-coktu-10-apartman-tahliye-edildi-3934489"
+                  "url": "https://www.haberturk.com/gundem/izmir-de-429-kilogram-skunk-ele-gecirildi-10-gozalti-3934664"
                 }
               ],
-              "time": "18:06"
+              "time": "19:43"
+            },
+            {
+              "id": "tr-son-dakika-2",
+              "text": "Bakan Gürlek: 4 faili meçhul cinayet dosyası aydınlatıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-4-faili-mechul-dosyayi-yeniden-ele-aldik-43413054"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/4-faili-mechul-cinayet-aydinlatildi-1755358"
+                }
+              ],
+              "time": "18:09"
             }
           ]
         },
@@ -56,35 +56,19 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "Bakan Çiftçi: Kuvvetli yağışlara karşı 27 bin 895 personel teyakkuzda",
+              "text": "Fethiye'de şiddetli sağanak sonrası sel meydana geldi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/bakan-ciftci-27-bin-895-personel-10-bin-360-arac-teyakkuz-halinde-2999705"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-27-bin-895-personel-10-bin-360-arac-teyakkuz-halinde-43411956"
-                }
-              ],
-              "time": "19:51"
-            },
-            {
-              "id": "tr-gundem-2",
-              "text": "Çevre Bakanlığı, imar affı hazırlığı yapıldığı iddialarını yalanladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/bakanlik-imar-affi-iddialarini-yalanladi-2999675"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/video-fethiyede-yagis-sonrasi-ekipler-seferber-oldu-1755345"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/cevre-bakanligi-imar-affi-hazirligi-yapildigi-yonundeki-iddialari-yalanladi-3934503"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-fethiye-de-siddetli-saganak-sonrasi-sel-3934618"
                 }
               ],
-              "time": "18:30"
+              "time": "15:41"
             }
           ]
         },
@@ -94,35 +78,19 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Beyaz Saray: Trump, Erdoğan ile Pazartesi günü görüşecek",
+              "text": "Erdoğan G20 Zirvesi için ABD'ye gitti; yarın Trump ile görüşmesi bekleniyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216"
+                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdye-hareket-etti-gozler-yarinki-trump-gorusmesinde-1755298"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-ile-baskan-trumpin-gorusecegi-tarih-belli-oldu-43411908"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-abd-ye-gitti-3934592"
                 }
               ],
-              "time": "18:50"
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "Cumhurbaşkanı Erdoğan, Suudi Arabistan Veliaht Prensi ile görüştü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-prens-selman-ile-gorustu-1755211"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-veliaht-prens-muhammed-bin-selman-ile-gorustu-43411805"
-                }
-              ],
-              "time": "17:13"
+              "time": "11:32"
             }
           ]
         },
@@ -132,35 +100,73 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "Süper Lig'de Alanyaspor, Samsunspor'a 2-1 yenildi",
+              "text": "Süper Lig'de Rizespor, Başakşehir'i evinde 2-0 yendi",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/spor/corendon-alanyaspor-samsunspor-1-2-2999666"
+                  "url": "https://www.dha.com.tr/spor/caykur-rizespor-istanbul-basaksehir-fk-2-0-3000171"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/alanyaspor-1-2-samsunspor-super-lig-maci-ozeti-43411501"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/caykur-rizespor-basaksehir-mac-sonucu-iste-rize-basaksehir-maci-ozeti-super-lig-3934648"
                 }
               ],
-              "time": "18:10"
+              "time": "18:13"
             },
             {
               "id": "tr-spor-2",
-              "text": "Sivasspor, evinde Fatih Karagümrük'e 2-1 yenildi",
+              "text": "Süper Lig'de Göztepe, Konyaspor'u evinde 3-1 yendi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/sivasspor-1-fatih-karagumruk-2-mac-sonucu-3934471"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/spor/goztepe-tumosan-konyaspor-3-1-3000170"
                 },
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/spor/sivasspor-fatih-karagumruk-1-2-2999576"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/goztepe-3-1-konyaspor-super-lig-maci-ozeti-43412605"
                 }
               ],
-              "time": "15:58"
+              "time": "18:11"
+            },
+            {
+              "id": "tr-spor-3",
+              "text": "Süper Lig'de Kocaelispor, Gençlerbirliği'ni 2-1 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/spor/kocaelispor-genclerbirligi-2-1-3000084"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/kocaelispor-2-genclerbirligi-1-mac-sonucu-super-lig-3934632"
+                }
+              ],
+              "time": "15:59"
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "tr-ekonomi-1",
+              "text": "Asgari Ücret Tespit Komisyonu ikinci toplantısını 15 Aralık'ta yapacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/ekonomi/yeni-asgari-ucret-icin-takvim-isliyor-gozler-sali-gunune-cevrildi-2564233"
+                }
+              ],
+              "time": "13:20"
             }
           ]
         }
@@ -176,35 +182,57 @@
           "items": [
             {
               "id": "dn-son-dakika-1",
-              "text": "ABD'de camiye silahlı saldırı düzenlendi; ölenler oldu",
+              "text": "Endonezya'da askeri helikopter düştü; 6 personel öldü",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/abdde-camiye-saldiri-cuma-namazinda-muslumanlari-hedef-aldi-43411537"
+                  "url": "https://www.hurriyet.com.tr/dunya/endonezyada-askeri-helikopter-dustu-6-personel-oldu-43413126"
                 },
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/abdde-camiye-silahli-saldiri-1i-supheli-2-olu-1-yarali-2999308"
+                  "url": "https://www.dha.com.tr/dunya/endonezyada-askeri-helikopter-dustu-6-olu-1-yarali-3000107"
                 }
               ],
-              "time": "14:31"
+              "time": "19:38"
             },
             {
               "id": "dn-son-dakika-2",
-              "text": "Sırbistan'daki mühimmat fabrikası patlamasında en az 11 kişi öldü",
+              "text": "Sırbistan'daki mühimmat fabrikası patlamasında ölü sayısı 13'e yükseldi",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/sirbistanda-savunma-sanayii-fabrikasinda-patlama-11-olu-1600u-askin-yarali-2999376"
+                  "url": "https://www.dha.com.tr/dunya/sirbistandaki-muhimmat-fabrikasi-patlamasinda-hayatini-kaybedenlerin-sayisi-13e-yukseldi-3000023"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+                  "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
                 }
               ],
-              "time": "11:13"
+              "time": "14:17"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "dn-gundem-1",
+              "text": "Pentagon, UFO'lara ilişkin 81 yeni dosyayı yayımladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/pentagon-dan-ufo-lara-iliskin-81-yeni-dosya-3934628"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/galeri-pentagonun-ufo-belgeleri-duman-benzeri-cisim-uzayli-cesedi-carpisma-riski-1755317"
+                }
+              ],
+              "time": "15:16"
             }
           ]
         },
@@ -214,83 +242,51 @@
           "items": [
             {
               "id": "dn-politika-1",
-              "text": "Belçika Başbakanı De Wever istifa etti; hükümet düştü",
+              "text": "Eisenkot: 7 Ekim devlet soruşturma komisyonu yarın kabinede onaylanacak",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-1755215"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/eisenkot-duyurdu-7-ekim-sorusturmasi-yarin-onaylanacak-3934641"
                 },
                 {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/belcika-basbakani-de-weverin-istifasini-kral-philippe-kabul-etti-2999641"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
                 }
               ],
-              "time": "18:37"
+              "time": "16:56"
             },
             {
               "id": "dn-politika-2",
-              "text": "Irak, Rusya'dan S-400 almak istediği haberlerini yalanladı",
+              "text": "Vance: Küreselleşme dönemi sona erdi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/abd-baskan-yardimcisi-vance-kuresellesme-donemi-sona-erdi-1755314"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/iraktan-s-400-aciklamasi-talebimiz-yok-haberler-gercegi-yansitmiyor-1755209"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over"
                 }
               ],
-              "time": "17:39"
+              "time": "13:20"
             },
             {
               "id": "dn-politika-3",
-              "text": "Katalan lider Puigdemont, dokuz yıllık sürgünün ardından İspanya'ya döndü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/dokuz-yillik-surgunu-bitiren-carles-puigdemont-af-karariyla-ispanyaya-dondu-1755202"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"
-                }
-              ],
-              "time": "15:45"
-            },
-            {
-              "id": "dn-politika-4",
-              "text": "ABD Senatosu, hükümetin kapanmasını önleyen geçici bütçeyi onayladı",
+              "text": "Trump: Putin G20 Zirvesi'ne çevrim içi katılacak",
               "unverified": false,
               "sources": [
                 {
                   "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/abd-senatosu-hukumetin-kapanmasini-onleyen-gecici-butce-tasarisini-onayladi-2999412"
+                  "url": "https://www.dha.com.tr/dunya/trump-putinin-g20-zirvesine-cevrim-ici-katilacagini-acikladi-2999902"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+                  "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
                 }
               ],
-              "time": "11:55"
-            },
-            {
-              "id": "dn-politika-5",
-              "text": "Trump: Putin, yılbaşı için geçici ateşkesi kabul etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/trump-putin-yilbasi-ve-ortodoks-noeli-donemlerini-kapsayan-ateskesi-kabul-etti-2999319"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/son-dakika-putin-yilbasi-ateskesini-kabul-etti-3934324"
-                }
-              ],
-              "time": "10:39"
+              "time": "11:29"
             }
           ]
         }

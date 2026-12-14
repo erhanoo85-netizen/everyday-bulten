@@ -1,6 +1,6 @@
 # Bülten hazırlama görevi (zamanlanmış Claude görevi için talimat)
 
-Sürümler: sabah (08:00) ve akşam (20:00), Türkiye saati. Bu depoda yalnızca `docs/<slot>.json` değişir.
+Günde 4 yayın, Türkiye saati: 08:00 (sabah), 12:00 ve 16:00 (ogle; 16:00 öğleninkinin üzerine yazar), 20:00 (aksam). Bu depoda yalnızca `docs/<slot>.json` değişir.
 
 ## Adımlar
 1. Yalnızca sabit kaynaklara bak; tüm web'i tarama.
@@ -14,7 +14,7 @@ Sürümler: sabah (08:00) ve akşam (20:00), Türkiye saati. Bu depoda yalnızca
 6. Değişikliği ana dala gönder. Başaramazsan hiçbir şeyi zorlama, nedenini bildir.
 
 ## Kapsam (yayından önce kontrol et)
-- Önce depodaki mevcut docs/sabah.json ve docs/aksam.json dosyalarını oku. Son 24 saatin ölüm, büyük kaza, afet ve ülke çapında önemli haberleri önceki sürümde geçmiş olsa da yeni sürümde kalsın (yeniden doğrulayarak, varsa güncel bilgiyle).
+- Önce depodaki mevcut docs/sabah.json, docs/ogle.json ve docs/aksam.json dosyalarını (olanları) oku. Son 24 saatin ölüm, büyük kaza, afet ve ülke çapında önemli haberleri önceki sürümde geçmiş olsa da yeni sürümde kalsın (yeniden doğrulayarak, varsa güncel bilgiyle).
 - Seçmeden önce kaynakların son dakika ve manşet sayfalarını tara; yalnızca RSS akışıyla yetinme.
 - Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi ve en az 6 madde hedefle.
 - Hedefe ulaşmak için doğrulama kuralları gevşetilmez. Ulaşamazsan eksik yayınla ve raporda nedenini yaz.

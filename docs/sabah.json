@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-13-sabah",
-    "date": "2026-12-13",
+    "id": "2026-12-14-sabah",
+    "date": "2026-12-14",
     "slot": "sabah",
-    "generatedAt": "2026-12-13T08:19:00+03:00",
-    "publishedAt": "2026-12-13T08:19:00+03:00"
+    "generatedAt": "2026-12-14T08:14:46+03:00",
+    "publishedAt": "2026-12-14T08:14:46+03:00"
   },
   "regions": [
     {
@@ -18,51 +18,51 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Çağla Tuğaltay cinayeti soruşturmasında 2 şüpheli tutuklandı",
+              "text": "Tekirdağ'da otomobil park halindeki TIR'a çarptı; 4 kişi öldü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-2-kisi-tutuklandi-1755220"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/feci-kaza-tekirdagda-otomobil-tira-carpti-4-olu-1-yarali-43413353"
                 },
                 {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/son-dakika-cagla-tugaltay-sorusturmasinda-2-tutuklama-5-adli-kontrol-p389072"
+                  "url": "https://www.sozcu.com.tr/tekirdagda-otomobil-park-halindeki-tira-carpti-4-olu-1-agir-yarali-p389361"
                 }
               ],
-              "time": "19:52"
+              "time": "05:41"
             },
             {
               "id": "tr-son-dakika-2",
-              "text": "Samsun'da araç uçuruma yuvarlandı; 2 kişi öldü",
+              "text": "Düzce'de toprak kayması nedeniyle 10 katlı bina boşaltıldı",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/samsun-da-minibus-200-metrelik-ucuruma-yuvarlandi-2-olu-3934502"
+                  "url": "https://www.haberturk.com/duzcede-toprak-kaymasi-70-kisi-tahlile-edildi-3934721"
                 },
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/samsun-da-otomobil-300-metrelik-ucuruma-yuvarlandi-2-olu-2564374"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/duzcede-toprak-kaymasi-10-katli-bina-tahliye-edildi-p389358"
                 }
               ],
-              "time": "18:28"
+              "time": "03:22"
             },
             {
               "id": "tr-son-dakika-3",
-              "text": "Büyükçekmece'de istinat duvarı çöktü; bir site tahliye edildi",
+              "text": "Kar ve buzlanma nedeniyle bazı illerde eğitime ara verildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-haberler-istanbul-buyukcekmecede-istinat-duvari-coktu-10-apartman-tahliye-edildi-3934489"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/son-dakika-egitime-kar-tatili-p389354"
                 },
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/buyukcekmece-de-istinat-duvari-coktu-8-daire-tahliye-edildi-2564373"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/uc-ilde-egitime-kar-engeli-1755376"
                 }
               ],
-              "time": "17:22"
+              "time": "01:26"
             }
           ]
         },
@@ -72,35 +72,19 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "12 ilaç daha geri ödeme kapsamına alındı; 7'si kanser ilacı",
+              "text": "Fethiye'de şiddetli sağanak sonrası ekipler seferber oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/7-kanser-ilaci-ve-5-yenilikci-ilac-icin-geri-odeme-duzenlemesi-2564395"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-fethiye-de-siddetli-saganak-sonrasi-sel-3934618"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/12-ilac-daha-geri-odeme-kapsamina-alindi-bakan-memisoglu-duyurdu-p389095"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/video-fethiyede-yagis-sonrasi-ekipler-seferber-oldu-1755345"
                 }
               ],
-              "time": "21:22"
-            },
-            {
-              "id": "tr-gundem-2",
-              "text": "Bakan Çiftçi: Kuvvetli yağışlara karşı 27 bin 895 personel teyakkuzda",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-27-bin-895-personel-10-bin-360-arac-teyakkuz-halinde-43411956"
-                },
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/bakan-ciftci-27-bin-895-personel-10-bin-360-arac-teyakkuz-halinde-2999705"
-                }
-              ],
-              "time": "19:51"
+              "time": "14:05"
             }
           ]
         },
@@ -110,51 +94,35 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Dışişleri Bakanı Fidan: Türkiye, suni tercihlere mahkum bir ülke değil",
+              "text": "Erdoğan, G20 Zirvesi için Miami'ye ulaştı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-turkiye-suni-tercihlere-mahkum-ve-mecbur-kalacak-bir-ulke-degil/4157078"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-abd-ye-ulasti-3934718"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/disisleri-bakani-hakan-fidan-tbmm-de-turkiye-nin-dis-politika-onceliklerini-acikladi-3934526"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/erdogan-g20-zirvesi-icin-miamiye-geldi-p389355"
                 }
               ],
-              "time": "22:35"
+              "time": "01:39"
             },
             {
               "id": "tr-politika-2",
-              "text": "Bakan Çiftçi: Görevine iade edilen belediye başkanlarında yeni iadeler olabilir",
+              "text": "DMM: Türkiye'nin başka bir ülkeye uçak hibe ettiği iddiası gerçeği yansıtmıyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-gorevine-iade-edilen-belediye-baskanlarina-iliskin-aciklama-yeni-iadeler-olabilir-43411975"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/dmmden-turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-yalanlama-1755380"
                 },
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/icisleri-bakani-ciftci-den-gorevine-iade-edilen-belediye-baskanlarina-iliskin-aciklama-yeni-iadeler-olabilir-2564390"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/dmm-den-ucak-hibe-edildigi-iddialarina-yanit-p389350"
                 }
               ],
-              "time": "20:13"
-            },
-            {
-              "id": "tr-politika-3",
-              "text": "Beyaz Saray: Trump, G20 Zirvesi'nde Erdoğan ile ikili görüşme yapacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/beyaz-saray-trump-g20-liderler-zirvesinde-cumhurbaskani-erdogan-ile-ikili-gorusme-yapacak/4156990"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-ve-trump-g20-liderler-zirvesi-nde-gorusecek-3934521"
-                }
-              ],
-              "time": "19:52"
+              "time": "00:54"
             }
           ]
         },
@@ -164,51 +132,51 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "Eczacıbaşı, Kulüpler Dünya Şampiyonası'nda finale çıktı",
+              "text": "VakıfBank, Dünya Kulüpler Şampiyonası finalinde Eczacıbaşı'nı 3-0 yenerek şampiyon oldu",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/eczacibasi-peron-istanbul-sesi-volei-bauru-mac-sonucu-ve-ozeti-kulupler-dunya-sampiyonasi-3934555"
+                  "url": "https://www.haberturk.com/vakifbank-dunya-kulupler-sampiyonasinda-5-kez-sampiyon-oldu-3934723-spor"
                 },
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/eczacibasi-dunya-sampiyonasi-nda-finalde-2564424"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/eczacibasi-peron-istanbul-0-3-vakifbank-mac-ozeti-fivb-kadinlar-dunya-kulupler-sampiyonasi-finali-43413376"
                 }
               ],
-              "time": "00:12"
+              "time": "04:14"
             },
             {
               "id": "tr-spor-2",
-              "text": "Süper Lig'de Galatasaray, Eyüpspor'u deplasmanda 4-0 yendi",
+              "text": "La Liga'da Real Madrid, Osasuna'yı 5-0 yendi; Arda Güler gol attı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-konuk-oldugu-eyupsporu-4-0-yendi/4156993"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/real-madrid-osasuna-mac-sonucu-iste-real-madrid-osasuna-maci-ozeti-ve-golleri-ispanya-laliga-3934711"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/eyupspor-galatasaray-mac-sonucu-iste-eyup-gs-maci-ozeti-ve-golleri-trendyol-super-lig-3934372"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/arda-guler-firtinasi-esmeye-devam-ediyor-yildizlastigi-gecede-real-madrid-5-golle-kazandi-p389351"
                 }
               ],
-              "time": "20:59"
+              "time": "00:38"
             },
             {
               "id": "tr-spor-3",
-              "text": "Süper Lig'de Samsunspor, deplasmanda Alanyaspor'u 2-1 yendi",
+              "text": "Süper Lig'de Fenerbahçe, Trabzonspor'u 3-1 yendi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/alanyaspor-samsunspor-mac-sonucu-iste-alanyaspor-samsunspor-maci-ozeti-ve-golleri-super-lig-3934496"
+                  "url": "https://www.haberturk.com/spor/fenerbahce-trabzonspor-mac-sonucu-iste-fb-ts-maci-ozeti-ve-golleri-trendyol-super-lig-3934568"
                 },
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/samsunspor-alanya-da-iki-golle-guldu-2564369"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-trabzonspor-macini-yazdilar-derbiyi-tek-elle-kazandi-greenwooda-dokunmamali-43413357"
                 }
               ],
-              "time": "18:02"
+              "time": "21:12"
             }
           ]
         },
@@ -218,19 +186,19 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "Bakan Şimşek: Tasfiye edilen fonlarda yaklaşık 445 bin kişiye 200 milyar lira ödendi",
+              "text": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yarın yapacak",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-tasfiye-kapsaminda-123-fonda-444-bin-995-kisiye-200-milyar-lira-odenmistir/4157048"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/son-dakika-bakan-simsek-ten-fon-odemeleri-aciklamasi-3934514"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/ekonomi/yeni-asgari-ucret-icin-takvim-isliyor-gozler-sali-gunune-cevrildi-2564233"
                 }
               ],
-              "time": "21:35"
+              "time": "13:20"
             }
           ]
         }
@@ -246,57 +214,51 @@
           "items": [
             {
               "id": "dn-son-dakika-1",
-              "text": "Milwaukee'de camiye silahlı saldırı; gönüllü güvenlik görevlisi hayatını kaybetti",
+              "text": "Çin'in Gansu eyaletinde 5,8 büyüklüğündeki depremde en az 39 kişi öldü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdde-camiye-duzenlenen-saldirida-hayatini-kaybeden-gonullu-guvenlik-gorevlisinin-kahramanligi-gundemde/4157058"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/cinde-deprem-en-az-39-olu-1755385"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing"
+                  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
                 }
               ],
-              "time": "21:58"
+              "time": "05:34"
             },
             {
               "id": "dn-son-dakika-2",
-              "text": "Sırbistan'daki mühimmat fabrikası patlamasında 11 kişi öldü",
+              "text": "Endonezya'da askeri helikopter düştü; 6 asker öldü",
               "unverified": false,
               "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/sirbistanda-savunma-sanayii-fabrikasinda-patlama-11-olu-1600u-askin-yarali-2999376"
-                },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+                  "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/endonezya-da-askeri-helikopterin-dusmesi-sonucu-6-personel-oldu-p389305"
                 }
               ],
-              "time": "11:13"
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
+              "time": "01:00"
+            },
             {
-              "id": "dn-gundem-1",
-              "text": "Almanya'da yaklaşık 130 bin kişi AfD'nin yasaklanması için gösteri yaptı",
+              "id": "dn-son-dakika-3",
+              "text": "Sırbistan'daki mühimmat fabrikası patlamasında en az 13 kişi öldü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/almanyada-yaklasik-130-bin-kisi-afdnin-yasaklanmasi-icin-gosteri-duzenledi/4157054"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/sirbistan-da-muhimmat-fabrikasindaki-patlamada-can-kaybi-artiyor-3934701"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/almanya-da-afd-yasaklansin-protestosu-3934543"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/galeri-sirbistandaki-facia-kaza-mi-sabotaj-mi-bilanco-agirlasiyor-1755296"
                 }
               ],
-              "time": "22:52"
+              "time": "23:16"
             }
           ]
         },
@@ -306,51 +268,57 @@
           "items": [
             {
               "id": "dn-politika-1",
-              "text": "İsrail'de Eisenkot hükümeti destekçileri ve karşıtları aynı gün gösteri yaptı",
+              "text": "İsrail Başbakanı Eisenkot'un gelecek hafta Trump ile görüşmesi bekleniyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/israil-de-eisenkot-ve-netanyahu-destekcileri-sokakta-3934556"
+                  "url": "https://www.haberturk.com/dunya/israil-basini-eisenkot-gelecek-hafta-trump-ile-gorusecek-3934729"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+                  "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
                 }
               ],
-              "time": "00:49"
+              "time": "07:26"
             },
             {
               "id": "dn-politika-2",
-              "text": "Belçika Başbakanı De Wever istifa etti; hükümet düştü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/basbakan-istifa-etti-belcika-da-koalisyon-dagildi-3934487"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/dunya/belcika-da-hukumet-dustu-basbakan-de-wever-in-ikinci-istifasi-kabul-edildi-2564367"
-                }
-              ],
-              "time": "17:17"
-            },
-            {
-              "id": "dn-politika-3",
-              "text": "Katalan lider Puigdemont, dokuz yıllık sürgünün ardından İspanya'ya döndü",
+              "text": "Trump, İran'a karşı saldırıya geçebileceklerini söyledi",
               "unverified": false,
               "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/dokuz-yillik-surgunu-bitiren-carles-puigdemont-af-karariyla-ispanyaya-dondu-1755202"
+                  "url": "https://www.ntv.com.tr/dunya/trumptan-iran-tehdidi-saldiriya-gecebiliriz-1755384"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/trumptan-irana-tehdit-saldiriya-gecebiliriz-p389363"
+                }
+              ],
+              "time": "05:08"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "dn-spor-1",
+              "text": "Premier Lig'de Crystal Palace, Manchester United'ı 2-1 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/manchester-united-deplasmanda-kayip-dibe-demir-atti-p389343"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"
+                  "url": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar"
                 }
               ],
-              "time": "15:45"
+              "time": "00:08"
             }
           ]
         }

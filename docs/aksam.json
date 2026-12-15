@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-14-aksam",
-    "date": "2026-12-14",
+    "id": "2026-12-15-aksam",
+    "date": "2026-12-15",
     "slot": "aksam",
-    "generatedAt": "2026-12-14T20:25:00+03:00",
-    "publishedAt": "2026-12-14T20:25:00+03:00"
+    "generatedAt": "2026-12-15T20:35:00+03:00",
+    "publishedAt": "2026-12-15T20:35:00+03:00"
   },
   "regions": [
     {
@@ -18,51 +18,51 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Tekirdağ'da otomobil park halindeki TIR'a çarptı; 4 kişi öldü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/feci-kaza-tekirdagda-otomobil-tira-carpti-4-olu-1-yarali-43413353"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/tekirdagda-otomobil-park-halindeki-tira-carpti-4-olu-1-agir-yarali-p389361"
-                }
-              ],
-              "time": "05:41"
-            },
-            {
-              "id": "tr-son-dakika-2",
-              "text": "Düzce'de toprak kayması nedeniyle 10 katlı bina boşaltıldı",
+              "text": "Trump: F-35 ve F-16'lar hazır, Türkiye'ye en kısa sürede teslim edilecek",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/duzcede-toprak-kaymasi-70-kisi-tahlile-edildi-3934721"
+                  "url": "https://www.haberturk.com/dunya/son-dakika-trump-tan-erdogan-a-f-35f-16-lar-hazir-3935213"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/duzcede-toprak-kaymasi-10-katli-bina-tahliye-edildi-p389358"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/zengezur-koridoru-icin-imzalar-atiliyor-6-lider-ayni-masada-43415373"
                 }
               ],
-              "time": "03:22"
+              "time": "18:25"
             },
             {
-              "id": "tr-son-dakika-3",
-              "text": "Kar ve buzlanma nedeniyle bazı illerde eğitime ara verildi",
+              "id": "tr-son-dakika-2",
+              "text": "Beyoğlu'nda metruk bina çöktü; enkaz altındaki 1 kişi kurtarıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/son-dakika-egitime-kar-tatili-p389354"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/beyoglunda-3-katli-metruk-bina-coktu-1-kisiyi-arama-calismalari-suruyor-43415001"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/uc-ilde-egitime-kar-engeli-1755376"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/beyoglu-nda-metruk-bina-coktu-1-kisi-enkazdan-cikarildi-3935131"
                 }
               ],
-              "time": "01:26"
+              "time": "13:44"
+            },
+            {
+              "id": "tr-son-dakika-3",
+              "text": "MHP MYK üyesi Fatih Çetinkaya'nın oğlu Ankara'da trafik kazasında öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/mhp-myk-uyesi-fatih-cetinkaya-nin-aci-gunu-oglu-atilla-cetinkaya-ankara-daki-trafik-kazasinda-hayatini-kaybetti-3935078"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/mhpli-fatih-cetinkayanin-aci-gunu-oglu-kazada-yasamini-yitirdi-43414730"
+                }
+              ],
+              "time": "11:18"
             }
           ]
         },
@@ -72,19 +72,35 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "İş insanı Abdullah Kiğılı hayatını kaybetti",
+              "text": "66 ilde yasa dışı bahis operasyonu: 1.526 şüpheliden 1.012'si yakalandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/66-ilde-yasa-disi-bahis-operasyonu-bin-12-supheli-yakalandi-bakan-ciftci-ile-bakan-gurlekten-aciklama-43414799"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-bakan-gurlek-yasa-disi-bahisin-finansal-damarlarini-kesiyoruz-3935099"
+                }
+              ],
+              "time": "12:04"
+            },
+            {
+              "id": "tr-gundem-2",
+              "text": "Adalet Bakanı Gürlek: 13 ilde yasa dışı ameliyat operasyonunda 39 kişi gözaltına alındı",
               "unverified": false,
               "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/is-insani-abdullah-kigili-hayatini-kaybetti-1755427"
+                  "url": "https://www.ntv.com.tr/turkiye/13-ilde-yasa-disi-ameliyat-operasyonu-dort-doktor-dahil-39-kisi-gozaltina-alindi-1755568"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/abdullah-kigili-son-yolcuguna-ugurlandi-p389550"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/istanbul-merkezli-13-ilde-yasa-disi-ameliyat-operasyonu-39-gozalti-43414468"
                 }
               ],
-              "time": "10:05"
+              "time": "09:01"
             }
           ]
         },
@@ -94,35 +110,35 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Erdoğan, Miami'deki G20 Liderler Zirvesi'ne katıldı",
+              "text": "Türkiye ile Mısır arasında Savunma İş Birliği Yol Haritası imzalandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cumhurbaskani-recep-tayyip-erdogan-miami-deki-g20-zirvesinde-3934934"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/msbden-aciklama-turkiye-ile-misir-arasinda-savunma-is-birligi-yol-haritasi-imzalandi-43415249"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/miami-g-20-zirvesi-14-aralik-2026-p389609"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/turkiye-ile-misir-arasinda-onemli-imza-savunma-is-birligi-yol-haritasi-imzalandi-3935192"
                 }
               ],
-              "time": "19:37"
+              "time": "16:20"
             },
             {
               "id": "tr-politika-2",
-              "text": "DMM: Türkiye'nin başka bir ülkeye uçak hibe ettiği iddiası gerçeği yansıtmıyor",
+              "text": "Bahçeli: Dilimizi yaşatmak tarihimize sahip çıkmaktır",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/dmmden-turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-yalanlama-1755380"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bahceliden-turk-dunyasina-birlik-mesaji-dilimizi-yasatmak-ortak-gorevimiz-43415053"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/dmm-den-ucak-hibe-edildigi-iddialarina-yanit-p389350"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/bahceli-den-dunya-turk-dili-ailesi-gunu-mesaji-dilimizi-yasatmak-tarihimize-sahip-cikmaktir-3935149"
                 }
               ],
-              "time": "00:54"
+              "time": "14:22"
             }
           ]
         },
@@ -132,51 +148,19 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "VakıfBank, Dünya Kulüpler Şampiyonası finalinde Eczacıbaşı'nı 3-0 yenerek şampiyon oldu",
+              "text": "Dünya şampiyonu VakıfBank Voleybol Takımı yurda döndü",
               "unverified": false,
               "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/vakifbank-dunya-kulupler-sampiyonasinda-5-kez-sampiyon-oldu-3934723-spor"
-                },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/eczacibasi-peron-istanbul-0-3-vakifbank-mac-ozeti-fivb-kadinlar-dunya-kulupler-sampiyonasi-finali-43413376"
-                }
-              ],
-              "time": "04:14"
-            },
-            {
-              "id": "tr-spor-2",
-              "text": "La Liga'da Real Madrid, Osasuna'yı 5-0 yendi; Arda Güler gol attı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/real-madrid-osasuna-mac-sonucu-iste-real-madrid-osasuna-maci-ozeti-ve-golleri-ispanya-laliga-3934711"
+                  "url": "https://www.hurriyet.com.tr/sporarena/dunya-sampiyonu-vakifbank-yurda-dondu-43415115"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/arda-guler-firtinasi-esmeye-devam-ediyor-yildizlastigi-gecede-real-madrid-5-golle-kazandi-p389351"
-                }
-              ],
-              "time": "00:38"
-            },
-            {
-              "id": "tr-spor-3",
-              "text": "Süper Lig'de Fenerbahçe, Trabzonspor'u 3-1 yendi",
-              "unverified": false,
-              "sources": [
-                {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/fenerbahce-trabzonspor-mac-sonucu-iste-fb-ts-maci-ozeti-ve-golleri-trendyol-super-lig-3934568"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-trabzonspor-macini-yazdilar-derbiyi-tek-elle-kazandi-greenwooda-dokunmamali-43413357"
+                  "url": "https://www.haberturk.com/spor/kulupler-dunya-sampiyonu-vakifbank-yurda-dondu-3935127"
                 }
               ],
-              "time": "21:12"
+              "time": "14:56"
             }
           ]
         },
@@ -186,19 +170,27 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "Asgari Ücret Tespit Komisyonu ikinci toplantısını 15 Aralık'ta yapacak",
+              "text": "Ticaret Bakanlığı: Lisanslı depoda ürün eksikliği tespit edilen şirket hakkında suç duyurusu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-15-aralikta-yapilacak-1755306"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/ekonomi/yeni-asgari-ucret-icin-takvim-isliyor-gozler-sali-gunune-cevrildi-2564233"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligindan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama/4160280"
                 }
               ],
-              "time": "13:20"
+              "time": "20:06"
+            },
+            {
+              "id": "tr-ekonomi-2",
+              "text": "Borsa İstanbul günü yüzde 0,08 artışla 10.896,56 puandan tamamladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4160144"
+                }
+              ],
+              "time": "18:29"
             }
           ]
         }
@@ -214,35 +206,34 @@
           "items": [
             {
               "id": "dunya-son-dakika-1",
-              "text": "Çin'in Gansu eyaletindeki 5,8 büyüklüğünde depremde ölü sayısı 61'e yükseldi",
+              "text": "Rusya ile Ukrayna arasında 500'er esirin değiş tokuşu yapıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/cinde-deprem-en-az-39-olu-1755385"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says"
+                }
+              ],
+              "time": "19:18"
+            },
+            {
+              "id": "dunya-son-dakika-2",
+              "text": "Çin'in kuzeybatısındaki depremde çok sayıda kişi hayatını kaybetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/cin-de-deprem-cok-sayida-can-kaybi-var-3934752"
                 },
                 {
                   "title": "Al Jazeera",
                   "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
                 }
-              ],
-              "time": "05:34"
-            },
-            {
-              "id": "dunya-son-dakika-2",
-              "text": "Sırbistan'daki mühimmat fabrikası patlamasında ölü sayısı 14'e yükseldi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/sirbistan-da-muhimmat-fabrikasindaki-patlamada-can-kaybi-artiyor-3934701"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/galeri-sirbistandaki-facia-kaza-mi-sabotaj-mi-bilanco-agirlasiyor-1755296"
-                }
-              ],
-              "time": "23:16"
+              ]
             }
           ]
         },
@@ -252,51 +243,19 @@
           "items": [
             {
               "id": "dunya-politika-1",
-              "text": "Trump'ın ev sahipliğindeki G20 Liderler Zirvesi Florida'da başladı",
+              "text": "AB Yüksek Temsilcisi Kallas: İsrail'deki yeni hükümet değişim istiyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/liderler-g20-zirvesi-icin-miamide-masada-ticaret-ve-savaslar-var-1755514"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/15/eu-reviews-plan-to-suspend-israeli-start-ups-from-research-programme-as-reset-takes-first-steps"
                 }
               ],
-              "time": "18:46"
-            },
-            {
-              "id": "dunya-politika-2",
-              "text": "Rusya, Noel ve yılbaşı tatili için Ukrayna'da ateşkes uygulayacağını duyurdu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/rusya-ve-ukrayna-dan-ateskes-duyurusu-3-gun-surecek-saatleri-belli-oldu-p389579"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
-                }
-              ],
-              "time": "16:34"
-            },
-            {
-              "id": "dunya-politika-3",
-              "text": "İsrail hükümeti 7 Ekim için devlet soruşturma komisyonu kurulmasını onayladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/eisenkot-hukumeti-7-ekim-komisyonu-kurulmasini-onayladi-1755482"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
-                }
-              ],
-              "time": "13:54"
+              "time": "19:12"
             }
           ]
         },
@@ -306,51 +265,19 @@
           "items": [
             {
               "id": "dunya-spor-1",
-              "text": "İtalya Futbol Federasyonu başkanlığına Adriano Galliani seçildi",
+              "text": "Feyenoord'da teknik direktör Giovanni van Bronckhorst istifa etti",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/italya-futbol-federasyonu-baskanligina-galliani-secildi-3934918"
+                  "url": "https://www.haberturk.com/spor/feyenoord-da-giovanni-van-bronckhorst-istifa-etti-3935125"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/galatasarayin-rakibi-feyenoordda-beklenen-istifa-giovanni-van-bronckhorst-ayrildi-43414960"
                 }
               ],
-              "time": "18:22"
-            },
-            {
-              "id": "dunya-spor-2",
-              "text": "Ferrari takım patronu Frederic Vasseur görevinden istifa etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/formula-1-takimlarindan-ferrari-de-takim-patronu-frederic-vasseur-gorevini-birakti-3934844"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal"
-                }
-              ],
-              "time": "13:51"
-            },
-            {
-              "id": "dunya-spor-3",
-              "text": "Premier Lig'de Crystal Palace, Manchester United'ı 2-1 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/manchester-united-deplasmanda-kayip-dibe-demir-atti-p389343"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar"
-                }
-              ],
-              "time": "00:08"
+              "time": "13:39"
             }
           ]
         }

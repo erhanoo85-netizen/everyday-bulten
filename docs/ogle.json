@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "id": "2026-12-15-ogle",
+    "date": "2026-12-15",
+    "slot": "ogle",
+    "generatedAt": "2026-12-15T12:20:00+03:00",
+    "publishedAt": "2026-12-15T12:20:00+03:00"
+  },
+  "regions": [
+    {
+      "id": "turkiye",
+      "title": "Türkiye",
+      "sections": [
+        {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "tr-son-dakika-1",
+              "text": "Meteoroloji Marmara ve Kıyı Ege için fırtına uyarısı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/meteoroloji-ve-akom-uyardi-persembe-gunu-basliyor-istanbulda-da-etkili-olacak-bircok-ilde-kuvvetli-yagis-firtina-ve-cig-tehlikesi-43414437"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/yurt-genelinde-yagisli-hava-etkili-olacak-marmara-ve-kiyi-egeye-firtina-uyarisi-3934992"
+                }
+              ],
+              "time": "07:51"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "tr-gundem-1",
+              "text": "Adalet Bakanı Gürlek: 13 ilde yasa dışı ameliyat operasyonunda 39 kişi gözaltına alındı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/13-ilde-yasa-disi-ameliyat-operasyonu-dort-doktor-dahil-39-kisi-gozaltina-alindi-1755568"
+                }
+              ],
+              "time": "09:01"
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "tr-politika-1",
+              "text": "Ceyhan Belediye Başkanı Kadir Aydar görevinden istifa etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/kadir-aydar-ceyhan-belediye-baskanligi-gorevinden-istifa-ediyorum-1755613"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/kadir-aydar-ceyhan-belediye-baskanligi-gorevinden-istifa-etti-p389727"
+                }
+              ],
+              "time": "10:04"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "tr-spor-1",
+              "text": "Süper Lig'de Gaziantep FK, Beşiktaş'a 3-1 yenildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/besiktas-deplasmanda-sonunda-huzur-buldu-43414362"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/besiktas-deplasmandan-3-puanla-ayrildi/4158738"
+                }
+              ],
+              "time": "02:33"
+            },
+            {
+              "id": "tr-spor-2",
+              "text": "Kenan Yıldız sakatlık dönüşünde Juventus, Monza'ya 2-1 yenildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/sporskor/kenan-113-gun-sonra-sahalara-dondu-juventus-sahasinda-monzaya-yenildi-1755526"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/kenan-yildiz-in-donus-macinda-juventus-a-evinde-monza-darbesi-p389652"
+                }
+              ],
+              "time": "00:54"
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "tr-ekonomi-1",
+              "text": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/asgari-ucret-icin-ikinci-toplanti-sona-erdi-1755529"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-asgari-ucret-2027-ne-zaman-aciklanacak-ocak-2027-asgari-ucret-zam-orani-ne-kadar-olacak-net-ve-brut-asgari-ucret-zam_ID102305971/"
+                }
+              ],
+              "time": "11:10"
+            },
+            {
+              "id": "tr-ekonomi-2",
+              "text": "Benzin ve motorine indirim bekleniyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/galeri-benzin-ve-motorine-indirim-1755563"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-benzine-ve-motorine-mazota-indirim-geliyor-akaryakit-fiyatlari-15-aralik-2026_ID102305996/"
+                }
+              ],
+              "time": "08:47"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "sections": [
+        {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "dunya-son-dakika-1",
+              "text": "Hürmüz Boğazı'nda petrol tankerleri hasar gördü; İran olayları duyurdu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-hurmuz-de-6-nci-petrol-tankeri-alev-aldi-3934952"
+                }
+              ]
+            },
+            {
+              "id": "dunya-son-dakika-2",
+              "text": "Çin'in Gansu eyaletindeki 5,8 büyüklüğünde depremde en az 39 kişi öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/cin-de-deprem-cok-sayida-can-kaybi-var-3934752"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+                }
+              ],
+              "time": "09:58"
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "dunya-politika-1",
+              "text": "Emine Erdoğan, Melania Trump'ın G20 kapsamındaki etkinliğine katıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/emine-erdogan-melania-trumpin-duzenledigi-etkinlige-katildi-1755543"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/emine-erdogan-g20-liderler-zirvesi-kapsaminda-melania-trump-in-ev-sahipliginde-duzenlenen-yemege-katildi-3935064"
+                }
+              ],
+              "time": "07:25"
+            },
+            {
+              "id": "dunya-politika-2",
+              "text": "Trump'ın ev sahipliğindeki G20 Liderler Zirvesi Florida'da başladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/liderler-g20-zirvesi-icin-miamide-masada-ticaret-ve-savaslar-var-1755514"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+                }
+              ],
+              "time": "18:46"
+            },
+            {
+              "id": "dunya-politika-3",
+              "text": "Rusya, Noel ve yılbaşı tatili için Ukrayna'da ateşkes uygulayacağını duyurdu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/rusya-ve-ukrayna-dan-ateskes-duyurusu-3-gun-surecek-saatleri-belli-oldu-p389579"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+                }
+              ],
+              "time": "16:34"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "dunya-spor-1",
+              "text": "İtalya Futbol Federasyonu başkanlığına Adriano Galliani seçildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/italya-futbol-federasyonu-baskanligina-galliani-secildi-3934918"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation"
+                }
+              ],
+              "time": "18:22"
+            },
+            {
+              "id": "dunya-spor-2",
+              "text": "Ferrari takım patronu Frederic Vasseur görevinden istifa etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/formula-1-takimlarindan-ferrari-de-takim-patronu-frederic-vasseur-gorevini-birakti-3934844"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal"
+                }
+              ],
+              "time": "13:51"
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "dunya-ekonomi-1",
+              "text": "Bitcoin satış baskısıyla 46 bin doların altına geriledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/bitcoinde-kan-kaybi-suruyor-1755544"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/kripto-paralarda-satis-baskisi-bitcoin-dibi-gordu-p389670"
+                }
+              ],
+              "time": "07:25"
+            },
+            {
+              "id": "dunya-ekonomi-2",
+              "text": "ABD ile Hindistan arasında 500 milyar dolarlık ticaret anlaşması duyuruldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/abd-ile-hindistan-dan-simdiye-kadarki-en-buyuk-ticaret-anlasmasi-3934989"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+                }
+              ],
+              "time": "03:02"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

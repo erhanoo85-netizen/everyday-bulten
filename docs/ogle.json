@@ -4,8 +4,8 @@
     "id": "2026-12-16-ogle",
     "date": "2026-12-16",
     "slot": "ogle",
-    "generatedAt": "2026-12-16T12:11:16+03:00",
-    "publishedAt": "2026-12-16T12:11:16+03:00"
+    "generatedAt": "2026-12-16T16:12:00+03:00",
+    "publishedAt": "2026-12-16T16:12:00+03:00"
   },
   "regions": [
     {
@@ -18,19 +18,35 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Beyoğlu'nda metruk bina çöktü; enkaz altındaki 1 kişi kurtarıldı",
+              "text": "Antalya Valiliği: Gazipaşa-Alanya Havalimanı'ndaki uçak için bomba ihbarı asılsız",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/antalya-valiligi-gazipasa-alanya-havalimanindaki-ucaga-yonelik-patlayici-ihbarinin-asilsiz-oldugunu-bildirdi/4161202"
+                }
+              ],
+              "time": "14:30"
+            },
+            {
+              "id": "tr-son-dakika-2",
+              "text": "Malatya'da deprem oldu",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/beyoglunda-3-katli-metruk-bina-coktu-1-kisiyi-arama-calismalari-suruyor-43415001"
+                  "url": "https://www.hurriyet.com.tr/gundem/malatyada-4-7-buyuklugunde-deprem-43416248"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/beyoglu-nda-metruk-bina-coktu-1-kisi-enkazdan-cikarildi-3935131"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-malatya-da-48-buyuklugunde-deprem-3935412"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/malatyada-4-7-buyuklugunde-deprem/4161157"
                 }
               ],
-              "time": "13:44"
+              "time": "13:52"
             }
           ]
         },
@@ -40,107 +56,19 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "İçişleri: 54 ilde nitelikli dolandırıcılık operasyonlarında 185 şüpheli yakalandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/54-ilde-2-milyar-liralik-dolandiricilik-operasyonu-185-gozalti-43416006"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/icisleri-bakanligi-duyurdu-54-ilde-nitelikli-dolandiricilik-operasyonlarinda-185-supheli-yakalandi-3935373"
-                }
-              ],
-              "time": "11:44"
-            },
-            {
-              "id": "tr-gundem-2",
-              "text": "Van'daki öğrenci ölümü soruşturmasında 9 yurt ve güvenlik görevlisi hakkında iddianame",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/rojin-kabais-sorusturmasinda-yurt-ve-guvenlik-gorevlilerine-gorevi-kotuye-kullanma-suclamasi-3935370"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/rojin-kabais-sorusturmasinda-yeni-gelisme-9-kisiye-hapis-istemi-p390098"
-                }
-              ],
-              "time": "11:34"
-            }
-          ]
-        },
-        {
-          "id": "politika",
-          "title": "Politika",
-          "items": [
-            {
-              "id": "tr-politika-1",
-              "text": "Dışişleri, Pakistan'ın Belucistan eyaletindeki terör saldırısını kınadı",
+              "text": "İçişleri: Son iki haftadaki uyuşturucu operasyonlarında 1.194 zanlı tutuklandı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-pakistanda-dun-gerceklestirilen-teror-saldirisini-siddetle-kinadi/4160961"
+                  "url": "https://www.aa.com.tr/tr/gundem/yurt-genelinde-son-iki-haftadaki-uyusturucu-operasyonlarinda-1194-zanli-tutuklandi/4161195"
                 },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/disislerinden-pakistandaki-teror-saldirisina-kinama-p390091"
-                }
-              ],
-              "time": "11:38"
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "Cumhurbaşkanı Erdoğan ABD'deki temaslarının ardından yurda döndü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-abddeki-temaslarinin-ardindan-yurda-dondu/4160944"
-                }
-              ],
-              "time": "11:25"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "tr-spor-1",
-              "text": "Süper Lig'den 11 kulüp, TFF tarafından PFDK'ye sevk edildi",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/super-lig-den-11-kulup-pfdk-ya-sevk-edildi-3935337"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/super-ligden-11-kulup-pfdkye-sevk-edildi-43415934"
+                  "url": "https://www.haberturk.com/gundem/icisleri-bakanligi-acikladi-uyusturucu-operasyonlarinda-1194-supheli-tutuklandi-3935426"
                 }
               ],
-              "time": "10:34"
-            },
-            {
-              "id": "tr-spor-2",
-              "text": "Fenerbahçe Tarfin, EuroLeague'de Hapoel Tel Aviv'i 75-65 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/hapoel-tel-aviv-fenerbahce-tarfin-mac-sonucu-ve-ozeti-euroleague-hapoel-fb-mac-skoru-ve-ozeti-3935264"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-munihte-hapoel-tel-avivi-maglup-etti/4160609"
-                }
-              ],
-              "time": "00:34"
+              "time": "14:23"
             }
           ]
         },
@@ -150,39 +78,51 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "E-ticaret ihlallerinde uygulanacak idari para cezaları yeniden belirlendi",
+              "text": "TCMB Başkanı Karahan, Bankalar Birliği yönetim kurulu üyeleriyle görüştü",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/e-ticarete-iliskin-ihlallerde-uygulanacak-idari-para-cezalari-yeniden-belirlendi/4160846"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi/4161277"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi-3935461"
                 }
               ],
-              "time": "10:34"
+              "time": "15:36"
             },
             {
               "id": "tr-ekonomi-2",
-              "text": "Konut Fiyat Endeksi kasımda aylık yüzde 1,3 arttı",
+              "text": "Gelir İdaresi Başkanlığı vergi borçlularının listesini açıkladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/konut-fiyat-endeksi-kasimda-aylik-bazda-yuzde-1-3-artti/4160837"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/gelir-idaresi-baskanligi-vergi-borclularini-acikladi/4161112"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/vergi-yuzsuzlerinin-borcu-22-trilyon-lira-3935408"
                 }
               ],
-              "time": "10:24"
+              "time": "13:27"
             },
             {
               "id": "tr-ekonomi-3",
-              "text": "Tarım ÜFE kasımda aylık yüzde 2,46 arttı",
+              "text": "Bakan Uraloğlu, Trump Yolu Projesi bildirisinin imzalanmasına ilişkin açıklama yaptı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ufe-kasimda-aylik-bazda-yuzde-2-46-artti/4160831"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglundan-trump-yolu-projesi-bildirisinin-imzalanmasina-iliskin-aciklama/4161066"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/bakan-uraloglu-ndan-trump-yolu-projesi-bildirisinin-imzalanmasina-iliskin-aciklama-3935417"
                 }
               ],
-              "time": "10:20"
+              "time": "12:57"
             }
           ]
         }
@@ -197,70 +137,20 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "dn-son-dakika-1",
-              "text": "Hindistan'ın doğusundaki kömür madeni patlamasında ölenlerin sayısı 18'e çıktı",
+              "id": "dunya-son-dakika-1",
+              "text": "Rusya ile Ukrayna arasında geniş çaplı esir takası sürüyor",
               "unverified": false,
               "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/hindistanin-dogusundaki-komur-madenindeki-patlamada-hayatini-kaybedenlerin-sayisi-18e-cikti/4160932"
-                },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
-                }
-              ],
-              "time": "11:20"
-            },
-            {
-              "id": "dn-son-dakika-2",
-              "text": "Rusya'nın Ukrayna'ya füze saldırısında ölenler oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/rusyadan-fuze-saldirisi-7-olu-12-yarali-43415813"
+                  "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
                 },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange"
-                }
-              ],
-              "time": "10:28"
-            },
-            {
-              "id": "dn-son-dakika-3",
-              "text": "İran: Hürmüz Boğazı'nda mayına çarpan petrol tankerinde patlama oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-deniz-mayinina-carpan-petrol-tankerinde-patlama-meydana-geldi/4160810"
-                }
-              ],
-              "time": "10:00"
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
-            {
-              "id": "dn-gundem-1",
-              "text": "ABD'de bir hemşirenin ölümü nedeniyle sınır devriyesi görevlisi cinayetle suçlandı",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti"
+                  "url": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned"
                 }
               ],
-              "time": "00:05"
+              "time": "12:11"
             }
           ]
         },
@@ -269,20 +159,20 @@
           "title": "Politika",
           "items": [
             {
-              "id": "dn-politika-1",
-              "text": "Küba, Kolombiya'nın diplomatik ilişkileri kesme kararını reddetti",
+              "id": "dunya-politika-1",
+              "text": "İran Cumhurbaşkanı Pezeşkiyan: ABD görüşmelere hazır, boyun eğmeyeceğiz",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-kolombiyanin-diplomatik-iliskileri-kesme-kararini-reddetti/4160920"
+                  "url": "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-dan-abd-gorusmelere-hazir-aciklamasi/4161233"
                 },
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/siyaset/kuba-devlet-baskani-diaz-canel-kolombiya-hukumetinin-adimi-haksiz-ve-dusmanca-2565382"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-cumhurbaskani-pezeskiyan-dan-abd-gorusmelere-hazir-aciklamasi-3935444"
                 }
               ],
-              "time": "11:12"
+              "time": "14:54"
             }
           ]
         }

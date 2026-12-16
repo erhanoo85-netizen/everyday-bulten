@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-15-sabah",
-    "date": "2026-12-15",
+    "id": "2026-12-16-sabah",
+    "date": "2026-12-16",
     "slot": "sabah",
-    "generatedAt": "2026-12-15T08:20:00+03:00",
-    "publishedAt": "2026-12-15T08:20:00+03:00"
+    "generatedAt": "2026-12-16T08:17:00+03:00",
+    "publishedAt": "2026-12-16T08:17:00+03:00"
   },
   "regions": [
     {
@@ -18,19 +18,35 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Meteoroloji Marmara ve Kıyı Ege için fırtına uyarısı yaptı",
+              "text": "Gaziosmanpaşa'da gece patlama: 2 iş yeri ve 3 araç zarar gördü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/meteoroloji-ve-akom-uyardi-persembe-gunu-basliyor-istanbulda-da-etkili-olacak-bircok-ilde-kuvvetli-yagis-firtina-ve-cig-tehlikesi-43414437"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/gaziosmanpasa-da-patlama-2-is-yeri-ile-3-arac-zarar-gordu-3935285"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/yurt-genelinde-yagisli-hava-etkili-olacak-marmara-ve-kiyi-egeye-firtina-uyarisi-3934992"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/gaziosmanpasada-patlama-2-is-yeri-ile-3-arac-zarar-gordu-43415670"
                 }
               ],
               "time": "07:51"
+            },
+            {
+              "id": "tr-son-dakika-2",
+              "text": "MHP MYK üyesi Fatih Çetinkaya'nın oğlu Ankara'da trafik kazasında öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/mhp-myk-uyesi-fatih-cetinkaya-nin-aci-gunu-oglu-atilla-cetinkaya-ankara-daki-trafik-kazasinda-hayatini-kaybetti-3935078"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/mhpli-fatih-cetinkayanin-aci-gunu-oglu-kazada-yasamini-yitirdi-43414730"
+                }
+              ],
+              "time": "11:18"
             }
           ]
         },
@@ -40,19 +56,19 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "İş insanı Abdullah Kiğılı 83 yaşında hayatını kaybetti",
+              "text": "Hatay'da 3,9 büyüklüğünde deprem",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/is-insani-abdullah-kigili-hayatini-kaybetti-1755427"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/hatayda-3-9-buyuklugunde-deprem-43415667"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/son-dakika-is-insani-abdullah-kigili-hayatini-kaybetti-p389435"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/son-dakika-hatayda-deprem-mi-oldu-az-once-deprem-hatayda-nerede-oldu-hatay-deprem-kandilli-ve-afad-son-depremler-listesi-16-aralik-2026-1755729"
                 }
               ],
-              "time": "10:05"
+              "time": "07:42"
             }
           ]
         },
@@ -62,73 +78,19 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Erdoğan, Miami'deki G20 Liderler Zirvesi'ne katıldı",
+              "text": "Cumhurbaşkanı Erdoğan, G20 Zirvesi'nin ardından ABD'den ayrıldı",
               "unverified": false,
               "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cumhurbaskani-recep-tayyip-erdogan-miami-deki-g20-zirvesinde-3934934"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/miami-g-20-zirvesi-14-aralik-2026-p389609"
-                }
-              ],
-              "time": "19:37"
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "Oğuz Kaan Salıcı, CHP genel başkanlığına aday olduğunu açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/son-dakika-oguz-kaan-salici-chp-genel-baskanligi-na-adayligini-acikladi-p389461"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/bilgi/galeri/oguz-kaan-salici-kimdir-kac-yasinda-nereli-oguz-kaan-salici-chp-baskanligina-aday-oldugunu-acikladi-43413671"
-                }
-              ],
-              "time": "11:14"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "tr-spor-1",
-              "text": "Süper Lig'de Gaziantep FK, Beşiktaş'a 3-1 yenildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/besiktas-deplasmanda-sonunda-huzur-buldu-43414362"
-                },
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/besiktas-deplasmandan-3-puanla-ayrildi/4158738"
-                }
-              ],
-              "time": "02:33"
-            },
-            {
-              "id": "tr-spor-2",
-              "text": "Kenan Yıldız sakatlık dönüşünde Juventus, Monza'ya 2-1 yenildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/sporskor/kenan-113-gun-sonra-sahalara-dondu-juventus-sahasinda-monzaya-yenildi-1755526"
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi/4160631"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/kenan-yildiz-in-donus-macinda-juventus-a-evinde-monza-darbesi-p389652"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi-43415655"
                 }
               ],
-              "time": "00:54"
+              "time": "00:53"
             }
           ]
         },
@@ -138,19 +100,57 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "Asgari Ücret Tespit Komisyonu bugün 09.00'da ikinci kez toplanıyor",
+              "text": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılığı 2028'e uzattı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/asgari-ucrette-ikinci-toplanti-bugun-1755529"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti/4160652"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/asgari-ucrette-ikinci-toplanti-bugun-iste-masadaki-senaryolar-p389660"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/tcmb-zorunlu-karsilik-uygulamasinin-suresini-uzatti-3935267"
                 }
               ],
-              "time": "02:35"
+              "time": "01:16"
+            },
+            {
+              "id": "tr-ekonomi-2",
+              "text": "Benzin ve motorinde ÖTV, pompa fiyatı artmayacak şekilde yeniden belirlendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/akaryakitta-otv-tutarlari-yeniden-belirlendi-43415647"
+                }
+              ],
+              "time": "00:09"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "tr-spor-1",
+              "text": "Fenerbahçe Tarfin, EuroLeague'de Hapoel Tel Aviv'i 75-65 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-munihte-hapoel-tel-avivi-maglup-etti/4160609"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/hapoel-tel-aviv-fenerbahce-tarfin-mac-sonucu-ve-ozeti-euroleague-hapoel-fb-mac-skoru-ve-ozeti-3935264"
+                }
+              ],
+              "time": "00:34"
             }
           ]
         }
@@ -165,20 +165,58 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "dn-son-dakika-1",
-              "text": "Çin'in Gansu eyaletindeki depremde en az 61 kişi öldü",
+              "id": "dunya-son-dakika-1",
+              "text": "Trump, Çin Devlet Başkanı Şi ile Miami'de görüştü",
               "unverified": false,
               "sources": [
                 {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-devlet-baskani-si-ile-miamide-gorustu/4160744"
+                },
+                {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cin-de-deprem-cok-sayida-can-kaybi-var-3934752"
+                  "url": "https://www.haberturk.com/dunya/cin-devlet-baskani-si-ve-abd-baskani-trump-bu-yil-dorduncu-kez-bir-araya-geldi-cin-abd-iliskilerinde-onemli-uzlasi-mesaji-3935284"
+                }
+              ],
+              "time": "05:49"
+            },
+            {
+              "id": "dunya-son-dakika-2",
+              "text": "Rusya'nın Kiev'e füze saldırısında ölenler var",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange"
                 }
               ],
-              "time": "09:58"
+              "time": "02:02"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "dunya-gundem-1",
+              "text": "ABD'de hemşirenin ölümüne ilişkin sınır devriyesi görevlisine cinayet suçlaması",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti"
+                }
+              ],
+              "time": "00:05"
             }
           ]
         },
@@ -187,128 +225,36 @@
           "title": "Politika",
           "items": [
             {
-              "id": "dn-politika-1",
-              "text": "Trump'ın ev sahipliğindeki G20 Liderler Zirvesi Florida'da başladı",
+              "id": "dunya-politika-1",
+              "text": "Trump, yapay zekada kapsamlı küresel düzenlemeye sıcak bakmadı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/liderler-g20-zirvesi-icin-miamide-masada-ticaret-ve-savaslar-var-1755514"
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati"
                 }
               ],
-              "time": "18:46"
+              "time": "03:54"
             },
             {
-              "id": "dn-politika-2",
-              "text": "Rusya, Noel ve yılbaşı tatili için Ukrayna'da ateşkes uygulayacağını duyurdu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/rusya-ve-ukrayna-dan-ateskes-duyurusu-3-gun-surecek-saatleri-belli-oldu-p389579"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
-                }
-              ],
-              "time": "16:34"
-            },
-            {
-              "id": "dn-politika-3",
-              "text": "İsrail hükümeti 7 Ekim için devlet soruşturma komisyonu kurulmasını onayladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/eisenkot-hukumeti-7-ekim-komisyonu-kurulmasini-onayladi-1755482"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
-                }
-              ],
-              "time": "13:54"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "dn-spor-1",
-              "text": "İtalya Futbol Federasyonu başkanlığına Adriano Galliani seçildi",
+              "id": "dunya-politika-2",
+              "text": "Zelenskiy: Rusya savaşı bitirirse yeniden aday olmayacağım",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/italya-futbol-federasyonu-baskanligina-galliani-secildi-3934918"
+                  "url": "https://www.haberturk.com/dunya/son-dakika-zelenskiy-aday-olmayacagim-3935261"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation"
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
                 }
               ],
-              "time": "18:22"
-            },
-            {
-              "id": "dn-spor-2",
-              "text": "Ferrari takım patronu Frederic Vasseur görevinden istifa etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/formula-1-takimlarindan-ferrari-de-takim-patronu-frederic-vasseur-gorevini-birakti-3934844"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal"
-                }
-              ],
-              "time": "13:51"
-            }
-          ]
-        },
-        {
-          "id": "ekonomi",
-          "title": "Ekonomi",
-          "items": [
-            {
-              "id": "dn-ekonomi-1",
-              "text": "Bitcoin satış baskısıyla 46 bin doların altına geriledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/bitcoinde-kan-kaybi-suruyor-1755544"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/kripto-paralarda-satis-baskisi-bitcoin-dibi-gordu-p389670"
-                }
-              ],
-              "time": "07:25"
-            },
-            {
-              "id": "dn-ekonomi-2",
-              "text": "ABD ile Hindistan arasında 500 milyar dolarlık ticaret anlaşması duyuruldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/abd-ile-hindistan-dan-simdiye-kadarki-en-buyuk-ticaret-anlasmasi-3934989"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
-                }
-              ],
-              "time": "03:02"
+              "time": "23:58"
             }
           ]
         }

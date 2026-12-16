@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-15-aksam",
-    "date": "2026-12-15",
+    "id": "2026-12-16-aksam",
+    "date": "2026-12-16",
     "slot": "aksam",
-    "generatedAt": "2026-12-15T20:35:00+03:00",
-    "publishedAt": "2026-12-15T20:35:00+03:00"
+    "generatedAt": "2026-12-16T20:25:00+03:00",
+    "publishedAt": "2026-12-16T20:25:00+03:00"
   },
   "regions": [
     {
@@ -18,51 +18,63 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Trump: F-35 ve F-16'lar hazır, Türkiye'ye en kısa sürede teslim edilecek",
+              "text": "Terkos Gölü'nde kaybolan üç kişiden sonuncusunun cansız bedenine ulaşıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/son-dakika-trump-tan-erdogan-a-f-35f-16-lar-hazir-3935213"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/terkos-golunde-kaybolan-son-kisinin-de-cansiz-bedenine-ulasildi-43416650"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/zengezur-koridoru-icin-imzalar-atiliyor-6-lider-ayni-masada-43415373"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/tekneleri-alabora-olmustu-enes-selimin-cansiz-bedeni-9-gun-sonra-bulundu-1755853"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/terkos-golunde-kaybolan-enes-selimin-cesedi-bulundu-3001953"
                 }
               ],
-              "time": "18:25"
+              "time": "19:25"
             },
             {
               "id": "tr-son-dakika-2",
-              "text": "Beyoğlu'nda metruk bina çöktü; enkaz altındaki 1 kişi kurtarıldı",
+              "text": "Balıkesir'in Sındırgı ilçesinde 4 büyüklüğünde deprem oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/beyoglunda-3-katli-metruk-bina-coktu-1-kisiyi-arama-calismalari-suruyor-43415001"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/balikesirde-4-buyuklugunde-deprem-1755849"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/beyoglu-nda-metruk-bina-coktu-1-kisi-enkazdan-cikarildi-3935131"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-sindirgi-da-4-buyuklugunde-deprem-3935498"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/balikesir-sindirgida-4-buyuklugunde-deprem-3001958"
                 }
               ],
-              "time": "13:44"
+              "time": "17:48"
             },
             {
               "id": "tr-son-dakika-3",
-              "text": "MHP MYK üyesi Fatih Çetinkaya'nın oğlu Ankara'da trafik kazasında öldü",
+              "text": "Malatya'da deprem oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/mhp-myk-uyesi-fatih-cetinkaya-nin-aci-gunu-oglu-atilla-cetinkaya-ankara-daki-trafik-kazasinda-hayatini-kaybetti-3935078"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/malatyada-4-7-buyuklugunde-deprem-43416248"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/mhpli-fatih-cetinkayanin-aci-gunu-oglu-kazada-yasamini-yitirdi-43414730"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-malatya-da-48-buyuklugunde-deprem-3935412"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/malatyada-4-7-buyuklugunde-deprem/4161157"
                 }
               ],
-              "time": "11:18"
+              "time": "13:52"
             }
           ]
         },
@@ -72,35 +84,51 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "66 ilde yasa dışı bahis operasyonu: 1.526 şüpheliden 1.012'si yakalandı",
+              "text": "Savcılık, oyuncu Reha Beyoğlu için 12 yıl 6 aya kadar hapis istedi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/66-ilde-yasa-disi-bahis-operasyonu-bin-12-supheli-yakalandi-bakan-ciftci-ile-bakan-gurlekten-aciklama-43414799"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/reha-beyoglu-hakkinda-12-yil-6-aya-kadar-hapis-talebi-3001975"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-bakan-gurlek-yasa-disi-bahisin-finansal-damarlarini-kesiyoruz-3935099"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/kar-topu-atan-cocuga-siddet-iddiasi-tutuklanan-oyuncu-reha-beyoglu-icin-istenen-ceza-belli-oldu-1755856"
                 }
               ],
-              "time": "12:04"
+              "time": "18:54"
             },
             {
               "id": "tr-gundem-2",
-              "text": "Adalet Bakanı Gürlek: 13 ilde yasa dışı ameliyat operasyonunda 39 kişi gözaltına alındı",
+              "text": "KDK, cezaevlerinde anneleriyle kalan 0-6 yaş çocuklara dair raporu açıkladı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/13-ilde-yasa-disi-ameliyat-operasyonu-dort-doktor-dahil-39-kisi-gozaltina-alindi-1755568"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/kdknin-ceza-infaz-kurumlarinda-anneleriyle-kalan-cocuklara-iliskin-raporu-paylasildi/4161750"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/istanbul-merkezli-13-ilde-yasa-disi-ameliyat-operasyonu-39-gozalti-43414468"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/kdk-baskani-akarca-cezaevlerinde-anne-yaninda-kalan-cocuk-sayisi-997-3001940"
                 }
               ],
-              "time": "09:01"
+              "time": "17:33"
+            },
+            {
+              "id": "tr-gundem-3",
+              "text": "Sağlık Bakanlığı 38 bin personel alacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-38-bin-personel-alimi-yapacak-/4161120"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/saglik/saglik-bakanligi-38-bin-personel-alacak-haberler-3935414"
+                }
+              ],
+              "time": "13:32"
             }
           ]
         },
@@ -110,57 +138,19 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Türkiye ile Mısır arasında Savunma İş Birliği Yol Haritası imzalandı",
+              "text": "Erdoğan: F-35 programına dönüş iradesi güçlendi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/msbden-aciklama-turkiye-ile-misir-arasinda-savunma-is-birligi-yol-haritasi-imzalandi-43415249"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-f-35-ayri-kaan-ayri-s-400ler-icin-endonezyayla-da-temasimiz-oldu-1755845"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/turkiye-ile-misir-arasinda-onemli-imza-savunma-is-birligi-yol-haritasi-imzalandi-3935192"
+                  "url": "https://www.haberturk.com/dunya/son-dakika-cumhurbaskani-erdogan-f-35-e-donus-iradesi-guclendi-3935485"
                 }
               ],
-              "time": "16:20"
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "Bahçeli: Dilimizi yaşatmak tarihimize sahip çıkmaktır",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/bahceliden-turk-dunyasina-birlik-mesaji-dilimizi-yasatmak-ortak-gorevimiz-43415053"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/bahceli-den-dunya-turk-dili-ailesi-gunu-mesaji-dilimizi-yasatmak-tarihimize-sahip-cikmaktir-3935149"
-                }
-              ],
-              "time": "14:22"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "tr-spor-1",
-              "text": "Dünya şampiyonu VakıfBank Voleybol Takımı yurda döndü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/dunya-sampiyonu-vakifbank-yurda-dondu-43415115"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/kulupler-dunya-sampiyonu-vakifbank-yurda-dondu-3935127"
-                }
-              ],
-              "time": "14:56"
+              "time": "16:58"
             }
           ]
         },
@@ -170,27 +160,89 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "Ticaret Bakanlığı: Lisanslı depoda ürün eksikliği tespit edilen şirket hakkında suç duyurusu",
+              "text": "Bakan Işıkhan: Emekli aylıklarına yasal zammın üzerinde artış için çalışma sürüyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligindan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama/4160280"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/bakan-isikhan-asgari-ucrette-en-iyi-noktada-bulusmak-istiyoruz-1755857"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517"
                 }
               ],
-              "time": "20:06"
+              "time": "19:18"
             },
             {
               "id": "tr-ekonomi-2",
-              "text": "Borsa İstanbul günü yüzde 0,08 artışla 10.896,56 puandan tamamladı",
+              "text": "TCMB Başkanı Karahan, Bankalar Birliği yönetim kurulu üyeleriyle görüştü",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4160144"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi/4161277"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi-3935461"
                 }
               ],
-              "time": "18:29"
+              "time": "15:36"
+            },
+            {
+              "id": "tr-ekonomi-3",
+              "text": "Gelir İdaresi Başkanlığı vergi borçlularının listesini açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/gelir-idaresi-baskanligi-vergi-borclularini-acikladi/4161112"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/vergi-yuzsuzlerinin-borcu-22-trilyon-lira-3935408"
+                }
+              ],
+              "time": "13:27"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "tr-spor-1",
+              "text": "Erzincan, teknik direktör Ümit Özat ile 1,5 yıllık anlaşma imzaladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/umit-ozat-yillar-sonra-teknik-direktorluge-dondu-haftaya-fenerbahceye-rakip-olacak-43416502"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/erzincan-da-umit-ozat-donemi-3935502"
+                }
+              ],
+              "time": "16:51"
+            },
+            {
+              "id": "tr-spor-2",
+              "text": "TFF, 2027'de FIFA kokartı takacak hakemleri açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/2027de-fifa-kokarti-takacak-hakemler-belli-oldu-43416496"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/tff-yeni-yilda-fifa-kokarti-takacak-hakemleri-acikladi-3935487"
+                }
+              ],
+              "time": "16:39"
             }
           ]
         }
@@ -206,34 +258,61 @@
           "items": [
             {
               "id": "dunya-son-dakika-1",
-              "text": "Rusya ile Ukrayna arasında 500'er esirin değiş tokuşu yapıldı",
+              "text": "İsrail ordusu Suriye'deki BM tesisini yanlışlıkla vurduğunu açıkladı; BM askerleri öldü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/israil-suriyede-bm-tesisini-vurdu-iki-baris-gucu-askeri-hayatini-kaybetti-1755852"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/israil-ordusu-suriyedeki-bm-tesisini-vurdu-2-asker-oldu-15-yarali-43416614"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/son-dakika-israil-ordusu-bm-tesisini-yanlislikla-vurduk-3935501"
                 }
               ],
-              "time": "19:18"
+              "time": "18:17"
             },
             {
               "id": "dunya-son-dakika-2",
-              "text": "Çin'in kuzeybatısındaki depremde çok sayıda kişi hayatını kaybetti",
+              "text": "Rusya ile Ukrayna arasında esir takası: 502'şer asker serbest bırakıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cin-de-deprem-cok-sayida-can-kaybi-var-3934752"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi/4161385"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+                  "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
                 }
-              ]
+              ],
+              "time": "16:43"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "dunya-gundem-1",
+              "text": "Hindistan'daki kömür madeni patlamasında ölü sayısı 18'e yükseldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/hindistandaki-komur-madeni-patlamasinda-hayatini-kaybedenlerin-sayisi-18e-yukseldi-3001743"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+                }
+              ],
+              "time": "12:57"
             }
           ]
         },
@@ -243,41 +322,19 @@
           "items": [
             {
               "id": "dunya-politika-1",
-              "text": "AB Yüksek Temsilcisi Kallas: İsrail'deki yeni hükümet değişim istiyor",
+              "text": "İran Cumhurbaşkanı Pezeşkiyan: ABD görüşmelere hazır, boyun eğmeyeceğiz",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-dan-abd-gorusmelere-hazir-aciklamasi/4161233"
                 },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/15/eu-reviews-plan-to-suspend-israeli-start-ups-from-research-programme-as-reset-takes-first-steps"
-                }
-              ],
-              "time": "19:12"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "dunya-spor-1",
-              "text": "Feyenoord'da teknik direktör Giovanni van Bronckhorst istifa etti",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/feyenoord-da-giovanni-van-bronckhorst-istifa-etti-3935125"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/galatasarayin-rakibi-feyenoordda-beklenen-istifa-giovanni-van-bronckhorst-ayrildi-43414960"
+                  "url": "https://www.haberturk.com/dunya/iran-cumhurbaskani-pezeskiyan-dan-abd-gorusmelere-hazir-aciklamasi-3935444"
                 }
               ],
-              "time": "13:39"
+              "time": "14:54"
             }
           ]
         }

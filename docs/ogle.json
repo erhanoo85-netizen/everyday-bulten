@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-15-ogle",
-    "date": "2026-12-15",
+    "id": "2026-12-16-ogle",
+    "date": "2026-12-16",
     "slot": "ogle",
-    "generatedAt": "2026-12-15T16:20:00+03:00",
-    "publishedAt": "2026-12-15T16:20:00+03:00"
+    "generatedAt": "2026-12-16T12:11:16+03:00",
+    "publishedAt": "2026-12-16T12:11:16+03:00"
   },
   "regions": [
     {
@@ -18,51 +18,19 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Beyoğlu'nda metruk bina kısmen çöktü; enkaz altındaki 1 kişi kurtarıldı",
+              "text": "Beyoğlu'nda metruk bina çöktü; enkaz altındaki 1 kişi kurtarıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/beyoglunda-metruk-bir-bina-kismen-coktu/4159722"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/beyoglunda-3-katli-metruk-bina-coktu-1-kisiyi-arama-calismalari-suruyor-43415001"
                 },
                 {
                   "title": "Habertürk",
                   "url": "https://www.haberturk.com/gundem/beyoglu-nda-metruk-bina-coktu-1-kisi-enkazdan-cikarildi-3935131"
                 }
               ],
-              "time": "13:55"
-            },
-            {
-              "id": "tr-son-dakika-2",
-              "text": "MHP MYK üyesi Fatih Çetinkaya'nın oğlu Ankara'da trafik kazasında öldü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/mhp-myk-uyesi-fatih-cetinkaya-nin-aci-gunu-oglu-atilla-cetinkaya-ankara-daki-trafik-kazasinda-hayatini-kaybetti-3935078"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/mhpli-fatih-cetinkayanin-aci-gunu-oglu-kazada-yasamini-yitirdi-43414730"
-                }
-              ],
-              "time": "11:18"
-            },
-            {
-              "id": "tr-son-dakika-3",
-              "text": "Meteoroloji Marmara ve Kıyı Ege için fırtına uyarısı yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/meteoroloji-ve-akom-uyardi-persembe-gunu-basliyor-istanbulda-da-etkili-olacak-bircok-ilde-kuvvetli-yagis-firtina-ve-cig-tehlikesi-43414437"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/yurt-genelinde-yagisli-hava-etkili-olacak-marmara-ve-kiyi-egeye-firtina-uyarisi-3934992"
-                }
-              ],
-              "time": "07:51"
+              "time": "13:44"
             }
           ]
         },
@@ -72,19 +40,35 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "Adalet Bakanı Gürlek: 13 ilde yasa dışı ameliyat operasyonunda 39 kişi gözaltına alındı",
+              "text": "İçişleri: 54 ilde nitelikli dolandırıcılık operasyonlarında 185 şüpheli yakalandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/13-ilde-yasa-disi-ameliyat-operasyonu-dort-doktor-dahil-39-kisi-gozaltina-alindi-1755568"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/54-ilde-2-milyar-liralik-dolandiricilik-operasyonu-185-gozalti-43416006"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/istanbul-merkezli-13-ilde-yasa-disi-ameliyat-operasyonu-39-gozalti-43414468"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/icisleri-bakanligi-duyurdu-54-ilde-nitelikli-dolandiricilik-operasyonlarinda-185-supheli-yakalandi-3935373"
                 }
               ],
-              "time": "09:01"
+              "time": "11:44"
+            },
+            {
+              "id": "tr-gundem-2",
+              "text": "Van'daki öğrenci ölümü soruşturmasında 9 yurt ve güvenlik görevlisi hakkında iddianame",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/rojin-kabais-sorusturmasinda-yurt-ve-guvenlik-gorevlilerine-gorevi-kotuye-kullanma-suclamasi-3935370"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/rojin-kabais-sorusturmasinda-yeni-gelisme-9-kisiye-hapis-istemi-p390098"
+                }
+              ],
+              "time": "11:34"
             }
           ]
         },
@@ -94,35 +78,31 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Bahçeli: Dilimizi yaşatmak tarihimize sahip çıkmaktır",
+              "text": "Dışişleri, Pakistan'ın Belucistan eyaletindeki terör saldırısını kınadı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-dunya-turk-dili-ailesi-gunu-mesaji/4159775"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/bahceli-den-dunya-turk-dili-ailesi-gunu-mesaji-dilimizi-yasatmak-tarihimize-sahip-cikmaktir-3935149"
-                }
-              ],
-              "time": "14:42"
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "Ceyhan Belediye Başkanı Kadir Aydar görevinden istifa etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/kadir-aydar-ceyhan-belediye-baskanligi-gorevinden-istifa-ediyorum-1755613"
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-pakistanda-dun-gerceklestirilen-teror-saldirisini-siddetle-kinadi/4160961"
                 },
                 {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/kadir-aydar-ceyhan-belediye-baskanligi-gorevinden-istifa-etti-p389727"
+                  "url": "https://www.sozcu.com.tr/disislerinden-pakistandaki-teror-saldirisina-kinama-p390091"
                 }
               ],
-              "time": "10:04"
+              "time": "11:38"
+            },
+            {
+              "id": "tr-politika-2",
+              "text": "Cumhurbaşkanı Erdoğan ABD'deki temaslarının ardından yurda döndü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-abddeki-temaslarinin-ardindan-yurda-dondu/4160944"
+                }
+              ],
+              "time": "11:25"
             }
           ]
         },
@@ -132,51 +112,35 @@
           "items": [
             {
               "id": "tr-spor-1",
-              "text": "Dünya şampiyonu VakıfBank Voleybol Takımı yurda döndü",
+              "text": "Süper Lig'den 11 kulüp, TFF tarafından PFDK'ye sevk edildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/dunya-sampiyonu-vakifbank-voleybol-takimi-yurda-dondu/4159845"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/super-lig-den-11-kulup-pfdk-ya-sevk-edildi-3935337"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/kulupler-dunya-sampiyonu-vakifbank-yurda-dondu-3935127"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/super-ligden-11-kulup-pfdkye-sevk-edildi-43415934"
                 }
               ],
-              "time": "15:30"
+              "time": "10:34"
             },
             {
               "id": "tr-spor-2",
-              "text": "Süper Lig'de Gaziantep FK, Beşiktaş'a 3-1 yenildi",
+              "text": "Fenerbahçe Tarfin, EuroLeague'de Hapoel Tel Aviv'i 75-65 yendi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/besiktas-deplasmanda-sonunda-huzur-buldu-43414362"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/hapoel-tel-aviv-fenerbahce-tarfin-mac-sonucu-ve-ozeti-euroleague-hapoel-fb-mac-skoru-ve-ozeti-3935264"
                 },
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/besiktas-deplasmandan-3-puanla-ayrildi/4158738"
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-munihte-hapoel-tel-avivi-maglup-etti/4160609"
                 }
               ],
-              "time": "02:33"
-            },
-            {
-              "id": "tr-spor-3",
-              "text": "Kenan Yıldız sakatlık dönüşünde Juventus, Monza'ya 2-1 yenildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/sporskor/kenan-113-gun-sonra-sahalara-dondu-juventus-sahasinda-monzaya-yenildi-1755526"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/kenan-yildiz-in-donus-macinda-juventus-a-evinde-monza-darbesi-p389652"
-                }
-              ],
-              "time": "00:54"
+              "time": "00:34"
             }
           ]
         },
@@ -186,47 +150,39 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "Aralık ayı SED ödemeleri 2 milyar 318 milyon lira olarak hesaplara yatırıldı",
+              "text": "E-ticaret ihlallerinde uygulanacak idari para cezaları yeniden belirlendi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/aralik-sed-odemeleri-hak-sahiplerinin-hesaplarina-yatirildi/4159809"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/e-ticarete-iliskin-ihlallerde-uygulanacak-idari-para-cezalari-yeniden-belirlendi/4160846"
                 }
               ],
-              "time": "15:00"
+              "time": "10:34"
             },
             {
               "id": "tr-ekonomi-2",
-              "text": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yaptı",
+              "text": "Konut Fiyat Endeksi kasımda aylık yüzde 1,3 arttı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/asgari-ucret-icin-ikinci-toplanti-sona-erdi-1755529"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-asgari-ucret-2027-ne-zaman-aciklanacak-ocak-2027-asgari-ucret-zam-orani-ne-kadar-olacak-net-ve-brut-asgari-ucret-zam_ID102305971/"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/konut-fiyat-endeksi-kasimda-aylik-bazda-yuzde-1-3-artti/4160837"
                 }
               ],
-              "time": "11:10"
+              "time": "10:24"
             },
             {
               "id": "tr-ekonomi-3",
-              "text": "Benzin ve motorine indirim bekleniyor",
+              "text": "Tarım ÜFE kasımda aylık yüzde 2,46 arttı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/galeri-benzin-ve-motorine-indirim-1755563"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-benzine-ve-motorine-mazota-indirim-geliyor-akaryakit-fiyatlari-15-aralik-2026_ID102305996/"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ufe-kasimda-aylik-bazda-yuzde-2-46-artti/4160831"
                 }
               ],
-              "time": "08:47"
+              "time": "10:20"
             }
           ]
         }
@@ -241,35 +197,70 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "dunya-son-dakika-1",
-              "text": "Çin'in Gansu eyaletindeki 5,8 büyüklüğünde depremde en az 61 kişi öldü",
+              "id": "dn-son-dakika-1",
+              "text": "Hindistan'ın doğusundaki kömür madeni patlamasında ölenlerin sayısı 18'e çıktı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cin-de-deprem-cok-sayida-can-kaybi-var-3934752"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/hindistanin-dogusundaki-komur-madenindeki-patlamada-hayatini-kaybedenlerin-sayisi-18e-cikti/4160932"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+                  "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
                 }
               ],
-              "time": "09:58"
+              "time": "11:20"
             },
             {
-              "id": "dunya-son-dakika-2",
-              "text": "Hürmüz Boğazı'nda petrol tankerleri hasar gördü; İran olayları duyurdu",
+              "id": "dn-son-dakika-2",
+              "text": "Rusya'nın Ukrayna'ya füze saldırısında ölenler oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/rusyadan-fuze-saldirisi-7-olu-12-yarali-43415813"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/iran-hurmuz-de-6-nci-petrol-tankeri-alev-aldi-3934952"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange"
                 }
-              ]
+              ],
+              "time": "10:28"
+            },
+            {
+              "id": "dn-son-dakika-3",
+              "text": "İran: Hürmüz Boğazı'nda mayına çarpan petrol tankerinde patlama oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-deniz-mayinina-carpan-petrol-tankerinde-patlama-meydana-geldi/4160810"
+                }
+              ],
+              "time": "10:00"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "dn-gundem-1",
+              "text": "ABD'de bir hemşirenin ölümü nedeniyle sınır devriyesi görevlisi cinayetle suçlandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti"
+                }
+              ],
+              "time": "00:05"
             }
           ]
         },
@@ -278,120 +269,20 @@
           "title": "Politika",
           "items": [
             {
-              "id": "dunya-politika-1",
-              "text": "Rusya Savunma Bakanlığı: Ukrayna'nın ulaşım ve enerji altyapı tesislerini vurduk",
+              "id": "dn-politika-1",
+              "text": "Küba, Kolombiya'nın diplomatik ilişkileri kesme kararını reddetti",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-nin-ulasim-ve-enerji-altyapi-tesislerini-vurduk/4159855"
-                }
-              ],
-              "time": "15:38"
-            },
-            {
-              "id": "dunya-politika-2",
-              "text": "AB Yüksek Temsilcisi Kallas, İsrail'de AB-İsrail ilişkilerinde yeni fırsat olduğunu söyledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/ab-yuksek-temsilcisi-kallas-yeni-hukumetin-goreve-baslamasindan-5-gun-sonra-israile-gitti/4159638"
-                }
-              ],
-              "time": "12:59"
-            },
-            {
-              "id": "dunya-politika-3",
-              "text": "Tunus İstinaf Mahkemesi, Gannuşi'ye verilen müebbet hapis cezasını onadı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/tunus-istinaf-mahkemesi-gannusiye-verilen-muebbet-hapis-cezasini-onadi/4159637"
+                  "url": "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-kolombiyanin-diplomatik-iliskileri-kesme-kararini-reddetti/4160920"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/siyaset/kuba-devlet-baskani-diaz-canel-kolombiya-hukumetinin-adimi-haksiz-ve-dusmanca-2565382"
                 }
               ],
-              "time": "12:59"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "dunya-spor-1",
-              "text": "Feyenoord'da teknik direktör Giovanni van Bronckhorst istifa etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/feyenoord-da-giovanni-van-bronckhorst-istifa-etti-3935125"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/galatasarayin-rakibi-feyenoordda-beklenen-istifa-giovanni-van-bronckhorst-ayrildi-43414960"
-                }
-              ],
-              "time": "13:39"
-            },
-            {
-              "id": "dunya-spor-2",
-              "text": "İtalya Futbol Federasyonu başkanlığına Adriano Galliani seçildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/italya-futbol-federasyonu-baskanligina-galliani-secildi-3934918"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation"
-                }
-              ],
-              "time": "18:22"
-            },
-            {
-              "id": "dunya-spor-3",
-              "text": "Ferrari takım patronu Frederic Vasseur görevinden istifa etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/formula-1-takimlarindan-ferrari-de-takim-patronu-frederic-vasseur-gorevini-birakti-3934844"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal"
-                }
-              ],
-              "time": "13:51"
-            }
-          ]
-        },
-        {
-          "id": "ekonomi",
-          "title": "Ekonomi",
-          "items": [
-            {
-              "id": "dunya-ekonomi-1",
-              "text": "ABD ile Hindistan arasında 500 milyar dolarlık ticaret anlaşması duyuruldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/abd-ile-hindistan-dan-simdiye-kadarki-en-buyuk-ticaret-anlasmasi-3934989"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
-                }
-              ],
-              "time": "03:02"
+              "time": "11:12"
             }
           ]
         }

@@ -1,0 +1,36 @@
+# Bağımsız denetim kapısı: yayınlanan kopyadan kurala uymayan maddeler silinir.
+name: Denetle ve yayınla
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayinla.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Denetle
+        run: |
+          for f in docs/sabah.json docs/ogle.json docs/aksam.json; do
+            [ -f "$f" ] || continue
+            echo "== $f"
+            if ! python3 dogrula.py --temizle "$f"; then
+              echo "::warning::$f denetimden geçmedi, yayındaki sürüm korunuyor"
+              curl -fsS "https://erhanoo85-netizen.github.io/everyday-bulten/$(basename "$f")" -o "$f"
+            fi
+          done
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: yayinla
+        uses: actions/deploy-pages@v4

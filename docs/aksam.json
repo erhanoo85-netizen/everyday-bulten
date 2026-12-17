@@ -4,8 +4,8 @@
     "id": "2026-12-17-aksam",
     "date": "2026-12-17",
     "slot": "aksam",
-    "generatedAt": "2026-12-17T20:03:31+03:00",
-    "publishedAt": "2026-12-17T20:03:31+03:00"
+    "generatedAt": "2026-12-17T23:09:00+03:00",
+    "publishedAt": "2026-12-17T23:09:00+03:00"
   },
   "regions": [
     {
@@ -85,6 +85,38 @@
               ],
               "time": "18:16",
               "id": "tr-gundem-1"
+            },
+            {
+              "id": "tr-gundem-abonman",
+              "text": "İBB Meclisi, aylık öğrenci abonman ücretini 653 liradan 200 liraya düşürdü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-3002636"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/istanbul-da-aylik-ogrenci-abonman-ucreti-653-liradan-200-liraya-dusuruldu-3935824"
+                }
+              ],
+              "time": "20:12"
+            },
+            {
+              "id": "tr-gundem-bolu",
+              "text": "Bolu'da piknikçilerin bulduğu kemikler 7 ay önceki cinayeti ortaya çıkardı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/piknik-yapanlarin-buldugu-kafatasi-7-ay-once-islenen-cinayeti-ortaya-cikardi-3002621"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/bolu-da-piknikcilerin-buldugu-kemikler-7-ay-onceki-cinayeti-aydinlatti-3935827"
+                }
+              ],
+              "time": "19:42"
             },
             {
               "id": "tr-gundem-2",
@@ -175,6 +207,60 @@
           ]
         },
         {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "tr-spor-vakifbank",
+              "text": "VakıfBank, CEV Şampiyonlar Ligi'nde Uni Opole'yi 3-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/sporskor/galeri-dunya-sampiyonu-vakifbank-ayaginin-tozuyla-uni-opoleyi-de-devirdi-1756031"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/vakifbank-polonya-ekibi-uni-opoleyi-30-yendi-p390541"
+                }
+              ],
+              "time": "21:51"
+            },
+            {
+              "id": "tr-spor-kigili",
+              "text": "TFF: Abdullah Kiğılı için 18-21 Aralık'ta profesyonel maçlarda saygı duruşu yapılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/sporskor/futbolda-tum-liglerde-abdullah-kigili-icin-saygi-durusunda-bulunulacak-1756020"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/tff-profesyonel-liglerde-abdullah-kigili-icin-saygi-durusunda-bulunulacagini-acikladi-3935789"
+                }
+              ],
+              "time": "17:19"
+            },
+            {
+              "id": "tr-spor-alperen",
+              "text": "Alperen Şengün 15 sayı attı, Rockets Bucks'ı 122-111 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/houston-rockets-evinde-milwaukee-bucks-i-yendi-alperen-sengun-15-sayi-kaydetti-3935654"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-15-sayiyla-oynadi-rockets-bucksi-devirdi-43417254"
+                }
+              ],
+              "time": "11:17"
+            }
+          ]
+        },
+        {
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
@@ -223,6 +309,38 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "dn-son-dakika-epstein",
+              "text": "ABD Temsilciler Meclisi, Trump'ın Epstein belgeleri tasarısına vetosunu aştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/trumpa-kongrede-epstein-darbesi-veto-ettigi-tasari-ezici-cogunlukla-asildi-1756032"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/trump-in-epstein-dosyalarina-iliskin-vetosunu-iptal-karari-3935850"
+                }
+              ],
+              "time": "23:00"
+            },
+            {
+              "id": "dn-son-dakika-bm-sorusturma",
+              "text": "BM, Suriye'nin güneyindeki yerleşkesine yönelik saldırı için soruşturma başlattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-43417997"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/bm-israil-saldisi-icin-sorusturma-baslatti-3935837"
+                }
+              ],
+              "time": "21:13"
+            },
+            {
               "text": "BM üyesi 75 ülke ve kuruluş, İsrail'e Suriye'nin güneyindeki işgale son verme çağrısı yaptı",
               "unverified": false,
               "sources": [
@@ -253,22 +371,6 @@
               ],
               "time": "15:14",
               "id": "dunya-son-dakika-2"
-            },
-            {
-              "id": "dunya-son-dakika-3",
-              "text": "Trump, Epstein belgelerinin daha fazla açıklanmasını öngören tasarıyı veto etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/abd-baskani-trump-epstein-tasarisini-veto-etti-3002109"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
-                }
-              ],
-              "time": "09:32"
             }
           ]
         },
@@ -314,6 +416,22 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "dn-politika-putin",
+              "text": "Putin: Tehdit altındaki bölgelere gerekli askeri birlikleri konuşlandırmamız gerekiyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/putinden-natoya-sert-mesaj-tehdit-altindaki-bolgelere-asker-konuslandirmamiz-gerekiyor-43418034"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/putin-nato-tehdidindeki-bolgelere-asker-konuslandiracagiz-3935848"
+                }
+              ],
+              "time": "22:26"
+            },
             {
               "text": "Avrupa Parlamentosu, 'Made in EU' düzenlemesi için AB üyeleriyle müzakereye onay verdi",
               "unverified": false,

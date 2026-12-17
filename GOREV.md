@@ -7,7 +7,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
    - Ajanslar: AA, DHA
    - Türkiye: Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet
    - Dünya: AA, Al Jazeera, France 24, Euronews
-2. Türkiye ve Dünya için kategori başına en fazla 3 madde seç: son-dakika, gundem, politika, spor, ekonomi. Haber yoksa kategoriyi koyma.
+2. Türkiye ve Dünya için kategori başına en fazla 3 madde seç (spor: en fazla 5): son-dakika, gundem, politika, spor, ekonomi. Haber yoksa kategoriyi koyma.
 3. Her maddeyi kurallara göre doğrula ve yaz.
 4. `docs/aksam.json` biçimini örnek alarak `docs/<slot>.json` dosyasını yaz.
 5. `python dogrula.py docs/<slot>.json` çalıştır. "Geçti" demeden yayınlama.
@@ -18,6 +18,14 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Seçmeden önce kaynakların son dakika ve manşet sayfalarını tara; yalnızca RSS akışıyla yetinme.
 - Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi ve en az 6 madde hedefle.
 - Hedefe ulaşmak için doğrulama kuralları gevşetilmez. Ulaşamazsan eksik yayınla ve raporda nedenini yaz.
+
+## Spor (her yayında ayrıca tara)
+- Spor neredeyse her gün vardır; spor bölümü boşsa yayınlamadan önce spor sayfalarını yeniden tara: aa.com.tr/tr/spor, dha.com.tr/spor, hurriyet.com.tr/sporarena, ntv.com.tr/sporskor, haberturk.com/spor, sozcu.com.tr/spor.
+- Hedef: Türkiye'de 3-5, Dünya'da 2-3 madde. Futbol (Süper Lig, millî takımlar, Avrupa kupaları) yanında basketbol, voleybol ve millî sporcuların sonuçları.
+- Oynanmış maçın sonucu ve resmî fikstür/kura resmî veridir: AA veya DHA haberi tek başına yeterlidir.
+- Kulüp ya da federasyonun resmî açıklaması (KAP bildirimi dahil), AA/DHA aktarıyorsa yeterlidir.
+- Transfer söylentisi, iddia ve yorum yayınlanmaz; transfer yalnızca kulüp açıklamasıyla.
+- Sonucu belli olmayan (oynanmakta olan) maç için skor yazma.
 
 ## Kaynak bağımsızlığı
 - Ajans metnini veya başlığını aynen yayınlayan site ikinci kaynak sayılmaz (ör. DHA haberinin Hürriyet'teki kopyası). AA/DHA'nın aktardığı resmî açıklama veya veri tek başına yeterlidir; bu durumda kaynak olarak ajansı göster.

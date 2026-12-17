@@ -2,6 +2,17 @@
 
 Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her biri öncekinin üzerine yazar); 20:00 ve 23:00 (aksam; 23:00 20:00'ninkinin üzerine yazar). Kullanıcılar kategori seçebildiği için, doğrulanmış haber varsa her bölgede her kategoriye (spor ve ekonomi dahil) madde koy; doğrulanamayanla doldurma. Bu depoda yalnızca `docs/<slot>.json` değişir.
 
+## Her koşu tam taramadır
+- Aynı slot az önce yayımlanmış olsa bile yalnızca yeni gelişmeleri ekleyip bırakma: bütün kategorileri ve spor beslemelerini yeniden tara, aşağıdaki hedefleri tek tek say.
+- Raporda her bölge ve kategori için madde sayısını yaz; hedefin altında kalan varsa nedenini belirt.
+
+## Spor beslemeleri (her koşuda hepsini `curl -L` ile çek)
+- https://www.aa.com.tr/tr/rss/default?cat=spor
+- https://www.hurriyet.com.tr/rss/spor
+- https://www.haberturk.com/rss/spor.xml
+- https://www.france24.com/en/sport/rss (Dünya sporu için temel kaynak)
+- Dünya sporu için AA beslemesindeki yabancı lig ve turnuva haberleri de kullanılır. Biri açılmazsa bir kez daha dene, ötekilerle devam et.
+
 ## Adımlar
 1. Yalnızca sabit kaynaklara bak; tüm web'i tarama.
    - Ajanslar: AA, DHA

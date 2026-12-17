@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-16-sabah",
-    "date": "2026-12-16",
+    "id": "2026-12-17-sabah",
+    "date": "2026-12-17",
     "slot": "sabah",
-    "generatedAt": "2026-12-16T08:17:00+03:00",
-    "publishedAt": "2026-12-16T08:17:00+03:00"
+    "generatedAt": "2026-12-17T08:06:00+03:00",
+    "publishedAt": "2026-12-17T08:06:00+03:00"
   },
   "regions": [
     {
@@ -18,35 +18,55 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
-              "text": "Gaziosmanpaşa'da gece patlama: 2 iş yeri ve 3 araç zarar gördü",
+              "text": "Malatya'da otomobil istinat duvarına çarptı: 2 kişi öldü, 4 kişi yaralandı",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/gaziosmanpasa-da-patlama-2-is-yeri-ile-3-arac-zarar-gordu-3935285"
+                  "url": "https://www.haberturk.com/gundem/malatya-da-otomobil-istinat-duvarina-carpti-2-olu-4-yarali-3935563"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/gaziosmanpasada-patlama-2-is-yeri-ile-3-arac-zarar-gordu-43415670"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/malatyada-otomobil-istinat-duvarina-carpti-2-olu-4-yarali-3002001"
                 }
               ],
-              "time": "07:51"
+              "time": "01:55"
             },
             {
               "id": "tr-son-dakika-2",
-              "text": "MHP MYK üyesi Fatih Çetinkaya'nın oğlu Ankara'da trafik kazasında öldü",
+              "text": "Terkos Gölü'nde kaybolan üç kişiden sonuncusunun cansız bedenine ulaşıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/mhp-myk-uyesi-fatih-cetinkaya-nin-aci-gunu-oglu-atilla-cetinkaya-ankara-daki-trafik-kazasinda-hayatini-kaybetti-3935078"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/tekneleri-alabora-olmustu-enes-selimin-cansiz-bedeni-9-gun-sonra-bulundu-1755853"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/mhpli-fatih-cetinkayanin-aci-gunu-oglu-kazada-yasamini-yitirdi-43414730"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/terkos-golu-nde-kaybolan-son-kisinin-de-cansiz-bedeni-bulundu-3935561"
                 }
               ],
-              "time": "11:18"
+              "time": "18:29"
+            },
+            {
+              "id": "tr-son-dakika-3",
+              "text": "Balıkesir'in Sındırgı ilçesinde 4 büyüklüğünde deprem oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/balikesirde-4-buyuklugunde-deprem-1755849"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-sindirgi-da-4-buyuklugunde-deprem-3935498"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/balikesir-sindirgida-4-buyuklugunde-deprem-3001958"
+                }
+              ],
+              "time": "17:48"
             }
           ]
         },
@@ -56,19 +76,19 @@
           "items": [
             {
               "id": "tr-gundem-1",
-              "text": "Hatay'da 3,9 büyüklüğünde deprem",
+              "text": "Kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/hatayda-3-9-buyuklugunde-deprem-43415667"
+                  "url": "https://www.hurriyet.com.tr/gundem/dondurucu-soguk-ve-kar-yagisi-devam-ediyor-5-ilde-egitime-ara-verildi-43416882"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/son-dakika-hatayda-deprem-mi-oldu-az-once-deprem-hatayda-nerede-oldu-hatay-deprem-kandilli-ve-afad-son-depremler-listesi-16-aralik-2026-1755729"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4161968"
                 }
               ],
-              "time": "07:42"
+              "time": "07:32"
             }
           ]
         },
@@ -78,19 +98,31 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Cumhurbaşkanı Erdoğan, G20 Zirvesi'nin ardından ABD'den ayrıldı",
+              "text": "Cevdet Yılmaz: Emeklilere yönelik iyileştirmeleri yeterli bulmuyoruz, çalışma sürüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/yilmazdan-emekli-maasi-aciklamasi-yeterli-bulmuyoruz-iyilestirmek-icin-calisiyoruz-1755885"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/yilmaz-dan-emekli-maaszammi-f-35-s-400-ve-terorsuz-turkiye-aciklamasi-3935518"
+                }
+              ],
+              "time": "04:40"
+            },
+            {
+              "id": "tr-politika-2",
+              "text": "TBMM'de Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 bütçeleri kabul edildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi/4160631"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi-43415655"
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-ile-calisma-ve-sosyal-guvenlik-bakanliginin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4161950"
                 }
               ],
-              "time": "00:53"
+              "time": "22:49"
             }
           ]
         },
@@ -100,57 +132,51 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
-              "text": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılığı 2028'e uzattı",
+              "text": "Plastik poşetin satış fiyatı 1 Ocak 2027'den itibaren 1 lira 30 kuruş olacak",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti/4160652"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/plastik-poset-fiyati-yeni-yilda-1-lira-30-kurus-olacak/4162093"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/tcmb-zorunlu-karsilik-uygulamasinin-suresini-uzatti-3935267"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/plastik-poset-yeni-yilda-1-lira-30-kurusa-satilacak-1755889"
                 }
               ],
-              "time": "01:16"
+              "time": "06:03"
             },
             {
               "id": "tr-ekonomi-2",
-              "text": "Benzin ve motorinde ÖTV, pompa fiyatı artmayacak şekilde yeniden belirlendi",
+              "text": "TCMB reeskont ve avans faizlerini 200 baz puan indirdi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/akaryakitta-otv-tutarlari-yeniden-belirlendi-43415647"
-                }
-              ],
-              "time": "00:09"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "tr-spor-1",
-              "text": "Fenerbahçe Tarfin, EuroLeague'de Hapoel Tel Aviv'i 75-65 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-munihte-hapoel-tel-avivi-maglup-etti/4160609"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/merkez-bankasi-reeskont-ve-avans-faiz-oranlarini-yeniden-belirledi-1755878"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/hapoel-tel-aviv-fenerbahce-tarfin-mac-sonucu-ve-ozeti-euroleague-hapoel-fb-mac-skoru-ve-ozeti-3935264"
+                  "url": "https://www.haberturk.com/ekonomi/merkez-bankasi-reeskont-ve-avans-faiz-oranlarini-dusurdu-iste-yeni-oranlar-3935580"
                 }
               ],
-              "time": "00:34"
+              "time": "00:23"
+            },
+            {
+              "id": "tr-ekonomi-3",
+              "text": "Bakan Işıkhan: Emekli aylıklarına yasal zammın üzerinde artış için çalışma sürüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/bakan-isikhan-asgari-ucrette-en-iyi-noktada-bulusmak-istiyoruz-1755857"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517"
+                }
+              ],
+              "time": "19:18"
             }
           ]
         }
@@ -166,35 +192,43 @@
           "items": [
             {
               "id": "dunya-son-dakika-1",
-              "text": "Trump, Çin Devlet Başkanı Şi ile Miami'de görüştü",
+              "text": "Ukrayna Devlet Başkanı Zelenskiy, Putin'in Moskova'da görüşme davetini reddetti",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-devlet-baskani-si-ile-miamide-gorustu/4160744"
+                  "url": "https://www.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-putinin-moskovada-gorusme-davetini-reddetti/4162032"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/zelenski-putinin-moskova-davetini-reddetti-1755882"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/cin-devlet-baskani-si-ve-abd-baskani-trump-bu-yil-dorduncu-kez-bir-araya-geldi-cin-abd-iliskilerinde-onemli-uzlasi-mesaji-3935284"
+                  "url": "https://www.haberturk.com/dunya/ukrayna-devlet-baskani-zelenskiy-putin-in-moskova-da-gorusme-davetini-reddetti-3935578"
                 }
               ],
-              "time": "05:49"
+              "time": "00:10"
             },
             {
               "id": "dunya-son-dakika-2",
-              "text": "Rusya'nın Kiev'e füze saldırısında ölenler var",
+              "text": "İsrail'in Suriye'de BM tesisini yanlışlıkla vurması sonucu 4 barış gücü askeri öldü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "France 24",
-                  "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/israil-suriyede-bm-tesisini-vurdu-iki-baris-gucu-askeri-hayatini-kaybetti-1755852"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange"
+                  "title": "France 24",
+                  "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
                 }
               ],
-              "time": "02:02"
+              "time": "18:17"
             }
           ]
         },
@@ -204,19 +238,19 @@
           "items": [
             {
               "id": "dunya-gundem-1",
-              "text": "ABD'de hemşirenin ölümüne ilişkin sınır devriyesi görevlisine cinayet suçlaması",
+              "text": "Hindistan'daki kömür madeni patlamasında ölü sayısı 18'e yükseldi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/hindistandaki-komur-madeni-patlamasinda-hayatini-kaybedenlerin-sayisi-18e-yukseldi-3001743"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti"
+                  "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
                 }
               ],
-              "time": "00:05"
+              "time": "12:57"
             }
           ]
         },
@@ -226,35 +260,91 @@
           "items": [
             {
               "id": "dunya-politika-1",
-              "text": "Trump, yapay zekada kapsamlı küresel düzenlemeye sıcak bakmadı",
+              "text": "BM Güvenlik Konseyi, Guterres'in halefi için 11. oylamada da uzlaşamadı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "France 24",
-                  "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/bm-de-liderlik-krizi-65-yil-sonra-bir-ilk-yasanabilir-3935576"
                 }
               ],
-              "time": "03:54"
+              "time": "04:48"
             },
             {
               "id": "dunya-politika-2",
-              "text": "Zelenskiy: Rusya savaşı bitirirse yeniden aday olmayacağım",
+              "text": "Irak Başbakanı Zeydi, orduya Ketaib Hizbullah'ın bulunduğu bölgeye ilerleme talimatı verdi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/son-dakika-zelenskiy-aday-olmayacagim-3935261"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydiden-orduya-ketaib-hizbullahin-bulundugu-bolgeye-ilerleme-talimati/4162012"
                 },
                 {
-                  "title": "France 24",
-                  "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/irakta-iran-destekli-milislere-karsi-adim-basbakan-zeydi-orduya-talimat-verdi-1755875"
                 }
               ],
-              "time": "23:58"
+              "time": "23:49"
+            },
+            {
+              "id": "dunya-politika-3",
+              "text": "BM Genel Kurulu, Filistin'in kendi kaderini tayin hakkını 9'a karşı 163 oyla kabul etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-filistinin-kendi-kaderini-tayin-etme-hakkini-9a-karsi-163-oyla-kabul-etti/4162061"
+                }
+              ],
+              "time": "01:49"
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
+            {
+              "id": "dunya-ekonomi-1",
+              "text": "AB ile Hindistan, 20 yıllık müzakerenin ardından serbest ticaret anlaşmasını imzaladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ab-ve-hindistan-20-yillik-muzakerelerin-ardindan-serbest-ticaret-anlasmasina-imza-atti/4161777"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people"
+                }
+              ],
+              "time": "19:52"
+            }
+          ]
+        },
+        {
+          "id": "spor",
+          "title": "Spor",
+          "items": [
+            {
+              "id": "dunya-spor-1",
+              "text": "PSG, Mamelodi Sundowns'u 2-0 yenerek FIFA Kıtalararası Kupası'nı kazandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/-fifa-kitalararasi-kupasinda-sampiyon-paris-saint-germain/4161879"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title"
+                }
+              ],
+              "time": "21:36"
             }
           ]
         }

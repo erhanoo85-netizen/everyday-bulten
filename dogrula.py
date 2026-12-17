@@ -1,13 +1,130 @@
-"""Yayından önce bülteni denetler. Kullanım: python dogrula.py docs/aksam.json"""
+"""Yayından önce bülteni denetler.
+
+Kullanım:
+  python dogrula.py docs/aksam.json            denetler
+  python dogrula.py --temizle docs/aksam.json  kurala uymayan maddeleri siler, sonra denetler
+"""
 import json
 import re
 import sys
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 BOLGELER = ["turkiye", "dunya"]
 KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
+EN_ESKI = timedelta(hours=72)
+
+KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",
+             "cumhuriyet.com.tr", "aljazeera.com", "france24.com", "euronews.com"]
+AJANSLAR = {"aa.com.tr", "dha.com.tr"}
+# Ölüm, suç isnadı ve sağlık: iki ayrı kaynak ya da cümlede açıklamayı yapan belli olmalı.
+HASSAS = re.compile(r"(\böldü\b|hayatını kaybet|yaşamını yitir|vefat|intihar|gözaltı|tutuklan|tutuklu|soruşturma|"
+                    r"iddianame|suçlan|operasyonda yakalan|hastaneye|ameliyat|yoğun bakım|hastalığı)", re.I)
+ACIKLAYAN = re.compile(r"(bakan|başsavcı|savcılı|mahkeme|valili|kaymakam|emniyet|jandarma|afad|başkanlığı|"
+                       r"sözcüsü|ailesi|hastane(si)?:|kulüb|federasyon|tff|açıkladı|duyurdu|:)", re.I)
+BELIRSIZ = re.compile(r"(iddia edil|öne sürül|söylenti|kulis|olduğu konuşuluyor)", re.I)
+
+
+def alan(url):
+    ad = (urlparse(url).hostname or "").lower()
+    return next((k for k in KAYNAKLAR if ad == k or ad.endswith("." + k)), None)
+
+
+def kural_hatalari(m, kategori):
+    """Ağ gerektirmeyen içerik kuralları."""
+    hata = []
+    metin = m.get("text", "")
+    alanlar = set()
+    for k in m.get("sources", []):
+        a = alan(k.get("url", ""))
+        if not a:
+            hata.append(f"sabit kaynak listesinde olmayan adres: {k.get('url')}")
+        else:
+            alanlar.add(a)
+    soylenti = metin.startswith("Söylenti:")
+    if soylenti:
+        if kategori != "spor":
+            hata.append("söylenti yalnızca spor bölümünde olabilir")
+        if HASSAS.search(metin):
+            hata.append("söylentide sağlık ve suç konusu olmaz")
+    else:
+        if BELIRSIZ.search(metin):
+            hata.append("kesinleşmemiş ifade (iddia, öne sürülen, söylenti)")
+        if len(alanlar) < 2 and not alanlar & AJANSLAR:
+            hata.append("tek kaynak ajans değil; ikinci bir kaynak gerekli")
+        if HASSAS.search(metin) and len(alanlar) < 2 and not ACIKLAYAN.search(metin):
+            hata.append("hassas haber: iki kaynak ya da açıklamayı yapan gerekli")
+    return hata
+
+
+def sayfa_hatasi(url, simdi=None):
+    """Kaynak sayfası açılıp okunamıyorsa ya da eskiyse nedenini döndürür."""
+    istek = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; bulten-denetim)",
+                                                 "Accept-Language": "tr,en"})
+    for deneme in (1, 2):
+        try:
+            with urllib.request.urlopen(istek, timeout=20) as cevap:
+                sayfa = cevap.read(3_000_000).decode("utf-8", "ignore")
+            break
+        except Exception as e:
+            if deneme == 2:
+                return f"sayfa açılmadı ({e})"
+    metin = re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", sayfa)
+    if len(" ".join(metin.split())) < 600:
+        return "sayfada okunabilir metin yok"
+    tarih = re.search(r'(?:article:published_time"\s+content=|"datePublished"\s*:\s*)"([^"]+)"', sayfa)
+    if tarih:
+        try:
+            an = datetime.fromisoformat(tarih.group(1).strip().replace("Z", "+00:00"))
+            if an.tzinfo is None:
+                an = an.replace(tzinfo=timezone(timedelta(hours=3)))
+            if (simdi or datetime.now(timezone.utc)) - an > EN_ESKI:
+                return f"haber eski ({an:%d.%m.%Y})"
+        except ValueError:
+            pass
+    return None
+
+
+def sorunlu_maddeler(b, ag=True):
+    """{madde id: [nedenler]}"""
+    maddeler = [(m, s.get("id")) for r in b.get("regions", []) for s in r.get("sections", []) for m in s.get("items", [])]
+    sayfalar = {}
+    if ag:
+        adresler = sorted({k.get("url", "") for m, _ in maddeler for k in m.get("sources", []) if alan(k.get("url", ""))})
+        with ThreadPoolExecutor(8) as havuz:
+            sayfalar = dict(zip(adresler, havuz.map(sayfa_hatasi, adresler)))
+    sorunlu, metinler = {}, set()
+    for m, kategori in maddeler:
+        # Okunamayan kaynak maddeden düşülür; kurallar kalan kaynaklarla uygulanır.
+        kalan = [k for k in m.get("sources", []) if not sayfalar.get(k.get("url", ""))]
+        nedenler = []
+        if not kalan:
+            nedenler = [f"{u}: {h}" for u, h in ((k.get("url"), sayfalar.get(k.get("url"))) for k in m.get("sources", [])) if h]
+        nedenler += kural_hatalari({**m, "sources": kalan}, kategori)
+        metin = " ".join(m.get("text", "").lower().split())
+        if (kategori, metin) in metinler:
+            nedenler.append("yinelenen madde")
+        metinler.add((kategori, metin))
+        if not m.get("text") or len(m.get("text", "")) > EN_UZUN:
+            nedenler.append(f"metin boş veya {EN_UZUN} karakterden uzun")
+        if m.get("unverified"):
+            nedenler.append("doğrulanmamış haber yayınlanmaz")
+        if nedenler:
+            sorunlu[m.get("id")] = nedenler
+        else:
+            m["sources"] = kalan
+    return sorunlu
+
+
+def temizle(b, sorunlu):
+    for r in b.get("regions", []):
+        for s in r.get("sections", []):
+            s["items"] = [m for m in s.get("items", []) if m.get("id") not in sorunlu]
+        r["sections"] = [s for s in r.get("sections", []) if s["items"]]
 
 
 def denetle(b):
@@ -34,11 +151,6 @@ def denetle(b):
                 if not ad or ad in idler:
                     hata.append(f"id eksik veya yinelenen: {ad}")
                 idler.add(ad)
-                metin = m.get("text", "")
-                if not metin or len(metin) > EN_UZUN:
-                    hata.append(f"{ad}: metin boş veya {EN_UZUN} karakterden uzun")
-                if m.get("unverified"):
-                    hata.append(f"{ad}: doğrulanmamış haber yayınlanmaz")
                 saat = m.get("time")
                 if saat is not None and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(saat)):
                     hata.append(f"{ad}: time SS:DD biçiminde olmalı")
@@ -56,11 +168,22 @@ def denetle(b):
 
 
 if __name__ == "__main__":
-    with open(sys.argv[1], encoding="utf-8") as dosya:
-        hatalar, uyarilar = denetle(json.load(dosya))
+    yol = sys.argv[-1]
+    with open(yol, encoding="utf-8") as dosya:
+        bulten = json.load(dosya)
+    sorunlu = sorunlu_maddeler(bulten, ag="--baglantisiz" not in sys.argv)
+    for ad, nedenler in sorunlu.items():
+        print("SİLİNDİ" if "--temizle" in sys.argv else "HATA", ad, "-", "; ".join(nedenler))
+    if "--temizle" in sys.argv:
+        temizle(bulten, sorunlu)
+        with open(yol, "w", encoding="utf-8") as dosya:
+            json.dump(bulten, dosya, ensure_ascii=False, indent=2)
+        sorunlu = {}
+    hatalar, uyarilar = denetle(bulten)
     for u in uyarilar:
         print("UYARI", u)
     for h in hatalar:
         print("HATA", h)
-    print("Geçti" if not hatalar else "Yayınlanamaz")
-    sys.exit(1 if hatalar else 0)
+    gecti = not hatalar and not sorunlu
+    print("Geçti" if gecti else "Yayınlanamaz")
+    sys.exit(0 if gecti else 1)

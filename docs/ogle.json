@@ -4,8 +4,8 @@
     "id": "2026-12-17-ogle",
     "date": "2026-12-17",
     "slot": "ogle",
-    "generatedAt": "2026-12-17T12:10:00+03:00",
-    "publishedAt": "2026-12-17T12:10:00+03:00"
+    "generatedAt": "2026-12-17T16:25:00+03:00",
+    "publishedAt": "2026-12-17T16:25:00+03:00"
   },
   "regions": [
     {
@@ -18,6 +18,22 @@
           "items": [
             {
               "id": "tr-son-dakika-1",
+              "text": "Muğla'nın Datça açıklarında 3,9 büyüklüğünde deprem oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-17-aralik-2026-1755986"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/mugla-depremle-sarsildi-afad-ilk-verileri-acikladi-p390441"
+                }
+              ],
+              "time": "13:50"
+            },
+            {
+              "id": "tr-son-dakika-2",
               "text": "Malatya'da otomobil istinat duvarına çarptı: 2 kişi öldü, 4 kişi yaralandı",
               "unverified": false,
               "sources": [
@@ -33,40 +49,20 @@
               "time": "01:55"
             },
             {
-              "id": "tr-son-dakika-2",
+              "id": "tr-son-dakika-3",
               "text": "Terkos Gölü'nde kaybolan üç kişiden sonuncusunun cansız bedenine ulaşıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/tekneleri-alabora-olmustu-enes-selimin-cansiz-bedeni-9-gun-sonra-bulundu-1755853"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/terkos-golunde-kaybolan-son-kisinin-de-cansiz-bedenine-ulasildi-43416650"
                 },
                 {
                   "title": "Habertürk",
                   "url": "https://www.haberturk.com/gundem/terkos-golu-nde-kaybolan-son-kisinin-de-cansiz-bedeni-bulundu-3935561"
                 }
               ],
-              "time": "18:29"
-            },
-            {
-              "id": "tr-son-dakika-3",
-              "text": "Balıkesir'in Sındırgı ilçesinde 4 büyüklüğünde deprem oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/balikesirde-4-buyuklugunde-deprem-1755849"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-sindirgi-da-4-buyuklugunde-deprem-3935498"
-                },
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/balikesir-sindirgida-4-buyuklugunde-deprem-3001958"
-                }
-              ],
-              "time": "17:48"
+              "time": "19:25"
             }
           ]
         },
@@ -76,6 +72,38 @@
           "items": [
             {
               "id": "tr-gundem-1",
+              "text": "Tunceli'deki kadınları hedef alan liste soruşturmasında 5 şüpheli adli kontrolle serbest",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/gundem/tuncelide-kadinlari-hedef-alan-liste-sorusturmasinda-5-supheli-adli-kontrolle-serbest-3002445"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/tuncelide-kadinlari-hedef-alan-liste-sorusturmasi-supheliler-adli-kontrolle-serbest-birakildi-savciliktan-karara-itiraz-43417597"
+                }
+              ],
+              "time": "15:06"
+            },
+            {
+              "id": "tr-gundem-2",
+              "text": "İmamoğlu'nun diplomasına ilişkin soruşturmada 19 soru Belçika'ya iletildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/imamogluna-ikinci-diploma-sorusturmasi-19-soru-belcikaya-ulasti-1755995"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/imamoglunun-belcika-diplomasina-iliskin-sorusturmada-sicak-gelisme-19-soru-belcika-adli-makamlarina-iletildi-43417548"
+                }
+              ],
+              "time": "14:59"
+            },
+            {
+              "id": "tr-gundem-3",
               "text": "Kar yağışı nedeniyle Hakkari dahil bazı illerde eğitime ara verildi",
               "unverified": false,
               "sources": [
@@ -89,22 +117,6 @@
                 }
               ],
               "time": "07:32"
-            },
-            {
-              "id": "tr-gundem-2",
-              "text": "Dink ailesi, cinayet yerine ilişkin yeni uzman raporlarını savcılığa sundu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/hrant-dink-cinayetinde-carpici-iddia-tek-ates-eden-ogun-samast-degildi-43416871"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-p390095"
-                }
-              ],
-              "time": "02:01"
             }
           ]
         },
@@ -114,7 +126,23 @@
           "items": [
             {
               "id": "tr-politika-1",
-              "text": "Bakan Gürlek: İstanbul'u dünyanın önde gelen tahkim merkezlerinden biri yapmak istiyoruz",
+              "text": "MSB: F-35 için ABD ile temaslar sürüyor, teslimat takvimi görüşmelerle şekillenecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/msbden-f-35-aciklamasi-abd-ile-temaslar-suruyor-1755965"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/son-dakika-msb-den-s-400-ve-f-35-aciklamasi-p390405"
+                }
+              ],
+              "time": "12:05"
+            },
+            {
+              "id": "tr-politika-2",
+              "text": "Bakan Gürlek: İstanbul'u dünyanın önde gelen tahkim merkezlerinden biri yapacağız",
               "unverified": false,
               "sources": [
                 {
@@ -122,35 +150,11 @@
                   "url": "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-istanbul-icin-yeni-hedef-dunyanin-tahkim-merkezlerinden-biri-olacak-43417152"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/bakan-gurlek-istanbul-u-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-haline-getirecegiz-3935646"
-                },
-                {
                   "title": "NTV",
                   "url": "https://www.ntv.com.tr/turkiye/bakan-gurlek-istanbulu-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-haline-getirecegiz-1755949"
                 }
               ],
               "time": "11:07"
-            },
-            {
-              "id": "tr-politika-2",
-              "text": "AK Parti Sözcüsü Çelik: Suriye'nin egemenliğine dönük saldırılar kabul edilemez",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-israile-tepki-suriyenin-egemenligine-donuk-saldirilar-kabul-edilemez-43417048"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/ak-parti-sozcusu-celik-ten-israil-in-suriye-deki-bm-yerleskesine-saldirisina-tepki-3935645"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/ak-parti-sozcusu-celikten-israile-tepki-suriyenin-egemenligine-donuk-saldirilar-kabul-edilemez-1755939"
-                }
-              ],
-              "time": "10:15"
             },
             {
               "id": "tr-politika-3",
@@ -176,6 +180,22 @@
           "items": [
             {
               "id": "tr-ekonomi-1",
+              "text": "İstanbul Havalimanı, Avrupa'nın en yoğun havalimanı oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-1755994"
+                },
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/ekonomi/avrupanin-en-yogun-10-havalimanindan-ikisi-istanbulda-3002419"
+                }
+              ],
+              "time": "14:48"
+            },
+            {
+              "id": "tr-ekonomi-2",
               "text": "TCMB reeskont ve avans faizlerini 200 baz puan indirdi",
               "unverified": false,
               "sources": [
@@ -189,22 +209,6 @@
                 }
               ],
               "time": "00:23"
-            },
-            {
-              "id": "tr-ekonomi-2",
-              "text": "Bakan Işıkhan: Emekli aylıklarında yasal zammın üzerinde artış için çalışma sürüyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/bakan-isikhan-asgari-ucrette-en-iyi-noktada-bulusmak-istiyoruz-1755857"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517"
-                }
-              ],
-              "time": "19:18"
             }
           ]
         }
@@ -220,27 +224,23 @@
           "items": [
             {
               "id": "dunya-son-dakika-1",
-              "text": "Trump, Epstein belgelerinin açıklanmasını öngören yasa tasarısını veto etti",
+              "text": "Trump, Epstein belgelerinin daha fazla açıklanmasını öngören tasarıyı veto etti",
               "unverified": false,
               "sources": [
                 {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/abd-baskani-trump-epstein-tasarisini-veto-etti-3002109"
+                },
+                {
                   "title": "Al Jazeera",
                   "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/trump-epstein-hakkinda-daha-fazla-belgenin-aciklanmasini-ongoren-tasariyi-veto-etti-3935592"
                 }
               ],
-              "time": "08:09"
+              "time": "09:32"
             },
             {
               "id": "dunya-son-dakika-2",
-              "text": "İsrail'in Suriye'de BM tesisini yanlışlıkla vurması sonucu 4 barış gücü askeri öldü",
+              "text": "İsrail ordusu, Suriye'de BM tesisini yanlışlıkla vurduğunu açıkladı",
               "unverified": false,
               "sources": [
                 {
@@ -248,8 +248,8 @@
                   "url": "https://www.ntv.com.tr/dunya/israil-suriyede-bm-tesisini-vurdu-iki-baris-gucu-askeri-hayatini-kaybetti-1755852"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/israil-ordusu-bm-merkezini-mi-vurdu-p390211"
                 }
               ],
               "time": "18:17"
@@ -270,11 +270,11 @@
                   "url": "https://www.hurriyet.com.tr/dunya/hindistanda-maden-faciasinda-hayatini-kaybedenlerin-sayisi-33e-cikti-43417132"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/hindistandaki-komur-madeni-patlamasinda-hayatini-kaybedenlerin-sayisi-33e-yukseldi-3002270"
                 }
               ],
-              "time": "10:29"
+              "time": "11:02"
             }
           ]
         },
@@ -284,35 +284,35 @@
           "items": [
             {
               "id": "dunya-politika-1",
-              "text": "BM Güvenlik Konseyi, Guterres'in halefi için 11. oylamada da uzlaşamadı",
+              "text": "Avrupa Parlamentosu, 'Made in EU' düzenlemesi için AB üyeleriyle müzakereye onay verdi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/avrupa-parlamentosu-made-in-eu-duzenlemesi-icin-ab-uyeleriyle-muzakerelere-onay-verdi-1755988"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/son-dakika-made-in-eu-icin-dugmeye-basildi-43417521"
                 }
               ],
-              "time": "04:48"
+              "time": "14:16"
             },
             {
               "id": "dunya-politika-2",
-              "text": "Irak Başbakanı Zeydi, İran destekli milislere karşı orduya talimat verdi",
+              "text": "ABD Temsilciler Meclisi, 1,15 trilyon dolarlık savunma yetki yasasını reddetti",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydiden-orduya-ketaib-hizbullahin-bulundugu-bolgeye-ilerleme-talimati/4162012"
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/abd-temsilciler-meclisi-1-15-trilyon-dolarlik-savunma-butcesini-reddetti-3002246"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/irakta-iran-destekli-milislere-karsi-adim-basbakan-zeydi-orduya-talimat-verdi-1755875"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/trump-yonetiminin-plani-temsilciler-meclisine-takildi-1-15-trilyon-dolarlik-tasari-reddedildi-43417125"
                 }
               ],
-              "time": "00:18"
+              "time": "11:18"
             }
           ]
         },
@@ -322,35 +322,35 @@
           "items": [
             {
               "id": "dunya-ekonomi-1",
-              "text": "Pablo Hernández de Cos, Avrupa Merkez Bankası'nın yeni başkanı olarak onaylandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/avrupa-merkez-bankasi-baskani-belli-oldu-3935606"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/17/eu-leaders-confirm-pablo-hernandez-de-cos-as-next-ecb-president"
-                }
-              ],
-              "time": "09:49"
-            },
-            {
-              "id": "dunya-ekonomi-2",
-              "text": "Google, çocukların gizliliği konusunda yaklaşık 1 milyar dolarlık uzlaşmaya vardı",
+              "text": "AB, TikTok'a bağımlılık yaratan tasarım nedeniyle 1,91 milyar avro ceza kesti",
               "unverified": false,
               "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/rekor-uzlasi-google-1-milyar-dolar-odeyecek-ebeveynlere-yetki-verecek-1755940"
+                  "url": "https://www.ntv.com.tr/dunya/tiktoka-rekor-ceza-kumar-makinesi-gibi-calisiyor-1756002"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/abden-tiktoka-rekor-para-cezasi-uygulamanin-tasarimi-degisecek-43417606"
                 }
               ],
-              "time": "10:45"
+              "time": "15:33"
+            },
+            {
+              "id": "dunya-ekonomi-2",
+              "text": "ABD Senatosu, Çin menşeli araçlara en az 15 yıl yasak getiren tasarıyı kabul etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/senato-onayladi-abdde-cin-menseli-araclara-2042ye-kadar-yasak-geliyor-1755964"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/abd-dugmeye-basti-4-ulkeye-15-yillik-otomotiv-ambargosu-43417068"
+                }
+              ],
+              "time": "13:29"
             },
             {
               "id": "dunya-ekonomi-3",
@@ -366,29 +366,7 @@
                   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people"
                 }
               ],
-              "time": "09:44"
-            }
-          ]
-        },
-        {
-          "id": "spor",
-          "title": "Spor",
-          "items": [
-            {
-              "id": "dunya-spor-1",
-              "text": "PSG, Mamelodi Sundowns'u 2-0 yenerek FIFA Kıtalararası Kupası'nı kazandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/-fifa-kitalararasi-kupasinda-sampiyon-paris-saint-germain/4161879"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title"
-                }
-              ],
-              "time": "21:36"
+              "time": "09:43"
             }
           ]
         }

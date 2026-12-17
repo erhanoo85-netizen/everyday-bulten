@@ -1,6 +1,6 @@
 # Bülten hazırlama görevi (zamanlanmış Claude görevi için talimat)
 
-Günde 4 yayın, Türkiye saati: 08:00 (sabah), 12:00 ve 16:00 (ogle; 16:00 öğleninkinin üzerine yazar), 20:00 (aksam). Bu depoda yalnızca `docs/<slot>.json` değişir.
+Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her biri öncekinin üzerine yazar); 20:00 ve 23:00 (aksam; 23:00 20:00'ninkinin üzerine yazar). Kullanıcılar kategori seçebildiği için, doğrulanmış haber varsa her bölgede her kategoriye (spor ve ekonomi dahil) 3-5 madde koy; doğrulanamayanla doldurma. Bu depoda yalnızca `docs/<slot>.json` değişir.
 
 ## Adımlar
 1. Yalnızca sabit kaynaklara bak; tüm web'i tarama.

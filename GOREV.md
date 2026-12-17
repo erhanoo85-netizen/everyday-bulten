@@ -1,13 +1,13 @@
 # Bülten hazırlama görevi (zamanlanmış Claude görevi için talimat)
 
-Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her biri öncekinin üzerine yazar); 20:00 ve 23:00 (aksam; 23:00 20:00'ninkinin üzerine yazar). Kullanıcılar kategori seçebildiği için, doğrulanmış haber varsa her bölgede her kategoriye (spor ve ekonomi dahil) 3-5 madde koy; doğrulanamayanla doldurma. Bu depoda yalnızca `docs/<slot>.json` değişir.
+Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her biri öncekinin üzerine yazar); 20:00 ve 23:00 (aksam; 23:00 20:00'ninkinin üzerine yazar). Kullanıcılar kategori seçebildiği için, doğrulanmış haber varsa her bölgede her kategoriye (spor ve ekonomi dahil) madde koy; doğrulanamayanla doldurma. Bu depoda yalnızca `docs/<slot>.json` değişir.
 
 ## Adımlar
 1. Yalnızca sabit kaynaklara bak; tüm web'i tarama.
    - Ajanslar: AA, DHA
    - Türkiye: Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet
    - Dünya: AA, Al Jazeera, France 24, Euronews
-2. Türkiye ve Dünya için kategori başına en fazla 3 madde seç (spor: en fazla 5): son-dakika, gundem, politika, spor, ekonomi. Haber yoksa kategoriyi koyma.
+2. Türkiye ve Dünya için kategori başına 3-4 madde seç (spor: Türkiye 5-7, Dünya 4-5): son-dakika, gundem, politika, spor, ekonomi. Haber yoksa kategoriyi koyma.
 3. Her maddeyi kurallara göre doğrula ve yaz.
 4. `docs/aksam.json` biçimini örnek alarak `docs/<slot>.json` dosyasını yaz.
 5. `python dogrula.py docs/<slot>.json` çalıştır. "Geçti" demeden yayınlama.
@@ -21,7 +21,8 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 
 ## Spor (her yayında ayrıca tara)
 - Spor neredeyse her gün vardır; spor bölümü boşsa yayınlamadan önce spor sayfalarını yeniden tara: aa.com.tr/tr/spor, dha.com.tr/spor, hurriyet.com.tr/sporarena, ntv.com.tr/sporskor, haberturk.com/spor, sozcu.com.tr/spor.
-- Hedef: Türkiye'de 3-5, Dünya'da 2-3 madde. Futbol (Süper Lig, millî takımlar, Avrupa kupaları) yanında basketbol, voleybol ve millî sporcuların sonuçları.
+- Dünya sporu için ayrıca tara: aa.com.tr/tr/spor, aljazeera.com/sports, france24.com/en/sport, tr.euronews.com (spor haberleri). Avrupa ligleri ve kupaları, NBA, tenis, Formula 1, büyük uluslararası turnuvalar. Dünya bölümünde spor boş bırakılmaz; boşsa yeniden tara.
+- Hedef: Türkiye'de 5-7, Dünya'da 4-5 madde (spor bölümü). Son 24 saatte oynanan maçlar yeni sayılır. Futbol (Süper Lig, millî takımlar, Avrupa kupaları) yanında basketbol, voleybol ve millî sporcuların sonuçları.
 - Oynanmış maçın sonucu ve resmî fikstür/kura resmî veridir: AA veya DHA haberi tek başına yeterlidir.
 - Kulüp ya da federasyonun resmî açıklaması (KAP bildirimi dahil), AA/DHA aktarıyorsa yeterlidir.
 - Transfer söylentisi yayınlanabilir (yalnızca spor, bölge başına en fazla 2): cümle "Söylenti:" ile başlar ve kimin yazdığını söyler (ör. "Söylenti: Hürriyet'e göre X kulübü Y ile görüşüyor"). Sabit kaynaklardan birinin haberi yeter; kesinleşmiş gibi yazılmaz, rakam ancak kaynağa atfedilerek verilir.

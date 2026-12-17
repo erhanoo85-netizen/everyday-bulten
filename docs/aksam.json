@@ -4,8 +4,8 @@
     "id": "2026-12-17-aksam",
     "date": "2026-12-17",
     "slot": "aksam",
-    "generatedAt": "2026-12-17T23:09:00+03:00",
-    "publishedAt": "2026-12-17T23:09:00+03:00"
+    "generatedAt": "2026-12-17T23:20:00+03:00",
+    "publishedAt": "2026-12-17T23:20:00+03:00"
   },
   "regions": [
     {
@@ -70,6 +70,22 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "tr-gundem-akacan",
+              "text": "Beyaz Kelebekler'in kurucu üyesi Ender Akacan hayatını kaybetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/magazin/ender-akacan-hayatini-kaybetti-3935844"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/beyaz-kelebekler-in-kurucu-uyesi-ender-akacan-hayatini-kaybetti-p390539"
+                }
+              ],
+              "time": "19:18"
+            },
             {
               "text": "İBB Meclisi, 2027 mezarlık ücretlerini belirledi; boş mezar yeri 428 bin 97 liraya çıktı",
               "unverified": false,
@@ -310,19 +326,19 @@
           "items": [
             {
               "id": "dn-son-dakika-epstein",
-              "text": "ABD Temsilciler Meclisi, Trump'ın Epstein belgeleri tasarısına vetosunu aştı",
+              "text": "ABD Senatosu da vetoyu aştı: Trump'ın reddettiği Epstein belgeleri yasası yasalaştı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/trumpa-kongrede-epstein-darbesi-veto-ettigi-tasari-ezici-cogunlukla-asildi-1756032"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/trumpin-veto-ettigi-epstein-yasa-tasarisi-senatoda-da-vetoyu-asan-cogunlukla-kabul-edilerek-yasalasti/4163164"
                 },
                 {
                   "title": "Habertürk",
                   "url": "https://www.haberturk.com/dunya/trump-in-epstein-dosyalarina-iliskin-vetosunu-iptal-karari-3935850"
                 }
               ],
-              "time": "23:00"
+              "time": "22:20"
             },
             {
               "id": "dn-son-dakika-bm-sorusturma",

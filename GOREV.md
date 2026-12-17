@@ -24,7 +24,9 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Hedef: Türkiye'de 3-5, Dünya'da 2-3 madde. Futbol (Süper Lig, millî takımlar, Avrupa kupaları) yanında basketbol, voleybol ve millî sporcuların sonuçları.
 - Oynanmış maçın sonucu ve resmî fikstür/kura resmî veridir: AA veya DHA haberi tek başına yeterlidir.
 - Kulüp ya da federasyonun resmî açıklaması (KAP bildirimi dahil), AA/DHA aktarıyorsa yeterlidir.
-- Transfer söylentisi, iddia ve yorum yayınlanmaz; transfer yalnızca kulüp açıklamasıyla.
+- Transfer söylentisi yayınlanabilir (yalnızca spor, bölge başına en fazla 2): cümle "Söylenti:" ile başlar ve kimin yazdığını söyler (ör. "Söylenti: Hürriyet'e göre X kulübü Y ile görüşüyor"). Sabit kaynaklardan birinin haberi yeter; kesinleşmiş gibi yazılmaz, rakam ancak kaynağa atfedilerek verilir.
+- Söylentide sağlık, suç, disiplin, özel hayat iddiası ve 18 yaşından küçük oyuncu olmaz. Sonradan yalanlanan söylenti yeni yayında tutulmaz. Yorum yayınlanmaz.
+- Bu istisna yalnızca transfer içindir; diğer bütün haberlerde doğrulama kuralları aynen geçerlidir.
 - Sonucu belli olmayan (oynanmakta olan) maç için skor yazma.
 
 ## Kaynak bağımsızlığı

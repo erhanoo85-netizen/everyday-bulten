@@ -4,8 +4,8 @@
     "id": "2026-12-18-ogle",
     "date": "2026-12-18",
     "slot": "ogle",
-    "generatedAt": "2026-12-18T14:08:48+03:00",
-    "publishedAt": "2026-12-18T14:08:48+03:00"
+    "generatedAt": "2026-12-18T17:10:00+03:00",
+    "publishedAt": "2026-12-18T17:10:00+03:00"
   },
   "regions": [
     {
@@ -54,6 +54,70 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "tu-gundem-9",
+              "text": "Çukurova Belediyesi soruşturmasında ikinci dalga: 3 şüpheli gözaltına alındı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/cukurova-belediyesine-yonelik-sorusturmada-ikinci-dalga-3-supheli-gozaltina-alindi-43419029"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/cukurova-belediyesi-sorusturmasinda-3-gozalti-p390811"
+                }
+              ],
+              "time": "16:47"
+            },
+            {
+              "id": "tu-gundem-10",
+              "text": "Polonya'nın kırmızı bültenle aradığı şüpheli Antalya'da yakalandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/polonyanin-kirmizi-bultenle-aradigi-supheli-antalyada-yakalandi-43418973"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/polonyanin-kirmizi-bultenle-aradigi-supheli-antalyada-yakalandi-p390794"
+                }
+              ],
+              "time": "16:10"
+            },
+            {
+              "id": "tu-gundem-12",
+              "text": "İstanbul Valiliği kuvvetli rüzgar uyarısı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/istanbul-valiligi-uyardi-kuvvetli-ruzgar-etkili-olacak-43418898"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/akom-ve-valilik-uyardi-gunes-aldatmasin-ruzgar-cok-sert-geliyor-p390774"
+                }
+              ],
+              "time": "15:19"
+            },
+            {
+              "id": "tu-gundem-11",
+              "text": "Bakan Çiftçi: Yurt dışından getirilen suçlu sayısı son 1 haftada 895'e ulaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yurt-disindan-getirilen-suclu-sayisi-son-1-haftada-895e-ulasti/4163762"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-yurt-disindan-getirilen-suclu-sayisi-895e-ulasti-43418940"
+                }
+              ],
+              "time": "15:09"
+            },
             {
               "id": "tu-gundem-8",
               "text": "MSB: Eurofighter eğitimi alan 2. Türk pilot ilk yalnız uçuşunu yaptı",
@@ -189,9 +253,47 @@
           ]
         },
         {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "tu-politika-1",
+              "text": "Cumhurbaşkanı Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-/4163874"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-istanbulda-izmir-koordinasyon-toplantisina-katildi-43419035"
+                }
+              ],
+              "time": "16:27"
+            }
+          ]
+        },
+        {
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-spor-8",
+              "text": "Ziraat Türkiye Kupası'nda son 16 turu kuraları 25 Aralık'ta çekilecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kuralari-25-aralik-cuma-gunu-cekilecek/4163695"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/ziraat-turkiye-kupasi-nda-son-16-turunun-kura-tarihi-aciklandi-p390759"
+                }
+              ],
+              "time": "14:15"
+            },
             {
               "id": "tu-spor-7",
               "text": "Fenerbahçe bugün Süper Lig'de Kasımpaşa'ya konuk oluyor",
@@ -307,6 +409,34 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "tu-ekonomi-6",
+              "text": "'Made in EU' görüşmelerinde uzlaşma çıkmadı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/made-in-eu-gorusmelerinde-uzlasma-cikmadi-3936056"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/avrupa-parlamentosu-nda-made-in-eu-gorusmeleri-askiya-alindi-p390782"
+                }
+              ],
+              "time": "16:12"
+            },
+            {
+              "id": "tu-ekonomi-7",
+              "text": "Bakan Yumaklı: Çiftçilere yaklaşık 3,1 milyar lira destek ödenecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-yaklasik-3-1-milyar-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4163798"
+                }
+              ],
+              "time": "15:33"
+            },
+            {
               "id": "tu-ekonomi-5",
               "text": "Ticaret Bakanlığı: Made in EU düzenlemesi henüz yasalaşmadı",
               "unverified": false,
@@ -395,6 +525,22 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "du-son-dakika-4",
+              "text": "Rusya'nın Şikotan Adası açıklarında 7,1 büyüklüğünde deprem",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/rusyanin-sikotan-adasi-aciklarinda-7-1-buyuklugunde-deprem/4163842"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/rusya-nin-dogusunda-7-1-buyuklugunde-deprem-meydana-geldi-3936067"
+                }
+              ],
+              "time": "16:14"
+            },
+            {
               "id": "du-son-dakika-2",
               "text": "Hindistan'daki kömür madeni patlamasında ölü sayısı 42'ye yükseldi",
               "unverified": false,
@@ -437,6 +583,34 @@
           "title": "Gündem",
           "items": [
             {
+              "id": "du-gundem-3",
+              "text": "Peru'daki heyelanda ölü sayısı 19'a yükseldi, 15 kişi kayıp",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/peruda-meydana-gelen-heyelanda-hayatini-kaybedenlerin-sayisi-19a-cikti/4163868"
+                }
+              ],
+              "time": "16:25"
+            },
+            {
+              "id": "du-gundem-4",
+              "text": "İran'ın doğusunda camiye silahlı saldırı: 2 kişi hayatını kaybetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iranin-dogusunda-cuma-namazi-sonrasi-duzenlenen-silahli-saldirida-2-kisi-hayatini-kaybetti-/4163686"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/iranda-camiye-silahli-saldiri-namaz-sonrasi-dehset-sacti-43418797"
+                }
+              ],
+              "time": "14:06"
+            },
+            {
               "id": "du-gundem-1",
               "text": "ABD ordusu Karayipler'de bir tekneyi vurdu: 3 kişi öldü",
               "unverified": false,
@@ -470,6 +644,18 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "du-politika-5",
+              "text": "AB, Ukrayna ve Moldova ile üyelik müzakerelerinde tüm fasıl kümelerini açtı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/ab-ukrayna-ve-moldova-ile-uyelik-muzakerelerinde-tum-fasil-kumelerini-acti/4163771"
+                }
+              ],
+              "time": "15:17"
+            },
             {
               "id": "du-politika-4",
               "text": "İngiltere, 700 yıllık Lordlar Kamarası'nı kaldırma planını açıkladı",
@@ -540,6 +726,22 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "du-spor-3",
+              "text": "UEFA, yılın erkek ve kadın hakemi ödüllerinin aday listesini açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi/4163888"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi-3936046"
+                }
+              ],
+              "time": "15:48"
+            },
             {
               "id": "du-spor-1",
               "text": "Real Madrid, Copa del Rey'de Real Ávila'yı 3-1 yenerek son 16'ya yükseldi",

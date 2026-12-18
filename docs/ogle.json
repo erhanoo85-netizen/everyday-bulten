@@ -4,8 +4,8 @@
     "id": "2026-12-18-ogle",
     "date": "2026-12-18",
     "slot": "ogle",
-    "generatedAt": "2026-12-18T11:20:00+03:00",
-    "publishedAt": "2026-12-18T11:20:00+03:00"
+    "generatedAt": "2026-12-18T14:08:48+03:00",
+    "publishedAt": "2026-12-18T14:08:48+03:00"
   },
   "regions": [
     {
@@ -54,6 +54,86 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "tu-gundem-8",
+              "text": "MSB: Eurofighter eğitimi alan 2. Türk pilot ilk yalnız uçuşunu yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/msb-duyurdu-eurofighter-typhoon-egitimi-alan-2nci-turk-pilot-ilk-yalniz-ucusunu-yapti-43418717"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/msb-acikladi-eurofighter-egitiminde-kritik-esik-asildi-p390744"
+                }
+              ],
+              "time": "13:44"
+            },
+            {
+              "id": "tu-gundem-7",
+              "text": "10 ilde kamu ihalesi operasyonu: 48 kişi gözaltına alındı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/kamu-ihalelerinde-usulsuzluk-iddiasi-10-ilde-48-gozalti-43418551"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/kamu-ihalelerinde-usulsuzluk-iddiasi-10-ilde-es-zamanli-operasyon-48-gozalti-p390716"
+                }
+              ],
+              "time": "12:03"
+            },
+            {
+              "id": "tu-gundem-6",
+              "text": "Beyoğlu'nda polise bıçakla saldıran kadın ayağından vurularak durduruldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/beyoglunda-hareketli-dakikalar-bicakla-polise-saldiran-kadin-vurularak-durduruldu-43418597"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/beyoglu-nda-polise-bicakla-saldiran-kadin-ayagindan-vuruldu-3935978"
+                }
+              ],
+              "time": "12:35"
+            },
+            {
+              "id": "tu-gundem-5",
+              "text": "Aksaray'da kapalı otoparkta şarjdaki elektrikli araç patladı, çok sayıda araç yandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/aksarayda-kapali-otoparkta-sarjdaki-elektrikli-arac-patladi-7-arac-kul-oldu-13-arac-hasar-gordu-43418616"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/kapali-otoparkta-patlama-7-arac-tamamen-yandi-13-arac-hasar-gordu-2566034"
+                }
+              ],
+              "time": "12:45"
+            },
+            {
+              "id": "tu-gundem-4",
+              "text": "İzmir'de göçmen botu battı: 3 kişi hayatını kaybetti, 26 kişi kurtarıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/izmirde-gocmen-botu-faciasi-3-kisi-hayatini-kaybetti-26-kisi-kurtarildi-43418499"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/gocmenleri-tasiyan-bot-batti-can-kayiplari-var-3935961"
+                }
+              ],
+              "time": "11:38"
+            },
             {
               "id": "tu-gundem-1",
               "text": "14 ilde yasa dışı bahis operasyonu düzenlendi",
@@ -112,6 +192,22 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-spor-7",
+              "text": "Fenerbahçe bugün Süper Lig'de Kasımpaşa'ya konuk oluyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/fenerbahce-pasa-deplasmaninda-kasimpasa-fenerbahce-maci-saat-kacta-hangi-kanalda-iste-pasa-fb-muhtemel-11-ler-3935947"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/kasimpasa-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2565936"
+                }
+              ],
+              "time": "12:20"
+            },
             {
               "id": "tu-spor-1",
               "text": "Adem Bona'lı Philadelphia 76ers, NBA'de 4 maç sonra kazandı",
@@ -210,6 +306,22 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "tu-ekonomi-5",
+              "text": "Ticaret Bakanlığı: Made in EU düzenlemesi henüz yasalaşmadı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-avrupa-birliginin-made-in-eu-duzenlemesinin-henuz-yasalasmadigini-bildirdi/4163483"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/son-dakika-ticaret-bakanligi-ndan-made-in-eu-aciklamasi-3935916"
+                }
+              ],
+              "time": "11:20"
+            },
             {
               "id": "tu-ekonomi-1",
               "text": "Taksicilerin hasılat esaslı vergilemeden yararlanmasına ilişkin tebliğ yayımlandı",
@@ -359,6 +471,22 @@
           "title": "Politika",
           "items": [
             {
+              "id": "du-politika-4",
+              "text": "İngiltere, 700 yıllık Lordlar Kamarası'nı kaldırma planını açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/dunya/basbakandan-tarihi-hamle-lordlar-kamarasi-kaldirilabilir-2565989"
+                }
+              ],
+              "time": "13:10"
+            },
+            {
               "id": "du-politika-1",
               "text": "Putin: Tehdit altındaki bölgelere gerekli askeri birlikleri konuşlandırmamız gerekiyor",
               "unverified": false,
@@ -450,6 +578,18 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "du-ekonomi-3",
+              "text": "Almanya'da üretici enflasyonu kasımda 45 ayın zirvesine çıktı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/almanyada-sanayi-urunleri-uretici-enflasyonu-kasimda-45-ayin-zirvesine-cikti/4163472"
+                }
+              ],
+              "time": "11:12"
+            },
             {
               "id": "du-ekonomi-1",
               "text": "Japonya Merkez Bankası politika faizini 31 yılın en yüksek seviyesine çıkardı",

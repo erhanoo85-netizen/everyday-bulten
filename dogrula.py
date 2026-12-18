@@ -17,6 +17,8 @@ KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
 EN_ESKI = timedelta(hours=72)
+SON_DAKIKA_SAAT = 6      # "son-dakika" yalnızca bu kadar saat içindeki haberi taşır
+KATEGORI_TAVANI = 8      # bölge başına kategori başına en fazla madde (en yeniler kalır)
 
 KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",
              "cumhuriyet.com.tr", "aljazeera.com", "france24.com", "euronews.com"]
@@ -120,11 +122,36 @@ def sorunlu_maddeler(b, ag=True):
     return sorunlu
 
 
+def yas_dakika(m, yayin):
+    """Haberin yayın anına göre yaşı (dakika); saat yoksa None."""
+    saat = m.get("time")
+    if not saat or not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(saat)):
+        return None
+    fark = (yayin.hour * 60 + yayin.minute - int(saat[:2]) * 60 - int(saat[3:])) % 1440
+    return 0 if fark > 1380 else fark  # yayından biraz sonraki saat: saat farkı sayılır
+
+
 def temizle(b, sorunlu):
+    try:
+        yayin = datetime.fromisoformat(b["edition"]["publishedAt"])
+    except (KeyError, ValueError):
+        yayin = None
     for r in b.get("regions", []):
-        for s in r.get("sections", []):
+        bolumler = {s.get("id"): s for s in r.get("sections", [])}
+        for s in list(bolumler.values()):
             s["items"] = [m for m in s.get("items", []) if m.get("id") not in sorunlu]
-        r["sections"] = [s for s in r.get("sections", []) if s["items"]]
+        if yayin and "son-dakika" in bolumler:
+            # Eskiyen son dakika haberi silinmez, Gündem'e taşınır.
+            sd = bolumler["son-dakika"]
+            eski = [m for m in sd["items"] if (yas_dakika(m, yayin) or 0) > SON_DAKIKA_SAAT * 60]
+            if eski:
+                sd["items"] = [m for m in sd["items"] if m not in eski]
+                bolumler.setdefault("gundem", {"id": "gundem", "title": "Gündem", "items": []})["items"] += eski
+        for s in bolumler.values():
+            if yayin:  # en yeni üstte; saatsiz maddeler sonda, kendi sırasıyla
+                s["items"].sort(key=lambda m: (yas_dakika(m, yayin) is None, yas_dakika(m, yayin) or 0))
+            s["items"] = s["items"][:KATEGORI_TAVANI]
+        r["sections"] = [bolumler[k] for k in KATEGORILER if k in bolumler and bolumler[k]["items"]]
 
 
 def denetle(b):

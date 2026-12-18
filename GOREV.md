@@ -6,6 +6,11 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Aynı slot az önce yayımlanmış olsa bile yalnızca yeni gelişmeleri ekleyip bırakma: bütün kategorileri ve spor beslemelerini yeniden tara, aşağıdaki hedefleri tek tek say.
 - Raporda her bölge ve kategori için madde sayısını ve denetimin sildiği maddeleri yaz.
 
+## Son dakika ve sıralama
+- "son-dakika" yalnızca yayın saatinden önceki **son 6 saat** içindeki, gerçekten sıcak gelişmeler içindir. Daha eskisi `gundem`e girer; denetim betiği eskiyenleri kendisi Gündem'e taşır.
+- Her kategoride en yeni haber üstte olsun (betik de saate göre sıralar). Her maddeye `time` yaz; saatsiz madde sona gider.
+- Dünya `gundem` yalnızca ölüm, saldırı, dava haberi olmasın: diplomasi, seçim, afet, bilim ve ülkeler arası gelişmeleri de ara.
+
 ## Tarama bütçesi (hizmet ücretsiz; kullanım israf edilmez)
 - Tek tur tara: her beslemeyi bir kez çek, bir betikle yalnızca başlık, saat ve linki yazdır. Ham HTML veya XML'i ekrana dökme.
 - Kategori ve bölge başına en yeni 15 başlığa bakman yeter. Yalnızca seçtiğin haberin sayfasını aç ve sayfadan ilk 1500 karakteri oku.
@@ -24,7 +29,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
    - Ajanslar: AA, DHA
    - Türkiye: Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet
    - Dünya: AA, Al Jazeera, France 24, Euronews
-2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi kategorilerinde doğrulanan ve gerçekten haber değeri olanları seç. Madde sayısında üst sınır yok; sayı doldurmak için önemsiz haber koyma. Haber yoksa kategoriyi koyma.
+2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi kategorilerinde doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 8 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
 3. Her maddeyi kurallara göre doğrula ve yaz.
 4. `docs/aksam.json` biçimini örnek alarak `docs/<slot>.json` dosyasını yaz.
 5. `python dogrula.py --temizle docs/<slot>.json` çalıştır: kurala uymayan, okunamayan veya eski kaynaklı maddeleri siler. "Geçti" demeden yayınlama. `dogrula.py` dosyasını değiştirme, silinen maddeyi denetimi aşacak biçimde yeniden yazma; ancak eksik olan gerçek ikinci kaynağı ekleyebilirsin.

@@ -4,8 +4,8 @@
     "id": "2026-12-18-aksam",
     "date": "2026-12-18",
     "slot": "aksam",
-    "generatedAt": "2026-12-18T20:10:00+03:00",
-    "publishedAt": "2026-12-18T20:10:00+03:00"
+    "generatedAt": "2026-12-18T23:10:00+03:00",
+    "publishedAt": "2026-12-18T23:10:00+03:00"
   },
   "regions": [
     {
@@ -54,6 +54,54 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "tr-gundem-23-1",
+              "text": "Ankara merkezli yasa dışı bahis soruşturmasında 25 kişi tutuklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/ankara-merkezli-yasa-disi-bahis-operasyonunda-25-tutuklama-2566185"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/ankara-daki-yasa-disi-bahis-sorusturmasi-25-supheli-tutuklandi-p390857"
+                }
+              ],
+              "time": "21:33"
+            },
+            {
+              "id": "tr-gundem-23-2",
+              "text": "Tokat merkezli yasa dışı bahis soruşturmasında 30 kişi tutuklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/tokat-merkezli-yasa-disi-bahis-operasyonunda-30-kisi-tutuklandi-2566188"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/tokat-merkezli-yasa-disi-bahis-sorusturmasinda-30-tutuklama-43419300"
+                }
+              ],
+              "time": "21:39"
+            },
+            {
+              "id": "tr-gundem-23-3",
+              "text": "Gaziantep'te bir erkek, tartıştığı kadını av tüfeğiyle öldürüp intihar etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/gaziantep-te-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-p390844"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/gaziantepte-dehset-anlari-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-43419229"
+                }
+              ],
+              "time": "20:17"
+            },
             {
               "text": "Antalya merkezli 9 ilde organ ve doku ticareti operasyonu: 44 şüpheli yakalandı",
               "unverified": false,
@@ -290,6 +338,70 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tr-spor-23-1",
+              "text": "Kasımpaşa–Fenerbahçe maçı golsüz berabere bitti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/kasimpasa-fenerbahce-mac-sonucu-iste-kasimpasa-fb-maci-ozeti-ve-golleri-trendyol-super-lig-3935947"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/lukaku-90-1de-firsati-degerlendiremedi-kasimpasa-fenerbahce-rekabetinde-bir-ilk-yasandi-43419286"
+                }
+              ],
+              "time": "21:58"
+            },
+            {
+              "id": "tr-spor-23-2",
+              "text": "Amedspor, Süper Lig'de Göztepe'yi 3-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/amedspor-goztepe-mac-sonucu-iste-amed-goztepe-maci-ozeti-super-lig-3936132"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/amedspor-goztepe-yi-3-golle-maglup-etti-2566191"
+                }
+              ],
+              "time": "21:59"
+            },
+            {
+              "id": "tr-spor-23-3",
+              "text": "Trabzonspor, Basketbol Süper Ligi'nde Galatasaray'ı 80-78 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/trabzonspor-80-galatasaray-mct-technic-78-mac-sonucu-3936133"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-80-78-galatasaray-mct-technic-turkiye-sigorta-basketbol-super-ligi-43419308"
+                }
+              ],
+              "time": "21:46"
+            },
+            {
+              "id": "tr-spor-23-4",
+              "text": "Bursaspor, 1. Lig'de Ümraniyespor'u 2-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/bursaspor-umraniyespor-u-2-golle-gecti-2566192"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/bursaspor-umraniyesporu-2-golle-gecti-43419304"
+                }
+              ],
+              "time": "22:06"
+            },
             {
               "text": "Galatasaray–Muşspor maçı Esenler'de oynanacak",
               "unverified": false,

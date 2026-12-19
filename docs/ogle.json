@@ -4,8 +4,8 @@
     "id": "2026-12-19-ogle",
     "date": "2026-12-19",
     "slot": "ogle",
-    "generatedAt": "2026-12-19T11:05:00+03:00",
-    "publishedAt": "2026-12-19T11:05:00+03:00"
+    "generatedAt": "2026-12-19T14:10:00+03:00",
+    "publishedAt": "2026-12-19T14:10:00+03:00"
   },
   "regions": [
     {
@@ -17,40 +17,20 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "tu-son-dakika-1",
-              "text": "İstanbul'da helikopter destekli operasyonda 1160 kişi gözaltına alındı",
+              "id": "tu-son-dakika-3",
+              "text": "MHP Genel Başkanı Bahçeli: Parti kurultayı 7 Şubat'ta yapılacak",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/istanbulda-helikopter-destekli-operasyon-1160-gozalti-43419450"
+                  "url": "https://www.hurriyet.com.tr/gundem/bahceli-acikladi-mhp-kongresi-7-subatta-yapilacak-43419794"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/istanbulda-huzur-denetimi-1160-kisi-gozaltina-alindi-p391888"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi/4164395"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-devlet-bahceli-den-kurultay-aciklamasi-mhp-kongresi-icin-tarih-belli-oldu-2566293"
                 }
               ],
-              "time": "07:42"
-            },
-            {
-              "id": "tu-son-dakika-2",
-              "text": "Romanya açıklarında İHA saldırısına uğrayan tankerin Türk kaptanı kayboldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-haberi-romanya-aciklarinda-iha-saldirisi-turk-kaptan-kayboldu-3936174"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/romanya-aciklarinda-iha-saldirisina-ugrayan-tankerin-turk-kaptani-kayboldu-43419362"
-                }
-              ],
-              "time": "07:36"
+              "time": "12:47"
             }
           ]
         },
@@ -58,6 +38,22 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "tu-gundem-13",
+              "text": "10 ilde uyuşturucu operasyonu: 29 şüpheli gözaltına alındı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/10-ilde-uyusturucu-operasyonu-29-supheli-gozaltina-alindi-43419785"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/10-ilde-uyusturucu-operasyonu-29-gozalti-p391984"
+                }
+              ],
+              "time": "12:50"
+            },
             {
               "id": "tu-gundem-6",
               "text": "İzmir'de göçmen botu battı: 3 kişi hayatını kaybetti, 26 kişi kurtarıldı",
@@ -73,6 +69,22 @@
                 }
               ],
               "time": "11:38"
+            },
+            {
+              "id": "tu-gundem-12",
+              "text": "İçişleri Bakanlığı: Arjantin'de yakalanan suç örgütü yöneticisi Türkiye'ye getiriliyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligi-duyurdu-arjantinde-yakalanan-lider-camgoz-turkiyeye-getiriliyor-43419631"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/kirmizi-bultenle-araniyordu-suc-orgutu-yoneticisi-lider-camgoz-turkiye-ye-getiriliyor-p391949"
+                }
+              ],
+              "time": "10:59"
             },
             {
               "id": "tu-gundem-11",
@@ -127,68 +139,40 @@
               "time": "10:41"
             },
             {
-              "id": "tu-gundem-1",
-              "text": "Meteoroloji ve AKOM, İstanbul dahil birçok ile kuvvetli rüzgar ve sağanak uyarısı yaptı",
+              "id": "tu-son-dakika-1",
+              "text": "İstanbul'da helikopter destekli operasyonda 1160 kişi gözaltına alındı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/istanbulda-helikopter-destekli-operasyon-1160-gozalti-43419450"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/istanbulda-huzur-denetimi-1160-kisi-gozaltina-alindi-p391888"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi/4164395"
+                }
+              ],
+              "time": "07:42"
+            },
+            {
+              "id": "tu-son-dakika-2",
+              "text": "Romanya açıklarında İHA saldırısına uğrayan tankerin Türk kaptanı kayboldu",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/hava-durumu-son-dakika-firtinaya-dikkat-hafta-sonu-hava-durumu-hava-durumu-istanbul-3936173"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-haberi-romanya-aciklarinda-iha-saldirisi-turk-kaptan-kayboldu-3936174"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/once-kuvvetli-ruzgar-sonra-yagis-istanbul-dahil-bircok-ile-saganak-geliyor-meteoroloji-ve-akom-tarih-verip-uyardi-43419448"
+                  "url": "https://www.hurriyet.com.tr/dunya/romanya-aciklarinda-iha-saldirisina-ugrayan-tankerin-turk-kaptani-kayboldu-43419362"
                 }
               ],
-              "time": "07:25"
-            },
-            {
-              "id": "tu-gundem-2",
-              "text": "Tokat merkezli yasa dışı bahis soruşturmasında 30 kişi tutuklandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/tokat-merkezli-yasa-disi-bahis-operasyonunda-30-kisi-tutuklandi-2566188"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/tokat-merkezli-yasa-disi-bahis-sorusturmasinda-30-tutuklama-43419300"
-                }
-              ],
-              "time": "21:39"
-            },
-            {
-              "id": "tu-gundem-3",
-              "text": "Ankara merkezli yasa dışı bahis soruşturmasında 25 kişi tutuklandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/ankara-merkezli-yasa-disi-bahis-operasyonunda-25-tutuklama-2566185"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/ankara-daki-yasa-disi-bahis-sorusturmasi-25-supheli-tutuklandi-p390857"
-                }
-              ],
-              "time": "21:33"
-            },
-            {
-              "id": "tu-gundem-4",
-              "text": "Gaziantep'te bir erkek, tartıştığı kadını av tüfeğiyle öldürüp intihar etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/gaziantep-te-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-p390844"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/gaziantepte-dehset-anlari-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-43419229"
-                }
-              ],
-              "time": "20:17"
+              "time": "07:36"
             }
           ]
         },
@@ -453,6 +437,38 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "du-son-dakika-4",
+              "text": "İran: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarparak patladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-2-petrol-tankeri-mayina-carparak-patladi/4164452"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/izinsiz-guzergaha-giren-tankerler-mayina-carparak-patladi-43419747"
+                }
+              ],
+              "time": "11:22"
+            },
+            {
+              "id": "du-son-dakika-5",
+              "text": "İsrail ordusu işgal altındaki Batı Şeria'da geniş çaplı operasyon başlattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-genis-capli-saldirilar-baslattigini-duyurdu/4164402"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/israil-ordusu-isgal-altindaki-bati-seria-da-genis-capli-saldirilar-baslattigini-duyurdu-3936224"
+                }
+              ],
+              "time": "10:30"
+            },
+            {
               "id": "du-son-dakika-3",
               "text": "Suudi Arabistan'ın Cazan ve Necran kentlerinde erken uyarı sistemi devreye girdi",
               "unverified": false,
@@ -474,6 +490,38 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "du-gundem-2",
+              "text": "İran'ın doğusunda camiye silahlı saldırı: 2 kişi hayatını kaybetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iranin-dogusunda-cuma-namazi-sonrasi-duzenlenen-silahli-saldirida-2-kisi-hayatini-kaybetti-/4163686"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/iranda-camiye-silahli-saldiri-namaz-sonrasi-dehset-sacti-43418797"
+                }
+              ],
+              "time": "14:06"
+            },
+            {
+              "id": "du-gundem-7",
+              "text": "İsrail'in Lübnan'ın güneyindeki İHA saldırısında 2 kişi hayatını kaybetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israilin-lubnanin-guneyinde-bir-araca-duzenledigi-iha-saldirisinda-2-kisi-hayatini-kaybetti/4164541"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/israilden-lubnanda-iha-saldirisi-seyir-halindeki-arac-vuruldu-43419864"
+                }
+              ],
+              "time": "13:45"
+            },
             {
               "id": "du-gundem-4",
               "text": "Hindistan'daki kömür madeni patlamasında ölü sayısı 42'ye yükseldi",
@@ -557,38 +605,6 @@
                 }
               ],
               "time": "02:27"
-            },
-            {
-              "id": "du-gundem-3",
-              "text": "Rusya'nın Şikotan Adası açıklarında 7,1 büyüklüğünde deprem",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/rusyanin-sikotan-adasi-aciklarinda-7-1-buyuklugunde-deprem/4163842"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/rusya-nin-dogusunda-7-1-buyuklugunde-deprem-meydana-geldi-3936067"
-                }
-              ],
-              "time": "16:14"
-            },
-            {
-              "id": "du-gundem-2",
-              "text": "İran'ın doğusunda camiye silahlı saldırı: 2 kişi hayatını kaybetti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iranin-dogusunda-cuma-namazi-sonrasi-duzenlenen-silahli-saldirida-2-kisi-hayatini-kaybetti-/4163686"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/iranda-camiye-silahli-saldiri-namaz-sonrasi-dehset-sacti-43418797"
-                }
-              ],
-              "time": "14:06"
             }
           ]
         },
@@ -596,6 +612,38 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "du-politika-9",
+              "text": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışı için Kongre'ye bildirimde bulundu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/19/trump-yonetimi-israile-yaklasik-7-milyar-dolarlik-silah-satisini-onayladi"
+                }
+              ],
+              "time": "13:54"
+            },
+            {
+              "id": "du-politika-10",
+              "text": "Trump: Kim Jong-un ile gelecek yıl bir görüşme düzenlenecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/19/trump-kim-jong-un-ile-aramizda-gelecek-yil-gorusme-duzenlenecek"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/trump-carpici-ve-olumlu-bir-gelisme-yasanacak-3936169"
+                }
+              ],
+              "time": "11:54"
+            },
             {
               "id": "du-politika-8",
               "text": "ABD'li Demokrat Senatör, İsrail'e 6 milyar dolarlık silah gönderilmesi kararını kınadı",
@@ -679,38 +727,6 @@
                 }
               ],
               "time": "22:26"
-            },
-            {
-              "id": "du-politika-5",
-              "text": "ABD Senatosu da vetoyu aştı: Trump'ın reddettiği Epstein belgeleri yasası yasalaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/trumpin-veto-ettigi-epstein-yasa-tasarisi-senatoda-da-vetoyu-asan-cogunlukla-kabul-edilerek-yasalasti/4163164"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/trump-in-epstein-dosyalarina-iliskin-vetosunu-iptal-karari-3935850"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/dunya/abd-kongresi-trump-in-vetosuna-ragmen-epstein-dosyalarinin-aciklanmasini-yasalastirdi-2565973"
-                }
-              ],
-              "time": "22:20"
-            },
-            {
-              "id": "du-politika-7",
-              "text": "AB, Ukrayna ve Moldova ile üyelik müzakerelerinde tüm fasıl kümelerini açtı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/ab-ukrayna-ve-moldova-ile-uyelik-muzakerelerinde-tum-fasil-kumelerini-acti/4163771"
-                }
-              ],
-              "time": "15:17"
             }
           ]
         },

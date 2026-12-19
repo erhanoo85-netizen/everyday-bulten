@@ -4,8 +4,8 @@
     "id": "2026-12-19-ogle",
     "date": "2026-12-19",
     "slot": "ogle",
-    "generatedAt": "2026-12-19T14:10:00+03:00",
-    "publishedAt": "2026-12-19T14:10:00+03:00"
+    "generatedAt": "2026-12-19T17:08:00+03:00",
+    "publishedAt": "2026-12-19T17:08:00+03:00"
   },
   "regions": [
     {
@@ -181,22 +181,6 @@
           "title": "Politika",
           "items": [
             {
-              "id": "tu-politika-1",
-              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
-                }
-              ],
-              "time": "23:37"
-            },
-            {
               "id": "tu-politika-2",
               "text": "Cumhurbaşkanı Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
               "unverified": false,
@@ -211,6 +195,22 @@
                 }
               ],
               "time": "16:27"
+            },
+            {
+              "id": "tu-politika-1",
+              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
+                }
+              ],
+              "time": "23:37"
             }
           ]
         },
@@ -218,6 +218,54 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-spor-11",
+              "text": "Konyaspor, Süper Lig'de Eyüpspor'u 1-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/konyaspor-sahasinda-eyupsporu-tek-golle-maglup-etti/4164606"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/konyaspor-eyupspor-mac-sonucu-iste-konya-eyup-maci-ozetisuper-lig-3936259"
+                }
+              ],
+              "time": "15:33"
+            },
+            {
+              "id": "tu-spor-12",
+              "text": "Arda Turan'a Ukrayna'da 2'si ertelemeli 5 maç men cezası verildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/arda-turana-2si-ertelemeli-5-mac-ceza/4164561"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/ukrayna-futbol-federasyonu-resmen-acikladi-arda-turana-5-mac-men-cezasi-verildi-43419872"
+                }
+              ],
+              "time": "14:19"
+            },
+            {
+              "id": "tu-spor-13",
+              "text": "Galatasaray Kadın Basketbol, Işıl Alben ile yollarını ayırdı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-isil-alben-ile-yollarini-ayirdi-43419968"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/galatasaray-da-isil-alben-ile-yollar-ayrildi-3936228"
+                }
+              ],
+              "time": "12:59"
+            },
             {
               "id": "tu-spor-10",
               "text": "Beşiktaş, Süper Lig'de yarın Çaykur Rizespor'u ağırlayacak",
@@ -289,54 +337,6 @@
                 }
               ],
               "time": "22:58"
-            },
-            {
-              "id": "tu-spor-4",
-              "text": "Bursaspor, 1. Lig'de Ümraniyespor'u 2-0 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/bursaspor-umraniyespor-u-2-golle-gecti-2566192"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/bursaspor-umraniyesporu-2-golle-gecti-43419304"
-                }
-              ],
-              "time": "22:06"
-            },
-            {
-              "id": "tu-spor-5",
-              "text": "Amedspor, Süper Lig'de Göztepe'yi 3-0 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/amedspor-goztepe-mac-sonucu-iste-amed-goztepe-maci-ozeti-super-lig-3936132"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/amedspor-goztepe-yi-3-golle-maglup-etti-2566191"
-                }
-              ],
-              "time": "21:59"
-            },
-            {
-              "id": "tu-spor-6",
-              "text": "Kasımpaşa–Fenerbahçe maçı golsüz berabere bitti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/kasimpasa-fenerbahce-mac-sonucu-iste-kasimpasa-fb-maci-ozeti-ve-golleri-trendyol-super-lig-3935947"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/lukaku-90-1de-firsati-degerlendiremedi-kasimpasa-fenerbahce-rekabetinde-bir-ilk-yasandi-43419286"
-                }
-              ],
-              "time": "21:58"
             }
           ]
         },
@@ -344,6 +344,62 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "tu-ekonomi-4",
+              "text": "'Made in EU' görüşmelerinde uzlaşma çıkmadı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/made-in-eu-gorusmelerinde-uzlasma-cikmadi-3936056"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/avrupa-parlamentosu-nda-made-in-eu-gorusmeleri-askiya-alindi-p390782"
+                }
+              ],
+              "time": "16:12"
+            },
+            {
+              "id": "tu-ekonomi-7",
+              "text": "Bakan Yumaklı: Lisanslı depolardaki ürün eksikliğinde şüpheliler tutuklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-lisansli-depolardaki-urun-eksikligi-supheliler-tutuklanmistir/4164620"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/tmo-nun-13-bin-ton-bugdayi-kayip-bakan-yumakli-ciftcinin-tmo-nun-kamunun-zarari-yok-2566341"
+                }
+              ],
+              "time": "16:10"
+            },
+            {
+              "id": "tu-ekonomi-5",
+              "text": "Bakan Yumaklı: Çiftçilere yaklaşık 3,1 milyar lira destek ödenecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-yaklasik-3-1-milyar-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4163798"
+                }
+              ],
+              "time": "15:33"
+            },
+            {
+              "id": "tu-ekonomi-8",
+              "text": "TÜSİAD Başkanı Diren, AB'den Türkiye'yi Made in EU'ya dahil etmesini istedi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-abye-turkiyeyi-made-in-eu-yaklasimina-dahil-etme-cagrisi/4164591"
+                }
+              ],
+              "time": "15:13"
+            },
             {
               "id": "tu-ekonomi-6",
               "text": "Plastik poşetin ücretlendirilmesiyle Türkiye'ye yaklaşık 50 milyar lira tasarruf sağlandı",
@@ -395,34 +451,6 @@
               ],
               "time": "19:46",
               "id": "tu-ekonomi-3"
-            },
-            {
-              "id": "tu-ekonomi-4",
-              "text": "'Made in EU' görüşmelerinde uzlaşma çıkmadı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/made-in-eu-gorusmelerinde-uzlasma-cikmadi-3936056"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/avrupa-parlamentosu-nda-made-in-eu-gorusmeleri-askiya-alindi-p390782"
-                }
-              ],
-              "time": "16:12"
-            },
-            {
-              "id": "tu-ekonomi-5",
-              "text": "Bakan Yumaklı: Çiftçilere yaklaşık 3,1 milyar lira destek ödenecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-yaklasik-3-1-milyar-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4163798"
-                }
-              ],
-              "time": "15:33"
             }
           ]
         }
@@ -451,38 +479,6 @@
                 }
               ],
               "time": "11:22"
-            },
-            {
-              "id": "du-son-dakika-5",
-              "text": "İsrail ordusu işgal altındaki Batı Şeria'da geniş çaplı operasyon başlattı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-genis-capli-saldirilar-baslattigini-duyurdu/4164402"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/israil-ordusu-isgal-altindaki-bati-seria-da-genis-capli-saldirilar-baslattigini-duyurdu-3936224"
-                }
-              ],
-              "time": "10:30"
-            },
-            {
-              "id": "du-son-dakika-3",
-              "text": "Suudi Arabistan'ın Cazan ve Necran kentlerinde erken uyarı sistemi devreye girdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-ve-necran-kentlerinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4164376"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/suudi-arabistanda-alarm-erken-uyari-sistemi-devreye-girdi-43419513"
-                }
-              ],
-              "time": "09:39"
             }
           ]
         },
@@ -490,6 +486,38 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "du-gundem-9",
+              "text": "Rusya'nın Ukrayna'ya saldırılarında en az 1 kişi öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/19/rusyadan-ukraynaya-fuze-ve-iha-saldirisi-1-olu-7-yarali"
+                }
+              ],
+              "time": "16:21"
+            },
+            {
+              "id": "du-gundem-10",
+              "text": "İran, hava koşulları nedeniyle Hürmüz Boğazı'nı gemi trafiğine kapattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti-3936248"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti-2566343"
+                }
+              ],
+              "time": "14:34"
+            },
             {
               "id": "du-gundem-2",
               "text": "İran'ın doğusunda camiye silahlı saldırı: 2 kişi hayatını kaybetti",
@@ -521,6 +549,22 @@
                 }
               ],
               "time": "13:45"
+            },
+            {
+              "id": "du-son-dakika-5",
+              "text": "İsrail ordusu işgal altındaki Batı Şeria'da geniş çaplı operasyon başlattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-genis-capli-saldirilar-baslattigini-duyurdu/4164402"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/israil-ordusu-isgal-altindaki-bati-seria-da-genis-capli-saldirilar-baslattigini-duyurdu-3936224"
+                }
+              ],
+              "time": "10:30"
             },
             {
               "id": "du-gundem-4",
@@ -555,56 +599,20 @@
               "time": "09:53"
             },
             {
-              "id": "du-gundem-6",
-              "text": "Epstein mağdurlarından bazıları ABD Adalet Bakanlığına dava açtı",
+              "id": "du-son-dakika-3",
+              "text": "Suudi Arabistan'ın Cazan ve Necran kentlerinde erken uyarı sistemi devreye girdi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/epstein-magdurlarindan-bazilari-abd-adalet-bakanligina-karsi-dava-acti/4163348"
-                }
-              ],
-              "time": "09:24"
-            },
-            {
-              "id": "du-son-dakika-2",
-              "text": "Husiler: Suudi Arabistan, Hudeyde Limanı'nı hava saldırılarıyla hedef aldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistan-hudeyde-limanini-hava-saldirilariyla-hedef-aldi/4164331"
-                }
-              ],
-              "time": "03:42"
-            },
-            {
-              "id": "du-son-dakika-1",
-              "text": "ABD'li Luigi Mangione, sağlık şirketi CEO'su cinayetinden 35 yıl hapse çarptırıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo"
+                  "url": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-ve-necran-kentlerinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4164376"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/plastik-silahli-ceo-suikastinda-ilk-karar-aciklandi-1756203"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/suudi-arabistanda-alarm-erken-uyari-sistemi-devreye-girdi-43419513"
                 }
               ],
-              "time": "03:22"
-            },
-            {
-              "id": "du-gundem-1",
-              "text": "Nijerya'da ülke içinde yerinden edilenlerin sayısı 3,7 milyona ulaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/nijeryada-ulke-icinde-yerinden-edilenlerin-sayisi-3-7-milyona-ulasti/4164320"
-                }
-              ],
-              "time": "02:27"
+              "time": "09:39"
             }
           ]
         },
@@ -735,6 +743,42 @@
           "title": "Spor",
           "items": [
             {
+              "id": "du-spor-5",
+              "text": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli turnuvadan men cezası verdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi/4164614"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi-43420044"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-yasanan-siddet-olaylari-nedeniyle-uefa-dan-marsilya-ya-bir-turnuvadan-men-cezasi-2566344"
+                }
+              ],
+              "time": "15:55"
+            },
+            {
+              "id": "du-spor-2",
+              "text": "UEFA, yılın erkek ve kadın hakemi ödüllerinin aday listesini açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi/4163888"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi-3936046"
+                }
+              ],
+              "time": "15:48"
+            },
+            {
               "id": "du-spor-4",
               "text": "İngiltere'de Hull City hakkında stat teminatlı kredi iddiasıyla soruşturma başlatıldı",
               "unverified": false,
@@ -765,22 +809,6 @@
                 }
               ],
               "time": "00:22"
-            },
-            {
-              "id": "du-spor-2",
-              "text": "UEFA, yılın erkek ve kadın hakemi ödüllerinin aday listesini açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi/4163888"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi-3936046"
-                }
-              ],
-              "time": "15:48"
             }
           ]
         },
@@ -788,6 +816,22 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "du-ekonomi-5",
+              "text": "Avrupa Merkez Bankası üç temel politika faizini 25 baz puan artırdı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/avrupa-merkez-bankasi-faiz-oranlarini-25-baz-puan-artirdi-3002547"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/ntvpara/avrupa-merkez-bankasi-ecb-faiz-karari-ne-oldu-yuzde-kac-2026-aralik-ayi-ecb-faiz-karari-1756017"
+                }
+              ],
+              "time": "17:02"
+            },
             {
               "id": "du-ekonomi-6",
               "text": "Almanya'da üretici enflasyonu kasımda 45 ayın zirvesine çıktı",
@@ -851,22 +895,6 @@
               ],
               "time": "19:34",
               "id": "du-ekonomi-4"
-            },
-            {
-              "id": "du-ekonomi-5",
-              "text": "Avrupa Merkez Bankası üç temel politika faizini 25 baz puan artırdı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/avrupa-merkez-bankasi-faiz-oranlarini-25-baz-puan-artirdi-3002547"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/avrupa-merkez-bankasi-ecb-faiz-karari-ne-oldu-yuzde-kac-2026-aralik-ayi-ecb-faiz-karari-1756017"
-                }
-              ],
-              "time": "17:02"
             }
           ]
         }

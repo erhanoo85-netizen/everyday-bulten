@@ -4,8 +4,8 @@
     "id": "2026-12-20-ogle",
     "date": "2026-12-20",
     "slot": "ogle",
-    "generatedAt": "2026-12-20T14:05:00+03:00",
-    "publishedAt": "2026-12-20T14:05:00+03:00"
+    "generatedAt": "2026-12-20T17:05:00+03:00",
+    "publishedAt": "2026-12-20T17:05:00+03:00"
   },
   "regions": [
     {
@@ -16,6 +16,22 @@
           "id": "son-dakika",
           "title": "Son dakika",
           "items": [
+            {
+              "id": "tu-sd-p1",
+              "text": "Malatya'da 4,2 büyüklüğünde deprem oldu",
+              "unverified": false,
+              "time": "16:14",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/son-dakika-malatyada-4-2-buyuklugunde-deprem-43420888"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/malatyada-4-2-buyuklugunde-deprem/4165163"
+                }
+              ]
+            },
             {
               "id": "tu-sd-o1",
               "text": "Kırmızı bültenle aranan 5 kişi İstanbul'da yakalandı",
@@ -177,22 +193,6 @@
           "title": "Politika",
           "items": [
             {
-              "id": "tu-politika-1",
-              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
-                }
-              ],
-              "time": "23:37"
-            },
-            {
               "id": "tu-politika-a3",
               "text": "Dışişleri Bakanı Fidan, 17. Büyükelçiler Konferansı'nda konuştu",
               "unverified": false,
@@ -223,6 +223,22 @@
                 }
               ],
               "time": "16:27"
+            },
+            {
+              "id": "tu-politika-1",
+              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
+                }
+              ],
+              "time": "23:37"
             }
           ]
         },
@@ -230,6 +246,34 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-spor-a6",
+              "text": "İstanbul Başakşehir ile Erzurumspor FK 1-1 berabere kaldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-ile-erzurumspor-fk-1-1-berabere-kaldi/4164643"
+                }
+              ],
+              "time": "16:55"
+            },
+            {
+              "id": "tu-sp-p1",
+              "text": "Gençlerbirliği, Süper Lig'de Çorum FK'yi 2-1 yendi",
+              "unverified": false,
+              "time": "15:27",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/trendyol-super-ligin-16-haftasinda-genclerbirligi-arca-corum-fkyi-yendi/4165093"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/genclerbirligi-2-corum-fk-1-mac-sonucu-ozeti-ve-golleri-3936437"
+                }
+              ]
+            },
             {
               "id": "tu-spor-12",
               "text": "Arda Turan'a Ukrayna'da 2'si ertelemeli 5 maç men cezası verildi",
@@ -309,34 +353,6 @@
                 }
               ],
               "time": "19:24"
-            },
-            {
-              "id": "tu-spor-n5",
-              "text": "Esenler Erokspor, 1. Lig'de Bandırmaspor'u 8-1 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/esenler-erokspor-bandirmaspor-mac-sonucu-iste-esenler-erokspor-bandirmaspor-maci-ozeti-ve-golleri-1-lig-3936294"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/esenler-erokspor-dan-bandirmaspor-karsisinda-8-gollu-galibiyet-2566414"
-                }
-              ],
-              "time": "18:22"
-            },
-            {
-              "id": "tu-spor-a6",
-              "text": "İstanbul Başakşehir ile Erzurumspor FK 1-1 berabere kaldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-ile-erzurumspor-fk-1-1-berabere-kaldi/4164643"
-                }
-              ],
-              "time": "16:55"
             }
           ]
         },
@@ -344,66 +360,6 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
-            {
-              "id": "tu-e-o2",
-              "text": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033"
-                }
-              ],
-              "time": "12:47"
-            },
-            {
-              "id": "tu-e-o1",
-              "text": "Avrasya Tüneli'nin ekonomiye 10 yılda katkısı 3,1 milyar dolar oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/avrasya-tunelinden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katki/4164999"
-                }
-              ],
-              "time": "11:46"
-            },
-            {
-              "id": "tu-ekonomi-6",
-              "text": "Plastik poşetin ücretlendirilmesiyle Türkiye'ye yaklaşık 50 milyar lira tasarruf sağlandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-plastik-posetlerin-ucretlendirilmesiyle-yaklasik-50-milyar-lira-tasarruf-sagladi/4164422"
-                }
-              ],
-              "time": "10:57"
-            },
-            {
-              "id": "tu-ekonomi-2",
-              "text": "TCMB Para Politikası Kurulu 2027'de 8 toplantı yapacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak/4164133"
-                }
-              ],
-              "time": "20:28"
-            },
-            {
-              "text": "Bakan Uraloğlu: Sivas'taki Geminbeli Tüneli trafiğe açıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-sivastaki-geminbeli-tunelinin-trafige-acildigini-bildirdi/4164100"
-                }
-              ],
-              "time": "19:46",
-              "id": "tu-ekonomi-3"
-            },
             {
               "id": "tu-ekonomi-a7",
               "text": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
@@ -451,6 +407,66 @@
                 }
               ],
               "time": "16:10"
+            },
+            {
+              "id": "tu-ek-p1",
+              "text": "Ankara-Eskişehir YHT hattına ekolojik köprü kuruldu",
+              "unverified": false,
+              "time": "14:48",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ankara-eskisehir-yht-hattina-ekolojik-kopru-kuruldu/4165115"
+                }
+              ]
+            },
+            {
+              "id": "tu-e-o2",
+              "text": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033"
+                }
+              ],
+              "time": "12:47"
+            },
+            {
+              "id": "tu-e-o1",
+              "text": "Avrasya Tüneli'nin ekonomiye 10 yılda katkısı 3,1 milyar dolar oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/avrasya-tunelinden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katki/4164999"
+                }
+              ],
+              "time": "11:46"
+            },
+            {
+              "id": "tu-ekonomi-6",
+              "text": "Plastik poşetin ücretlendirilmesiyle Türkiye'ye yaklaşık 50 milyar lira tasarruf sağlandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-plastik-posetlerin-ucretlendirilmesiyle-yaklasik-50-milyar-lira-tasarruf-sagladi/4164422"
+                }
+              ],
+              "time": "10:57"
+            },
+            {
+              "id": "tu-ekonomi-2",
+              "text": "TCMB Para Politikası Kurulu 2027'de 8 toplantı yapacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak/4164133"
+                }
+              ],
+              "time": "20:28"
             }
           ]
         }
@@ -464,6 +480,50 @@
           "id": "son-dakika",
           "title": "Son dakika",
           "items": [
+            {
+              "id": "du-sd-p2",
+              "text": "Irak kara sularında bir petrol tankerine İHA saldırısı düzenlendi",
+              "unverified": false,
+              "time": "16:55",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-petrol-tankerine-kimligi-belirsiz-bir-iha-ile-saldiri-duzenlendi/4165203"
+                }
+              ]
+            },
+            {
+              "id": "du-sd-p3",
+              "text": "Beyrut'ta Hizbullah destekçileri hükümet karşıtı gösteri yaptı",
+              "unverified": false,
+              "time": "16:21",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-da-hizbullah-destekcileri-beyrut-ta-on-binlerce-kisinin-katilimiyla-hukumet-karsiti-gosteri-duzenledi/4165168"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/foto/lubnan-da-hizbullah-destekcileri-beyrut-ta-on-binlerce-kisinin-katilimiyla-hukumet-karsiti-gosteri-duzenledi-3936443"
+                }
+              ]
+            },
+            {
+              "id": "du-sd-p1",
+              "text": "Tahran'da iki araçta patlama meydana geldi",
+              "unverified": false,
+              "time": "14:35",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iranda-iki-aracta-patlama-meydana-geldi/4165103"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-da-iki-aracta-patlama-meydana-geldi-3936440"
+                }
+              ]
+            },
             {
               "id": "du-sd-o9",
               "text": "Rusya: Ukrayna, Kırım Köprüsü'ne yeni saldırı düzenledi",
@@ -479,18 +539,6 @@
                 }
               ],
               "time": "13:23"
-            },
-            {
-              "id": "du-sd-o1",
-              "text": "Arap Koalisyonu: Husiler Suudi Arabistan'ın Cidde'deki gaz şirketini İHA ile hedef aldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cidde-kentindeki-gaz-sirketini-iha-ile-hedef-aldi/4164937"
-                }
-              ],
-              "time": "10:29"
             }
           ]
         },
@@ -498,6 +546,18 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "du-g-p1",
+              "text": "İran'da kamu kurumları enerji tasarrufu için salı günü tatil edildi",
+              "unverified": false,
+              "time": "16:31",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iranda-enerji-tasarrufu-kapsaminda-tum-kamu-kurumlari-sali-gunu-tatil-edildi/4165182"
+                }
+              ]
+            },
             {
               "id": "du-g-o1",
               "text": "İsrail'deki hükümet karşıtı protestolarda 43 polis yaralandı",
@@ -509,6 +569,22 @@
                 }
               ],
               "time": "12:56"
+            },
+            {
+              "id": "du-g-p2",
+              "text": "Ürdün'de terör suçundan hüküm giyen 9 kişi idam edildi",
+              "unverified": false,
+              "time": "12:08",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/urdunde-teror-sucundan-hukum-giyen-9-kisi-idam-edildi-43420650"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/kiliseye-saldiran-9-kisi-idam-edildi-p392182"
+                }
+              ]
             },
             {
               "id": "du-g-o3",
@@ -533,6 +609,18 @@
                 }
               ],
               "time": "10:40"
+            },
+            {
+              "id": "du-sd-o1",
+              "text": "Arap Koalisyonu: Husiler Suudi Arabistan'ın Cidde'deki gaz şirketini İHA ile hedef aldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cidde-kentindeki-gaz-sirketini-iha-ile-hedef-aldi/4164937"
+                }
+              ],
+              "time": "10:29"
             },
             {
               "id": "du-g-o2",
@@ -561,46 +649,6 @@
                 }
               ],
               "time": "05:57"
-            },
-            {
-              "id": "du-g-s1",
-              "text": "İsrail'de Netanyahu destekçileri yeni hükümeti protesto etmek için sokağa indi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israilde-netanyahu-destekcileri-eisenkot-hukumetini-protesto-etmek-icin-yine-sokaga-indi/4164840"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/netanyahunun-cagrisiyla-sokaklar-yine-karisti-1756343"
-                }
-              ],
-              "time": "00:13"
-            },
-            {
-              "id": "du-son-dakika-n6",
-              "text": "Arap Koalisyonu: Hudeyde'deki Ras İsa Limanı'nda Husilere ait kaynakları hedef aldık",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-hudeydedeki-ras-isa-limaninda-husilere-ait-hayati-kaynaklari-hedef-aldik/4164789"
-                }
-              ],
-              "time": "22:08"
-            },
-            {
-              "id": "du-g-o5",
-              "text": "ABD'de Noel öncesi beklenen büyük fırtına ulaşımı aksatabilir",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-de-noel-oncesi-etkili-olmasi-beklenen-buyuk-firtina-ulasimi-aksatabilir/4164779"
-                }
-              ],
-              "time": "21:59"
             }
           ]
         },
@@ -608,6 +656,34 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "du-p-p2",
+              "text": "Papa, yılbaşı ateşkesinin Rusya-Ukrayna savaşında kalıcı olmasını umuyor",
+              "unverified": false,
+              "time": "15:57",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/papa-rusya-ukrayna-savasinda-yilbasi-donemi-icin-duyurulan-ateskesin-daimi-olmasini-umuyor/4165150"
+                }
+              ]
+            },
+            {
+              "id": "du-p-p1",
+              "text": "Suriye ile Polonya diplomatik ilişkileri büyükelçilik düzeyine çıkardı",
+              "unverified": false,
+              "time": "15:29",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/suriye-ve-polonya-diplomatik-iliskileri-buyukelcilik-duzeyine-yukseltti/4165137"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/suriye-ile-polonya-arasinda-14-yil-sonra-yeni-donem-43420858"
+                }
+              ]
+            },
             {
               "id": "du-politika-9",
               "text": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışı için Kongre'ye bildirimde bulundu",
@@ -691,18 +767,6 @@
                 }
               ],
               "time": "19:14"
-            },
-            {
-              "id": "du-politika-n12",
-              "text": "Ukrayna: 11 Aralık'ta Kiev'deki araç Rusya'nın talimatıyla patlatıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/ukrayna-11-aralikta-kievdeki-arac-rusyanin-talimatiyla-patlatildi/4164697"
-                }
-              ],
-              "time": "18:47"
             }
           ]
         },
@@ -710,6 +774,42 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "du-spor-5",
+              "text": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli turnuvadan men cezası verdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi/4164614"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi-43420044"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-yasanan-siddet-olaylari-nedeniyle-uefa-dan-marsilya-ya-bir-turnuvadan-men-cezasi-2566344"
+                }
+              ],
+              "time": "15:55"
+            },
+            {
+              "id": "du-spor-2",
+              "text": "UEFA, yılın erkek ve kadın hakemi ödüllerinin aday listesini açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi/4163888"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi-3936046"
+                }
+              ],
+              "time": "15:48"
+            },
             {
               "id": "du-sp-o1",
               "text": "NBA'de Dallas Mavericks, Cooper Flagg'in 48 sayı attığı maçı kazandı",
@@ -785,42 +885,6 @@
                 }
               ],
               "time": "20:05"
-            },
-            {
-              "id": "du-spor-5",
-              "text": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli turnuvadan men cezası verdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi/4164614"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi-43420044"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-yasanan-siddet-olaylari-nedeniyle-uefa-dan-marsilya-ya-bir-turnuvadan-men-cezasi-2566344"
-                }
-              ],
-              "time": "15:55"
-            },
-            {
-              "id": "du-spor-2",
-              "text": "UEFA, yılın erkek ve kadın hakemi ödüllerinin aday listesini açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi/4163888"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi-3936046"
-                }
-              ],
-              "time": "15:48"
             }
           ]
         },
@@ -828,6 +892,18 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "du-ekonomi-5",
+              "text": "Avrupa Merkez Bankası üç temel politika faizini 25 baz puan artırdı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DHA",
+                  "url": "https://www.dha.com.tr/dunya/avrupa-merkez-bankasi-faiz-oranlarini-25-baz-puan-artirdi-3002547"
+                }
+              ],
+              "time": "17:02"
+            },
             {
               "id": "du-ekonomi-6",
               "text": "Almanya'da üretici enflasyonu kasımda 45 ayın zirvesine çıktı",
@@ -891,22 +967,6 @@
               ],
               "time": "19:34",
               "id": "du-ekonomi-4"
-            },
-            {
-              "id": "du-ekonomi-5",
-              "text": "Avrupa Merkez Bankası üç temel politika faizini 25 baz puan artırdı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/avrupa-merkez-bankasi-faiz-oranlarini-25-baz-puan-artirdi-3002547"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/avrupa-merkez-bankasi-ecb-faiz-karari-ne-oldu-yuzde-kac-2026-aralik-ayi-ecb-faiz-karari-1756017"
-                }
-              ],
-              "time": "17:02"
             }
           ]
         }

@@ -4,8 +4,8 @@
     "id": "2026-12-20-ogle",
     "date": "2026-12-20",
     "slot": "ogle",
-    "generatedAt": "2026-12-20T11:05:00+03:00",
-    "publishedAt": "2026-12-20T11:05:00+03:00"
+    "generatedAt": "2026-12-20T14:05:00+03:00",
+    "publishedAt": "2026-12-20T14:05:00+03:00"
   },
   "regions": [
     {
@@ -16,6 +16,88 @@
           "id": "son-dakika",
           "title": "Son dakika",
           "items": [
+            {
+              "id": "tu-sd-o1",
+              "text": "Kırmızı bültenle aranan 5 kişi İstanbul'da yakalandı",
+              "unverified": false,
+              "time": "11:36",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenli-uluslararasi-firarilere-istanbulda-kelepce-5-isim-birden-yakalandi-43420623"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-kirmizi-bultenle-aranan-5-kisi-yakalandi-3936402"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "tu-g-o1",
+              "text": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl kaydedilen en büyük deprem oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035"
+                }
+              ],
+              "time": "12:58"
+            },
+            {
+              "id": "tu-g-o2",
+              "text": "Adana'daki yasa dışı bahis operasyonunda 38 şüpheli tutuklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/adanada-yasa-disi-bahis-operasyonu-38-supheli-tutuklandi-43420720"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/adana-da-yasa-disi-bahis-operasyonu-7-4-milyar-liralik-islem-hacmi-38-tutuklama-3936417"
+                }
+              ],
+              "time": "12:55"
+            },
+            {
+              "id": "tu-gundem-13",
+              "text": "10 ilde uyuşturucu operasyonu: 29 şüpheli gözaltına alındı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/10-ilde-uyusturucu-operasyonu-29-supheli-gozaltina-alindi-43419785"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/10-ilde-uyusturucu-operasyonu-29-gozalti-p391984"
+                }
+              ],
+              "time": "12:50"
+            },
+            {
+              "id": "tu-son-dakika-3",
+              "text": "MHP Genel Başkanı Bahçeli: Parti kurultayı 7 Şubat'ta yapılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bahceli-acikladi-mhp-kongresi-7-subatta-yapilacak-43419794"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-devlet-bahceli-den-kurultay-aciklamasi-mhp-kongresi-icin-tarih-belli-oldu-2566293"
+                }
+              ],
+              "time": "12:47"
+            },
             {
               "id": "tu-sd-s1",
               "text": "MSB: Van Başkale'de görevli bir er şehit oldu",
@@ -31,13 +113,7 @@
                 }
               ],
               "time": "07:28"
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
+            },
             {
               "id": "tu-g-s2",
               "text": "Arjantin'de yakalanan suç örgütü lideri Camgöz Türkiye'ye getirildi",
@@ -93,86 +169,6 @@
                 }
               ],
               "time": "22:26"
-            },
-            {
-              "id": "tu-gundem-n2",
-              "text": "Zonguldak'ta zemin kayması nedeniyle bir bina eğildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/zonguldakta-3-binanin-coktugu-sokakta-bir-bina-daha-egildi-43420199"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/zonguldak-ta-endise-buyuyor-zemindeki-kayma-3-katli-binayi-egdi-p392044"
-                }
-              ],
-              "time": "19:26"
-            },
-            {
-              "id": "tu-gundem-a2",
-              "text": "İstanbul'da seccade yakan kadına 30 saatlik eğitim kararı verildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/istanbul-da-seccade-yakan-kadina-30-saatlik-toplumsal-degerler-egitimi-verilecek-3936306"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/seccade-yakan-supheliye-30-saatlik-toplumsal-degerler-ve-farkindalik-egitimi-karari-2566394"
-                }
-              ],
-              "time": "19:06"
-            },
-            {
-              "id": "tu-son-dakika-a1",
-              "text": "Gülistan Doku soruşturmasında 210 sayfalık MASAK raporu hazırlandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/gulistan-doku-sorusturmasi-210-sayfalik-masak-raporu-hazirlandi-tuncay-sonelin-hesaplarinda-62-5-milyon-liralik-transfer-hacmi-43420128"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/gulistan-doku-sorusturmasinda-eski-vali-ile-diger-suphelilerin-para-trafigi-mercek-altinda-p392029"
-                }
-              ],
-              "time": "17:55"
-            },
-            {
-              "id": "tu-gundem-13",
-              "text": "10 ilde uyuşturucu operasyonu: 29 şüpheli gözaltına alındı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/10-ilde-uyusturucu-operasyonu-29-supheli-gozaltina-alindi-43419785"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/10-ilde-uyusturucu-operasyonu-29-gozalti-p391984"
-                }
-              ],
-              "time": "12:50"
-            },
-            {
-              "id": "tu-son-dakika-3",
-              "text": "MHP Genel Başkanı Bahçeli: Parti kurultayı 7 Şubat'ta yapılacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/bahceli-acikladi-mhp-kongresi-7-subatta-yapilacak-43419794"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-devlet-bahceli-den-kurultay-aciklamasi-mhp-kongresi-icin-tarih-belli-oldu-2566293"
-                }
-              ],
-              "time": "12:47"
             }
           ]
         },
@@ -234,6 +230,34 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-spor-12",
+              "text": "Arda Turan'a Ukrayna'da 2'si ertelemeli 5 maç men cezası verildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/arda-turana-2si-ertelemeli-5-mac-ceza/4164561"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/ukrayna-futbol-federasyonu-resmen-acikladi-arda-turana-5-mac-men-cezasi-verildi-43419872"
+                }
+              ],
+              "time": "14:19"
+            },
+            {
+              "id": "tu-sp-o1",
+              "text": "Milli basketbolcu Ömer Faruk Yurtseven NBA G League'de 31 sayı attı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-faruk-yurtseven-nba-g-leaguede-31-sayiyla-oynadi/4165012"
+                }
+              ],
+              "time": "12:06"
+            },
             {
               "id": "tu-spor-n3",
               "text": "TBF: A Milli Kadın Basketbol Takımı'nın ilk kaptanı Feriha Çamlıbel Altınoğlu vefat etti",
@@ -313,38 +337,6 @@
                 }
               ],
               "time": "16:55"
-            },
-            {
-              "id": "tu-spor-11",
-              "text": "Konyaspor, Süper Lig'de Eyüpspor'u 1-0 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/konyaspor-sahasinda-eyupsporu-tek-golle-maglup-etti/4164606"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/konyaspor-eyupspor-mac-sonucu-iste-konya-eyup-maci-ozetisuper-lig-3936259"
-                }
-              ],
-              "time": "15:33"
-            },
-            {
-              "id": "tu-spor-12",
-              "text": "Arda Turan'a Ukrayna'da 2'si ertelemeli 5 maç men cezası verildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/arda-turana-2si-ertelemeli-5-mac-ceza/4164561"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/ukrayna-futbol-federasyonu-resmen-acikladi-arda-turana-5-mac-men-cezasi-verildi-43419872"
-                }
-              ],
-              "time": "14:19"
             }
           ]
         },
@@ -352,6 +344,30 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "tu-e-o2",
+              "text": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033"
+                }
+              ],
+              "time": "12:47"
+            },
+            {
+              "id": "tu-e-o1",
+              "text": "Avrasya Tüneli'nin ekonomiye 10 yılda katkısı 3,1 milyar dolar oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/avrasya-tunelinden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katki/4164999"
+                }
+              ],
+              "time": "11:46"
+            },
             {
               "id": "tu-ekonomi-6",
               "text": "Plastik poşetin ücretlendirilmesiyle Türkiye'ye yaklaşık 50 milyar lira tasarruf sağlandı",
@@ -435,30 +451,6 @@
                 }
               ],
               "time": "16:10"
-            },
-            {
-              "id": "tu-ekonomi-5",
-              "text": "Bakan Yumaklı: Çiftçilere yaklaşık 3,1 milyar lira destek ödenecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-yaklasik-3-1-milyar-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4163798"
-                }
-              ],
-              "time": "15:33"
-            },
-            {
-              "id": "tu-ekonomi-8",
-              "text": "TÜSİAD Başkanı Diren, AB'den Türkiye'yi Made in EU'ya dahil etmesini istedi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-abye-turkiyeyi-made-in-eu-yaklasimina-dahil-etme-cagrisi/4164591"
-                }
-              ],
-              "time": "15:13"
             }
           ]
         }
@@ -473,6 +465,22 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "du-sd-o9",
+              "text": "Rusya: Ukrayna, Kırım Köprüsü'ne yeni saldırı düzenledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/20/rusya-ukrayna-kerc-bogazindaki-kirim-koprusune-yeni-saldiri-duzenledi"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/ukraynadan-kirimin-kerc-koprusune-siddetli-saldiri-43420628"
+                }
+              ],
+              "time": "13:23"
+            },
+            {
               "id": "du-sd-o1",
               "text": "Arap Koalisyonu: Husiler Suudi Arabistan'ın Cidde'deki gaz şirketini İHA ile hedef aldı",
               "unverified": false,
@@ -483,22 +491,6 @@
                 }
               ],
               "time": "10:29"
-            },
-            {
-              "id": "du-sd-s1",
-              "text": "Küba Devlet Başkanı: ABD müdahalesi işgalci için cehenneme dönüşür",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/kubadan-trumpa-rest-isgalci-icin-cehenneme-donusur-1756350"
-                }
-              ],
-              "time": "05:57"
             }
           ]
         },
@@ -506,6 +498,18 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "du-g-o1",
+              "text": "İsrail'deki hükümet karşıtı protestolarda 43 polis yaralandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israildeki-hukumet-karsiti-protestolarda-45-gosterici-gozaltina-alindi-43-polis-yaralandi/4165034"
+                }
+              ],
+              "time": "12:56"
+            },
             {
               "id": "du-g-o3",
               "text": "Avustralya, siber saldırı nedeniyle bazı çevrim içi hizmetlerini devre dışı bıraktı",
@@ -541,6 +545,22 @@
                 }
               ],
               "time": "09:51"
+            },
+            {
+              "id": "du-sd-s1",
+              "text": "Küba Devlet Başkanı: ABD müdahalesi işgalci için cehenneme dönüşür",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/kubadan-trumpa-rest-isgalci-icin-cehenneme-donusur-1756350"
+                }
+              ],
+              "time": "05:57"
             },
             {
               "id": "du-g-s1",
@@ -581,34 +601,6 @@
                 }
               ],
               "time": "21:59"
-            },
-            {
-              "id": "du-gundem-n7",
-              "text": "Fransa'da gösterilerde polis göstericilere biber gazıyla müdahale etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti/4164750"
-                }
-              ],
-              "time": "20:44"
-            },
-            {
-              "id": "du-gundem-n10",
-              "text": "Lampedusa açıklarındaki göçmen botu faciasında ölü sayısı 19'a yükseldi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Euronews",
-                  "url": "https://tr.euronews.com/2026/12/19/lampedusa-aciklarinda-gocmen-faciasi-olenlerin-sayisi-19a-yukseldi"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/italya-aciklarinda-can-pazari-19-olu-3-kayip-p392048"
-                }
-              ],
-              "time": "20:34"
             }
           ]
         },
@@ -616,6 +608,34 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "du-politika-9",
+              "text": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışı için Kongre'ye bildirimde bulundu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/19/trump-yonetimi-israile-yaklasik-7-milyar-dolarlik-silah-satisini-onayladi"
+                }
+              ],
+              "time": "13:54"
+            },
+            {
+              "id": "du-p-o2",
+              "text": "Rubio: Orta Doğu'da diplomatik çözüm arayışları sürüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakani-rubio-orta-doguda-diplomatik-cozum-arayislarinin-surdugunu-belirtti/4165020"
+                }
+              ],
+              "time": "12:26"
+            },
             {
               "id": "du-politika-10",
               "text": "Trump: Kim Jong-un ile gelecek yıl bir görüşme düzenlenecek",
@@ -683,22 +703,6 @@
                 }
               ],
               "time": "18:47"
-            },
-            {
-              "id": "du-politika-9",
-              "text": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışı için Kongre'ye bildirimde bulundu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://tr.euronews.com/2026/12/19/trump-yonetimi-israile-yaklasik-7-milyar-dolarlik-silah-satisini-onayladi"
-                }
-              ],
-              "time": "13:54"
             }
           ]
         },

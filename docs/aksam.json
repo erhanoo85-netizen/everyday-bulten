@@ -4,8 +4,8 @@
     "id": "2026-12-20-aksam",
     "date": "2026-12-20",
     "slot": "aksam",
-    "generatedAt": "2026-12-20T20:10:00+03:00",
-    "publishedAt": "2026-12-20T20:10:00+03:00"
+    "generatedAt": "2026-12-20T23:05:00+03:00",
+    "publishedAt": "2026-12-20T23:05:00+03:00"
   },
   "regions": [
     {
@@ -31,22 +31,6 @@
                 }
               ],
               "time": "19:07"
-            },
-            {
-              "id": "tu-sd-p1",
-              "text": "Malatya'da 4,2 büyüklüğünde deprem oldu",
-              "unverified": false,
-              "time": "16:14",
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/son-dakika-malatyada-4-2-buyuklugunde-deprem-43420888"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/malatyada-4-2-buyuklugunde-deprem/4165163"
-                }
-              ]
             }
           ]
         },
@@ -54,6 +38,18 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "tu-g-n20",
+              "text": "Burdur'da dağda mahsur kalan 3 genci kurtarma çalışması sürüyor",
+              "unverified": false,
+              "time": "22:12",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/dagda-mahsur-kalan-3-genci-kurtarma-calismasi-baslatildi/4165390"
+                }
+              ]
+            },
             {
               "id": "tu-g-v2",
               "text": "Van'ın Muradiye ilçesinde eğitime 2 gün ara verildi",
@@ -85,6 +81,22 @@
                 }
               ],
               "time": "19:26"
+            },
+            {
+              "id": "tu-sd-p1",
+              "text": "Malatya'da 4,2 büyüklüğünde deprem oldu",
+              "unverified": false,
+              "time": "16:14",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/son-dakika-malatyada-4-2-buyuklugunde-deprem-43420888"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/malatyada-4-2-buyuklugunde-deprem/4165163"
+                }
+              ]
             },
             {
               "id": "tu-g-o1",
@@ -145,38 +157,6 @@
                 }
               ],
               "time": "12:47"
-            },
-            {
-              "id": "tu-sd-o1",
-              "text": "Kırmızı bültenle aranan 5 kişi İstanbul'da yakalandı",
-              "unverified": false,
-              "time": "11:36",
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenli-uluslararasi-firarilere-istanbulda-kelepce-5-isim-birden-yakalandi-43420623"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-kirmizi-bultenle-aranan-5-kisi-yakalandi-3936402"
-                }
-              ]
-            },
-            {
-              "id": "tu-sd-s1",
-              "text": "MSB: Van Başkale'de görevli bir er şehit oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-msb-bir-arkadasimiz-sehit-olmustur-3936357"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/msb-duyurdu-er-mehmet-emin-topuz-sehit-oldu-p392083"
-                }
-              ],
-              "time": "07:28"
             }
           ]
         },
@@ -184,6 +164,22 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "tu-politika-1",
+              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
+                }
+              ],
+              "time": "23:37"
+            },
             {
               "id": "tu-politika-a3",
               "text": "Dışişleri Bakanı Fidan, 17. Büyükelçiler Konferansı'nda konuştu",
@@ -215,22 +211,6 @@
                 }
               ],
               "time": "16:27"
-            },
-            {
-              "id": "tu-politika-1",
-              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
-                }
-              ],
-              "time": "23:37"
             }
           ]
         },
@@ -238,6 +218,18 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-spor-n20",
+              "text": "Beşiktaş, Süper Lig'de Çaykur Rizespor'u 3-0 yendi",
+              "unverified": false,
+              "time": "20:00",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/besiktas-sahasindan-3-puanla-ayrildi/4165326"
+                }
+              ]
+            },
             {
               "id": "tu-spor-n4",
               "text": "Galatasaray, Süper Lig'de Alanyaspor ile 1-1 berabere kaldı",
@@ -333,22 +325,6 @@
                 }
               ],
               "time": "16:41"
-            },
-            {
-              "id": "tu-sp-p1",
-              "text": "Gençlerbirliği, Süper Lig'de Çorum FK'yi 2-1 yendi",
-              "unverified": false,
-              "time": "15:27",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/trendyol-super-ligin-16-haftasinda-genclerbirligi-arca-corum-fkyi-yendi/4165093"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/genclerbirligi-2-corum-fk-1-mac-sonucu-ozeti-ve-golleri-3936437"
-                }
-              ]
             }
           ]
         },
@@ -477,6 +453,56 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "du-sd-n1",
+              "text": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama oldu",
+              "unverified": false,
+              "time": "20:07",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-infilak-etti-43421079"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-devrim-muhafizlari-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-3936469"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "du-g-v1",
+              "text": "Gazze'de bir bebek daha aşırı soğuk nedeniyle hayatını kaybetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-bir-bebek-daha-soguktan-hayatini-kaybetti/4165238"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
+                }
+              ],
+              "time": "19:02"
+            },
+            {
+              "id": "du-g-v2",
+              "text": "İsrail ordusu, Eylat'ta yeni bir deniz üssü kurulacağını duyurdu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-kizildeniz-kiyisindaki-eylat-kentinde-yeni-deniz-ussu-insa-edilecegini-acikladi/4165251"
+                }
+              ],
+              "time": "17:52"
+            },
+            {
               "id": "du-sd-p2",
               "text": "Irak kara sularında bir petrol tankerine İHA saldırısı düzenlendi",
               "unverified": false,
@@ -485,6 +511,18 @@
                 {
                   "title": "AA",
                   "url": "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-petrol-tankerine-kimligi-belirsiz-bir-iha-ile-saldiri-duzenlendi/4165203"
+                }
+              ]
+            },
+            {
+              "id": "du-g-p1",
+              "text": "İran'da kamu kurumları enerji tasarrufu için salı günü tatil edildi",
+              "unverified": false,
+              "time": "16:31",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iranda-enerji-tasarrufu-kapsaminda-tum-kamu-kurumlari-sali-gunu-tatil-edildi/4165182"
                 }
               ]
             },
@@ -531,52 +569,6 @@
                   "url": "https://www.haberturk.com/dunya/iran-da-iki-aracta-patlama-meydana-geldi-3936440"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
-            {
-              "id": "du-g-v1",
-              "text": "Gazze'de bir bebek daha aşırı soğuk nedeniyle hayatını kaybetti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-bir-bebek-daha-soguktan-hayatini-kaybetti/4165238"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
-                }
-              ],
-              "time": "19:02"
-            },
-            {
-              "id": "du-g-v2",
-              "text": "İsrail ordusu, Eylat'ta yeni bir deniz üssü kurulacağını duyurdu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-kizildeniz-kiyisindaki-eylat-kentinde-yeni-deniz-ussu-insa-edilecegini-acikladi/4165251"
-                }
-              ],
-              "time": "17:52"
-            },
-            {
-              "id": "du-g-p1",
-              "text": "İran'da kamu kurumları enerji tasarrufu için salı günü tatil edildi",
-              "unverified": false,
-              "time": "16:31",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iranda-enerji-tasarrufu-kapsaminda-tum-kamu-kurumlari-sali-gunu-tatil-edildi/4165182"
-                }
-              ]
             },
             {
               "id": "du-sd-o9",
@@ -593,58 +585,6 @@
                 }
               ],
               "time": "13:23"
-            },
-            {
-              "id": "du-g-o1",
-              "text": "İsrail'deki hükümet karşıtı protestolarda 43 polis yaralandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israildeki-hukumet-karsiti-protestolarda-45-gosterici-gozaltina-alindi-43-polis-yaralandi/4165034"
-                }
-              ],
-              "time": "12:56"
-            },
-            {
-              "id": "du-g-p2",
-              "text": "Ürdün'de terör suçundan hüküm giyen 9 kişi idam edildi",
-              "unverified": false,
-              "time": "12:08",
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/urdunde-teror-sucundan-hukum-giyen-9-kisi-idam-edildi-43420650"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/kiliseye-saldiran-9-kisi-idam-edildi-p392182"
-                }
-              ]
-            },
-            {
-              "id": "du-g-o3",
-              "text": "Avustralya, siber saldırı nedeniyle bazı çevrim içi hizmetlerini devre dışı bıraktı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldiri-nedeniyle-bazi-cevrim-ici-hizmetlerini-devre-disi-birakti/4164950"
-                }
-              ],
-              "time": "10:57"
-            },
-            {
-              "id": "du-g-o4",
-              "text": "Malezya'da bankalar siber güvenlik tehditleri nedeniyle transfer limiti getirdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/malezyada-bankalar-siber-guvenlik-tehditleri-nedeniyle-transfer-islemlerine-gecici-limit-getirdi/4164943"
-                }
-              ],
-              "time": "10:40"
             }
           ]
         },
@@ -771,6 +711,30 @@
           "title": "Spor",
           "items": [
             {
+              "id": "du-spor-n21",
+              "text": "LaLiga'da Getafe, Enes Ünal'ın uzatmadaki penaltısıyla Levante'yi 1-0 yendi",
+              "unverified": false,
+              "time": "22:51",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/laligada-getafe-uzatmalarda-enes-unalin-penalti-goluyle-kazandi/4165403"
+                }
+              ]
+            },
+            {
+              "id": "du-spor-n20",
+              "text": "Premier Lig'de Arsenal, Manchester United'ı 3-2 yendi",
+              "unverified": false,
+              "time": "21:54",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/premier-ligde-arsenale-3-2-yenilen-manchester-united-son-siraya-dustu/4165381"
+                }
+              ]
+            },
+            {
               "id": "du-spor-n14",
               "text": "Premier Lig'de Manchester City, Hull City'yi 2-1 yendi",
               "unverified": false,
@@ -865,38 +829,6 @@
                 }
               ],
               "time": "10:25"
-            },
-            {
-              "id": "du-spor-4",
-              "text": "İngiltere'de Hull City hakkında stat teminatlı kredi iddiasıyla soruşturma başlatıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/hull-city-hakkinda-stat-teminatli-kredi-aldigi-iddiasiyla-sorusturma-baslatildi/4164263"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league"
-                }
-              ],
-              "time": "09:32"
-            },
-            {
-              "id": "du-sp-s1",
-              "text": "LaLiga'da Barcelona, Real Sociedad'ı 3-0 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/barcelona-3-0-real-sociedad-ispanya-laliga-raphinha-43420357"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/barcelona-real-sociedad-mac-sonucu-iste-barcelona-real-sociedad-maci-ozeti-ve-golleri-ispanya-laliga-3936353"
-                }
-              ],
-              "time": "01:09"
             }
           ]
         },
@@ -904,6 +836,30 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "du-ekonomi-2",
+              "text": "Fitch: Orta Doğu'da gerilimin azalması 2027'de ekonomik büyümeyi destekleyebilir",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/fitche-gore-orta-doguda-gerilimin-azalmasi-2027de-ekonomik-buyumeyi-destekleyebilir/4164172"
+                }
+              ],
+              "time": "21:19"
+            },
+            {
+              "id": "du-ekonomi-3",
+              "text": "Moody's, Volkswagen'in kredi notu görünümünü negatife düşürdü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168"
+                }
+              ],
+              "time": "21:11"
+            },
             {
               "text": "Fransa'nın kamu borcu 3 trilyon 631 milyar avroyu aşarak rekor kırdı",
               "unverified": false,
@@ -943,30 +899,6 @@
                 }
               ],
               "time": "02:04"
-            },
-            {
-              "id": "du-ekonomi-2",
-              "text": "Fitch: Orta Doğu'da gerilimin azalması 2027'de ekonomik büyümeyi destekleyebilir",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/fitche-gore-orta-doguda-gerilimin-azalmasi-2027de-ekonomik-buyumeyi-destekleyebilir/4164172"
-                }
-              ],
-              "time": "21:19"
-            },
-            {
-              "id": "du-ekonomi-3",
-              "text": "Moody's, Volkswagen'in kredi notu görünümünü negatife düşürdü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168"
-                }
-              ],
-              "time": "21:11"
             }
           ]
         }

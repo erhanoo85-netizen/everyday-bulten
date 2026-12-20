@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-19-aksam",
-    "date": "2026-12-19",
+    "id": "2026-12-20-aksam",
+    "date": "2026-12-20",
     "slot": "aksam",
-    "generatedAt": "2026-12-19T23:05:00+03:00",
-    "publishedAt": "2026-12-19T23:05:00+03:00"
+    "generatedAt": "2026-12-20T20:10:00+03:00",
+    "publishedAt": "2026-12-20T20:10:00+03:00"
   },
   "regions": [
     {
@@ -17,20 +17,36 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "tu-son-dakika-a1",
-              "text": "Gülistan Doku soruşturmasında 210 sayfalık MASAK raporu hazırlandı",
+              "id": "tu-sd-v1",
+              "text": "DMM: Türk F-16'larının Somali güçlerini bombaladığı iddiası asılsız",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/gulistan-doku-sorusturmasi-210-sayfalik-masak-raporu-hazirlandi-tuncay-sonelin-hesaplarinda-62-5-milyon-liralik-transfer-hacmi-43420128"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/dmm-turk-f-16-lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialarini-yalanladi-3936458"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/gulistan-doku-sorusturmasinda-eski-vali-ile-diger-suphelilerin-para-trafigi-mercek-altinda-p392029"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/siyaset/dmm-den-aciklama-geldi-turk-f-16-lari-somali-federal-guclerini-yanlislikla-bombaladi-iddiasi-2566636"
                 }
               ],
-              "time": "17:55"
+              "time": "19:07"
+            },
+            {
+              "id": "tu-sd-p1",
+              "text": "Malatya'da 4,2 büyüklüğünde deprem oldu",
+              "unverified": false,
+              "time": "16:14",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/son-dakika-malatyada-4-2-buyuklugunde-deprem-43420888"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/malatyada-4-2-buyuklugunde-deprem/4165163"
+                }
+              ]
             }
           ]
         },
@@ -39,52 +55,64 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "tu-gundem-n1",
-              "text": "Şanlıurfa'da tarım işçilerini taşıyan minibüs devrildi: 1 ölü, 7 yaralı",
+              "id": "tu-g-v2",
+              "text": "Van'ın Muradiye ilçesinde eğitime 2 gün ara verildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/tarim-iscilerini-tasiyan-minibus-devrildi-1-kisi-oldu-7-kisi-yaralandi-43420299"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/sanliurfa-da-tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-7-yarali-2566448"
-                }
-              ],
-              "time": "22:26"
-            },
-            {
-              "id": "tu-gundem-n2",
-              "text": "Zonguldak'ta zemin kayması nedeniyle bir bina eğildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/zonguldakta-3-binanin-coktugu-sokakta-bir-bina-daha-egildi-43420199"
+                  "url": "https://www.hurriyet.com.tr/gundem/vanin-muradiye-ilcesinde-egitime-2-gun-ara-verildi-43421061"
                 },
                 {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/zonguldak-ta-endise-buyuyor-zemindeki-kayma-3-katli-binayi-egdi-p392044"
+                  "url": "https://www.sozcu.com.tr/van-muradiye-egitime-2-gun-ara-p392258"
+                }
+              ],
+              "time": "19:39"
+            },
+            {
+              "id": "tu-g-v3",
+              "text": "İçişleri Bakanı Çiftçi: Suç çetelerinin finans kaynaklarını kurutacağız",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz/4165300"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz/4165300"
                 }
               ],
               "time": "19:26"
             },
             {
-              "id": "tu-gundem-a2",
-              "text": "İstanbul'da seccade yakan kadına 30 saatlik eğitim kararı verildi",
+              "id": "tu-g-o1",
+              "text": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl kaydedilen en büyük deprem oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/istanbul-da-seccade-yakan-kadina-30-saatlik-toplumsal-degerler-egitimi-verilecek-3936306"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/seccade-yakan-supheliye-30-saatlik-toplumsal-degerler-ve-farkindalik-egitimi-karari-2566394"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035"
                 }
               ],
-              "time": "19:06"
+              "time": "12:58"
+            },
+            {
+              "id": "tu-g-o2",
+              "text": "Adana'daki yasa dışı bahis operasyonunda 38 şüpheli tutuklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/adanada-yasa-disi-bahis-operasyonu-38-supheli-tutuklandi-43420720"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/adana-da-yasa-disi-bahis-operasyonu-7-4-milyar-liralik-islem-hacmi-38-tutuklama-3936417"
+                }
+              ],
+              "time": "12:55"
             },
             {
               "id": "tu-gundem-13",
@@ -119,52 +147,36 @@
               "time": "12:47"
             },
             {
-              "id": "tu-gundem-6",
-              "text": "İzmir'de göçmen botu battı: 3 kişi hayatını kaybetti, 26 kişi kurtarıldı",
+              "id": "tu-sd-o1",
+              "text": "Kırmızı bültenle aranan 5 kişi İstanbul'da yakalandı",
               "unverified": false,
+              "time": "11:36",
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/izmirde-gocmen-botu-faciasi-3-kisi-hayatini-kaybetti-26-kisi-kurtarildi-43418499"
+                  "url": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenli-uluslararasi-firarilere-istanbulda-kelepce-5-isim-birden-yakalandi-43420623"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/gocmenleri-tasiyan-bot-batti-can-kayiplari-var-3935961"
+                  "url": "https://www.haberturk.com/gundem/son-dakika-kirmizi-bultenle-aranan-5-kisi-yakalandi-3936402"
                 }
-              ],
-              "time": "11:38"
+              ]
             },
             {
-              "id": "tu-gundem-12",
-              "text": "İçişleri Bakanlığı: Arjantin'de yakalanan suç örgütü yöneticisi Türkiye'ye getiriliyor",
+              "id": "tu-sd-s1",
+              "text": "MSB: Van Başkale'de görevli bir er şehit oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligi-duyurdu-arjantinde-yakalanan-lider-camgoz-turkiyeye-getiriliyor-43419631"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-msb-bir-arkadasimiz-sehit-olmustur-3936357"
                 },
                 {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/kirmizi-bultenle-araniyordu-suc-orgutu-yoneticisi-lider-camgoz-turkiye-ye-getiriliyor-p391949"
+                  "url": "https://www.sozcu.com.tr/msb-duyurdu-er-mehmet-emin-topuz-sehit-oldu-p392083"
                 }
               ],
-              "time": "10:59"
-            },
-            {
-              "id": "tu-gundem-11",
-              "text": "Ardahan'ın Göle ilçesi eksi 31,2 dereceyle Türkiye'nin en soğuk yeri oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/ardahanin-gole-ilcesi-sifirin-altinda-31-2-dereceyle-turkiyenin-en-soguk-yeri-oldu/4164421"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/ardahan-da-dondurucu-soguk-gole-eksi-31-2-dereceyi-gordu-2566262"
-                }
-              ],
-              "time": "10:53"
+              "time": "07:28"
             }
           ]
         },
@@ -172,22 +184,6 @@
           "id": "politika",
           "title": "Politika",
           "items": [
-            {
-              "id": "tu-politika-1",
-              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
-                }
-              ],
-              "time": "23:37"
-            },
             {
               "id": "tu-politika-a3",
               "text": "Dışişleri Bakanı Fidan, 17. Büyükelçiler Konferansı'nda konuştu",
@@ -219,6 +215,22 @@
                 }
               ],
               "time": "16:27"
+            },
+            {
+              "id": "tu-politika-1",
+              "text": "Dışişleri Bakanı Fidan, Berlin'de ortak diplomasi vurgusu yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-berlinde-diplomasi-trafigi-43419399"
+                }
+              ],
+              "time": "23:37"
             }
           ]
         },
@@ -226,18 +238,6 @@
           "id": "spor",
           "title": "Spor",
           "items": [
-            {
-              "id": "tu-spor-n3",
-              "text": "TBF: A Milli Kadın Basketbol Takımı'nın ilk kaptanı Feriha Çamlıbel Altınoğlu vefat etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/a-milli-kadin-basketbol-takiminin-ilk-kaptani-feriha-camlibel-altinoglu-vefat-etti/4164785"
-                }
-              ],
-              "time": "22:03"
-            },
             {
               "id": "tu-spor-n4",
               "text": "Galatasaray, Süper Lig'de Alanyaspor ile 1-1 berabere kaldı",
@@ -279,20 +279,32 @@
               "time": "19:24"
             },
             {
-              "id": "tu-spor-n5",
-              "text": "Esenler Erokspor, 1. Lig'de Bandırmaspor'u 8-1 yendi",
+              "id": "tu-sp-v2",
+              "text": "Fenerbahçe Medicana, Manisa Büyükşehir Belediyespor'u 3-1 yendi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/esenler-erokspor-bandirmaspor-mac-sonucu-iste-esenler-erokspor-bandirmaspor-maci-ozeti-ve-golleri-1-lig-3936294"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-manisada-galip-43421049"
                 },
                 {
                   "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/esenler-erokspor-dan-bandirmaspor-karsisinda-8-gollu-galibiyet-2566414"
+                  "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-medicana-deplasmanda-kazandi-2566632"
                 }
               ],
-              "time": "18:22"
+              "time": "19:15"
+            },
+            {
+              "id": "tu-sp-v1",
+              "text": "Samsunspor, sahasında Gaziantep FK ile 1-1 berabere kaldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/samsunspor-sahasinda-gaziantep-fk-ile-1-1-berabere-kaldi/4165204"
+                }
+              ],
+              "time": "16:57"
             },
             {
               "id": "tu-spor-a6",
@@ -307,36 +319,36 @@
               "time": "16:55"
             },
             {
-              "id": "tu-spor-11",
-              "text": "Konyaspor, Süper Lig'de Eyüpspor'u 1-0 yendi",
+              "id": "tu-sp-v3",
+              "text": "VakıfBank, Sultanlar Ligi'nde Beşiktaş'ı deplasmanda 3-2 yendi",
               "unverified": false,
               "sources": [
                 {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/vakifbank-besiktas-deplasmaninda-kazandi-43420920"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/vakifbank-besiktas-i-altin-sette-devirdi-p392237"
+                }
+              ],
+              "time": "16:41"
+            },
+            {
+              "id": "tu-sp-p1",
+              "text": "Gençlerbirliği, Süper Lig'de Çorum FK'yi 2-1 yendi",
+              "unverified": false,
+              "time": "15:27",
+              "sources": [
+                {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/konyaspor-sahasinda-eyupsporu-tek-golle-maglup-etti/4164606"
+                  "url": "https://www.aa.com.tr/tr/spor/trendyol-super-ligin-16-haftasinda-genclerbirligi-arca-corum-fkyi-yendi/4165093"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/konyaspor-eyupspor-mac-sonucu-iste-konya-eyup-maci-ozetisuper-lig-3936259"
+                  "url": "https://www.haberturk.com/spor/genclerbirligi-2-corum-fk-1-mac-sonucu-ozeti-ve-golleri-3936437"
                 }
-              ],
-              "time": "15:33"
-            },
-            {
-              "id": "tu-spor-12",
-              "text": "Arda Turan'a Ukrayna'da 2'si ertelemeli 5 maç men cezası verildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/arda-turana-2si-ertelemeli-5-mac-ceza/4164561"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/ukrayna-futbol-federasyonu-resmen-acikladi-arda-turana-5-mac-men-cezasi-verildi-43419872"
-                }
-              ],
-              "time": "14:19"
+              ]
             }
           ]
         },
@@ -355,18 +367,6 @@
                 }
               ],
               "time": "20:28"
-            },
-            {
-              "text": "Bakan Uraloğlu: Sivas'taki Geminbeli Tüneli trafiğe açıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-sivastaki-geminbeli-tunelinin-trafige-acildigini-bildirdi/4164100"
-                }
-              ],
-              "time": "19:46",
-              "id": "tu-ekonomi-3"
             },
             {
               "id": "tu-ekonomi-a7",
@@ -417,28 +417,40 @@
               "time": "16:10"
             },
             {
-              "id": "tu-ekonomi-5",
-              "text": "Bakan Yumaklı: Çiftçilere yaklaşık 3,1 milyar lira destek ödenecek",
+              "id": "tu-ek-p1",
+              "text": "Ankara-Eskişehir YHT hattına ekolojik köprü kuruldu",
               "unverified": false,
+              "time": "14:48",
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-yaklasik-3-1-milyar-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4163798"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ankara-eskisehir-yht-hattina-ekolojik-kopru-kuruldu/4165115"
                 }
-              ],
-              "time": "15:33"
+              ]
             },
             {
-              "id": "tu-ekonomi-8",
-              "text": "TÜSİAD Başkanı Diren, AB'den Türkiye'yi Made in EU'ya dahil etmesini istedi",
+              "id": "tu-e-o2",
+              "text": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-abye-turkiyeyi-made-in-eu-yaklasimina-dahil-etme-cagrisi/4164591"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033"
                 }
               ],
-              "time": "15:13"
+              "time": "12:47"
+            },
+            {
+              "id": "tu-e-o1",
+              "text": "Avrasya Tüneli'nin ekonomiye 10 yılda katkısı 3,1 milyar dolar oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/avrasya-tunelinden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katki/4164999"
+                }
+              ],
+              "time": "11:46"
             },
             {
               "id": "tu-ekonomi-6",
@@ -465,32 +477,60 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "du-son-dakika-n6",
-              "text": "Arap Koalisyonu: Hudeyde'deki Ras İsa Limanı'nda Husilere ait kaynakları hedef aldık",
+              "id": "du-sd-p2",
+              "text": "Irak kara sularında bir petrol tankerine İHA saldırısı düzenlendi",
               "unverified": false,
+              "time": "16:55",
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-hudeydedeki-ras-isa-limaninda-husilere-ait-hayati-kaynaklari-hedef-aldik/4164789"
+                  "url": "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-petrol-tankerine-kimligi-belirsiz-bir-iha-ile-saldiri-duzenlendi/4165203"
                 }
-              ],
-              "time": "22:08"
+              ]
             },
             {
-              "id": "du-son-dakika-a8",
-              "text": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama oldu",
+              "id": "du-sd-v1",
+              "text": "Beyrut'taki Hizbullah destekçisi gösterisinin ardından ateş açıldı: 1 ölü",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi/4164715"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinin-iki-petrol-tankerinde-patlama-meydana-geldi-43420208"
+                  "url": "https://www.aa.com.tr/tr/dunya/beyrut-ta-hukumet-karsiti-gosteri-sonrasi-kola-bolgesinde-acilan-ateste-1-kisi-hayatini-kaybetti/4165168"
                 }
               ],
-              "time": "19:38"
+              "time": "16:21"
+            },
+            {
+              "id": "du-sd-p3",
+              "text": "Beyrut'ta Hizbullah destekçileri hükümet karşıtı gösteri yaptı",
+              "unverified": false,
+              "time": "16:21",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-da-hizbullah-destekcileri-beyrut-ta-on-binlerce-kisinin-katilimiyla-hukumet-karsiti-gosteri-duzenledi/4165168"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/foto/lubnan-da-hizbullah-destekcileri-beyrut-ta-on-binlerce-kisinin-katilimiyla-hukumet-karsiti-gosteri-duzenledi-3936443"
+                }
+              ]
+            },
+            {
+              "id": "du-sd-p1",
+              "text": "Tahran'da iki araçta patlama meydana geldi",
+              "unverified": false,
+              "time": "14:35",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iranda-iki-aracta-patlama-meydana-geldi/4165103"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-da-iki-aracta-patlama-meydana-geldi-3936440"
+                }
+              ]
             }
           ]
         },
@@ -499,124 +539,112 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "du-gundem-n7",
-              "text": "Fransa'da gösterilerde polis göstericilere biber gazıyla müdahale etti",
+              "id": "du-g-v1",
+              "text": "Gazze'de bir bebek daha aşırı soğuk nedeniyle hayatını kaybetti",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti/4164750"
-                }
-              ],
-              "time": "20:44"
-            },
-            {
-              "id": "du-gundem-n10",
-              "text": "Lampedusa açıklarındaki göçmen botu faciasında ölü sayısı 19'a yükseldi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Euronews",
-                  "url": "https://tr.euronews.com/2026/12/19/lampedusa-aciklarinda-gocmen-faciasi-olenlerin-sayisi-19a-yukseldi"
+                  "url": "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-bir-bebek-daha-soguktan-hayatini-kaybetti/4165238"
                 },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/italya-aciklarinda-can-pazari-19-olu-3-kayip-p392048"
-                }
-              ],
-              "time": "20:34"
-            },
-            {
-              "id": "du-gundem-n8",
-              "text": "Moskova'da restoranda çıkan yangında 9 kişi yaralandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/moskovada-restoranda-cikan-yanginda-9-kisi-yaralandi/4164743"
-                }
-              ],
-              "time": "20:25"
-            },
-            {
-              "id": "du-gundem-a9",
-              "text": "Rusya'da askeri hastanede çıkan yangında 7 asker öldü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/rusya-nin-volgograd-kentindeki-askeri-hastanede-cikan-yanginda-7-asker-oldu-3936297"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/rusya-da-askeri-hastanede-yangin-7-asker-hayatini-kaybetti-p392032"
-                }
-              ],
-              "time": "18:29"
-            },
-            {
-              "id": "du-gundem-a11",
-              "text": "Kosova'da eşcinsel birliktelikleri tanıyacak tasarıya karşı protesto yapıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/kosovada-escinsel-evliligin-taninmasina-imkan-saglayacak-tasariya-karsi-protesto-duzenlendi/4164657"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/pristine-de-binlerce-kisi-escinsel-birlikteliklere-imkan-taniyan-duzenlemeyi-protesto-etti-3936292"
-                }
-              ],
-              "time": "18:04"
-            },
-            {
-              "id": "du-gundem-9",
-              "text": "Rusya'nın Ukrayna'ya saldırılarında en az 1 kişi öldü",
-              "unverified": false,
-              "sources": [
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://tr.euronews.com/2026/12/19/rusyadan-ukraynaya-fuze-ve-iha-saldirisi-1-olu-7-yarali"
+                  "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
                 }
               ],
-              "time": "16:21"
+              "time": "19:02"
             },
             {
-              "id": "du-gundem-10",
-              "text": "İran, hava koşulları nedeniyle Hürmüz Boğazı'nı gemi trafiğine kapattı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti-3936248"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti-2566343"
-                }
-              ],
-              "time": "14:34"
-            },
-            {
-              "id": "du-gundem-2",
-              "text": "İran'ın doğusunda camiye silahlı saldırı: 2 kişi hayatını kaybetti",
+              "id": "du-g-v2",
+              "text": "İsrail ordusu, Eylat'ta yeni bir deniz üssü kurulacağını duyurdu",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iranin-dogusunda-cuma-namazi-sonrasi-duzenlenen-silahli-saldirida-2-kisi-hayatini-kaybetti-/4163686"
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-kizildeniz-kiyisindaki-eylat-kentinde-yeni-deniz-ussu-insa-edilecegini-acikladi/4165251"
+                }
+              ],
+              "time": "17:52"
+            },
+            {
+              "id": "du-g-p1",
+              "text": "İran'da kamu kurumları enerji tasarrufu için salı günü tatil edildi",
+              "unverified": false,
+              "time": "16:31",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iranda-enerji-tasarrufu-kapsaminda-tum-kamu-kurumlari-sali-gunu-tatil-edildi/4165182"
+                }
+              ]
+            },
+            {
+              "id": "du-sd-o9",
+              "text": "Rusya: Ukrayna, Kırım Köprüsü'ne yeni saldırı düzenledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/20/rusya-ukrayna-kerc-bogazindaki-kirim-koprusune-yeni-saldiri-duzenledi"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/iranda-camiye-silahli-saldiri-namaz-sonrasi-dehset-sacti-43418797"
+                  "url": "https://www.hurriyet.com.tr/dunya/ukraynadan-kirimin-kerc-koprusune-siddetli-saldiri-43420628"
                 }
               ],
-              "time": "14:06"
+              "time": "13:23"
+            },
+            {
+              "id": "du-g-o1",
+              "text": "İsrail'deki hükümet karşıtı protestolarda 43 polis yaralandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israildeki-hukumet-karsiti-protestolarda-45-gosterici-gozaltina-alindi-43-polis-yaralandi/4165034"
+                }
+              ],
+              "time": "12:56"
+            },
+            {
+              "id": "du-g-p2",
+              "text": "Ürdün'de terör suçundan hüküm giyen 9 kişi idam edildi",
+              "unverified": false,
+              "time": "12:08",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/urdunde-teror-sucundan-hukum-giyen-9-kisi-idam-edildi-43420650"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/kiliseye-saldiran-9-kisi-idam-edildi-p392182"
+                }
+              ]
+            },
+            {
+              "id": "du-g-o3",
+              "text": "Avustralya, siber saldırı nedeniyle bazı çevrim içi hizmetlerini devre dışı bıraktı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldiri-nedeniyle-bazi-cevrim-ici-hizmetlerini-devre-disi-birakti/4164950"
+                }
+              ],
+              "time": "10:57"
+            },
+            {
+              "id": "du-g-o4",
+              "text": "Malezya'da bankalar siber güvenlik tehditleri nedeniyle transfer limiti getirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/malezyada-bankalar-siber-guvenlik-tehditleri-nedeniyle-transfer-islemlerine-gecici-limit-getirdi/4164943"
+                }
+              ],
+              "time": "10:40"
             }
           ]
         },
@@ -625,16 +653,16 @@
           "title": "Politika",
           "items": [
             {
-              "id": "du-politika-n11",
-              "text": "NATO yetkilisi: Üye ülkelerdeki şirketler savaş ihtimaline hazırlıklı olmalı",
+              "id": "du-p-v1",
+              "text": "Lübnan Cumhurbaşkanlığı, Hizbullah lideri Kasım'ın iddiasını yalanladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/nato-yetkilisi-uye-ulkelerdeki-sirketlerin-savas-ihtimaline-hazirlikli-olmasi-gerektigini-belirtti/4164782"
+                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskanligi-hizbullah-lideri-kasimin-dis-baskiyla-hareket-edildigi-iddiasini-yalanladi/4165299"
                 }
               ],
-              "time": "22:02"
+              "time": "19:28"
             },
             {
               "id": "du-politika-a12",
@@ -653,16 +681,32 @@
               "time": "19:14"
             },
             {
-              "id": "du-politika-n12",
-              "text": "Ukrayna: 11 Aralık'ta Kiev'deki araç Rusya'nın talimatıyla patlatıldı",
+              "id": "du-p-p2",
+              "text": "Papa, yılbaşı ateşkesinin Rusya-Ukrayna savaşında kalıcı olmasını umuyor",
               "unverified": false,
+              "time": "15:57",
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/ukrayna-11-aralikta-kievdeki-arac-rusyanin-talimatiyla-patlatildi/4164697"
+                  "url": "https://www.aa.com.tr/tr/dunya/papa-rusya-ukrayna-savasinda-yilbasi-donemi-icin-duyurulan-ateskesin-daimi-olmasini-umuyor/4165150"
                 }
-              ],
-              "time": "18:47"
+              ]
+            },
+            {
+              "id": "du-p-p1",
+              "text": "Suriye ile Polonya diplomatik ilişkileri büyükelçilik düzeyine çıkardı",
+              "unverified": false,
+              "time": "15:29",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/suriye-ve-polonya-diplomatik-iliskileri-buyukelcilik-duzeyine-yukseltti/4165137"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/suriye-ile-polonya-arasinda-14-yil-sonra-yeni-donem-43420858"
+                }
+              ]
             },
             {
               "id": "du-politika-9",
@@ -679,6 +723,18 @@
                 }
               ],
               "time": "13:54"
+            },
+            {
+              "id": "du-p-o2",
+              "text": "Rubio: Orta Doğu'da diplomatik çözüm arayışları sürüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakani-rubio-orta-doguda-diplomatik-cozum-arayislarinin-surdugunu-belirtti/4165020"
+                }
+              ],
+              "time": "12:26"
             },
             {
               "id": "du-politika-10",
@@ -707,34 +763,6 @@
                 }
               ],
               "time": "09:49"
-            },
-            {
-              "id": "du-politika-1",
-              "text": "İngiltere Başbakanı Burnham, Lordlar Kamarası'nı kaldırmakta kararlı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/ingiliz-basbakan-burnham-buckingham-sarayinin-cekincelerine-ragmen-lordlar-kamarasini-kaldirmakta-kararli/4164333"
-                }
-              ],
-              "time": "04:12"
-            },
-            {
-              "id": "du-politika-2",
-              "text": "Trump: İki yıl dolmadan Küba'yla ilgili çarpıcı bir gelişme yaşanacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/trumpa-gore-iki-yil-dolmadan-kuba-ile-ilgili-cok-carpici-ve-olumlu-bir-gelisme-yasanacak/4164329"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/trumptan-kubaya-yeni-tehdit-iki-yil-dolmadan-cok-carpici-bir-gelisme-yasanacak-1756204"
-                }
-              ],
-              "time": "03:36"
             }
           ]
         },
@@ -742,22 +770,6 @@
           "id": "spor",
           "title": "Spor",
           "items": [
-            {
-              "id": "du-spor-n13",
-              "text": "Premier Lig'de Liverpool, Tottenham'ı Gakpo'nun iki golüyle 2-1 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/liverpool-tottenham-i-gakpo-ile-yikti-2566451"
-                }
-              ],
-              "time": "22:53"
-            },
             {
               "id": "du-spor-n14",
               "text": "Premier Lig'de Manchester City, Hull City'yi 2-1 yendi",
@@ -773,6 +785,38 @@
                 }
               ],
               "time": "20:05"
+            },
+            {
+              "id": "du-sp-v1",
+              "text": "Premier Lig'de Brighton, Ferdi Kadıoğlu'nun oynadığı maçta Ipswich Town'ı 4-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/brighton-hove-albion-ipswich-town-mac-sonucu-iste-brighton-hove-albion-ipswich-town-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3936459"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/ferdi-kadioglu-nun-takimi-brighton-dan-zirve-yarisinda-kritik-galibiyet-2566638"
+                }
+              ],
+              "time": "19:35"
+            },
+            {
+              "id": "du-sp-v2",
+              "text": "Şampiyonlar Ligi'nin ilk kadın hakemi Frappart, koşu yarışında şampiyon oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/sampiyonlar-liginin-ilk-kadin-hakemi-stephanie-frappart-kosu-yarisinda-sampiyon-oldu/4165295"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/sampiyonlar-ligi-nin-ilk-kadin-hakemi-kosu-yarisina-damga-vurdu-p392262"
+                }
+              ],
+              "time": "19:23"
             },
             {
               "id": "du-spor-5",
@@ -811,6 +855,18 @@
               "time": "15:48"
             },
             {
+              "id": "du-sp-o1",
+              "text": "NBA'de Dallas Mavericks, Cooper Flagg'in 48 sayı attığı maçı kazandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/nbade-dallas-mavericks-cooper-flaggin-48-sayi-attigi-maci-kazandi/4164932"
+                }
+              ],
+              "time": "10:25"
+            },
+            {
               "id": "du-spor-4",
               "text": "İngiltere'de Hull City hakkında stat teminatlı kredi iddiasıyla soruşturma başlatıldı",
               "unverified": false,
@@ -827,20 +883,20 @@
               "time": "09:32"
             },
             {
-              "id": "du-spor-3",
-              "text": "Bundesliga'da Bayern Münih, Werder Bremen'i 2-0 yendi",
+              "id": "du-sp-s1",
+              "text": "LaLiga'da Barcelona, Real Sociedad'ı 3-0 yendi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/bayern-munih-2-werder-bremen-0-mac-sonucu-ozeti-ve-golleri-3936157"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/barcelona-3-0-real-sociedad-ispanya-laliga-raphinha-43420357"
                 },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/barcelona-real-sociedad-mac-sonucu-iste-barcelona-real-sociedad-maci-ozeti-ve-golleri-ispanya-laliga-3936353"
                 }
               ],
-              "time": "00:22"
+              "time": "01:09"
             }
           ]
         },
@@ -848,30 +904,6 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
-            {
-              "id": "du-ekonomi-2",
-              "text": "Fitch: Orta Doğu'da gerilimin azalması 2027'de ekonomik büyümeyi destekleyebilir",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/fitche-gore-orta-doguda-gerilimin-azalmasi-2027de-ekonomik-buyumeyi-destekleyebilir/4164172"
-                }
-              ],
-              "time": "21:19"
-            },
-            {
-              "id": "du-ekonomi-3",
-              "text": "Moody's, Volkswagen'in kredi notu görünümünü negatife düşürdü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168"
-                }
-              ],
-              "time": "21:11"
-            },
             {
               "text": "Fransa'nın kamu borcu 3 trilyon 631 milyar avroyu aşarak rekor kırdı",
               "unverified": false,
@@ -883,22 +915,6 @@
               ],
               "time": "19:34",
               "id": "du-ekonomi-4"
-            },
-            {
-              "id": "du-ekonomi-5",
-              "text": "Avrupa Merkez Bankası üç temel politika faizini 25 baz puan artırdı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/dunya/avrupa-merkez-bankasi-faiz-oranlarini-25-baz-puan-artirdi-3002547"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/ntvpara/avrupa-merkez-bankasi-ecb-faiz-karari-ne-oldu-yuzde-kac-2026-aralik-ayi-ecb-faiz-karari-1756017"
-                }
-              ],
-              "time": "17:02"
             },
             {
               "id": "du-ekonomi-6",
@@ -927,6 +943,30 @@
                 }
               ],
               "time": "02:04"
+            },
+            {
+              "id": "du-ekonomi-2",
+              "text": "Fitch: Orta Doğu'da gerilimin azalması 2027'de ekonomik büyümeyi destekleyebilir",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/fitche-gore-orta-doguda-gerilimin-azalmasi-2027de-ekonomik-buyumeyi-destekleyebilir/4164172"
+                }
+              ],
+              "time": "21:19"
+            },
+            {
+              "id": "du-ekonomi-3",
+              "text": "Moody's, Volkswagen'in kredi notu görünümünü negatife düşürdü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168"
+                }
+              ],
+              "time": "21:11"
             }
           ]
         }

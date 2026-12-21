@@ -4,8 +4,8 @@
     "id": "2026-12-21-ogle",
     "date": "2026-12-21",
     "slot": "ogle",
-    "generatedAt": "2026-12-21T11:04:42+03:00",
-    "publishedAt": "2026-12-21T11:04:42+03:00"
+    "generatedAt": "2026-12-21T14:12:00+03:00",
+    "publishedAt": "2026-12-21T14:12:00+03:00"
   },
   "regions": [
     {
@@ -47,6 +47,40 @@
                 }
               ],
               "time": "10:03"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "tu-g-o1",
+              "text": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl kaydedilen en büyük deprem oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035"
+                }
+              ],
+              "time": "12:58"
+            },
+            {
+              "id": "tu-g-s2",
+              "text": "Yılın son Kabine Toplantısı bugün yapılacak",
+              "unverified": false,
+              "time": "07:58",
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/yilin-son-kabine-toplantisi-bugun-asgari-ucret-ve-emekli-maaslari-masada-2566707"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/gozler-yilin-son-kabine-toplantisi-nda-emekli-maasi-asgari-ucret-s-400-ve-f-35-masada-p392312"
+                }
+              ]
             },
             {
               "id": "tu-sd-s1",
@@ -61,28 +95,6 @@
                 {
                   "title": "Habertürk",
                   "url": "https://www.haberturk.com/gundem/denizlide-2-can-kaybi-5-yarali-3936513"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
-            {
-              "id": "tu-g-s2",
-              "text": "Yılın son Kabine Toplantısı bugün yapılacak",
-              "unverified": false,
-              "time": "07:58",
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/yilin-son-kabine-toplantisi-bugun-asgari-ucret-ve-emekli-maaslari-masada-2566707"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/gozler-yilin-son-kabine-toplantisi-nda-emekli-maasi-asgari-ucret-s-400-ve-f-35-masada-p392312"
                 }
               ]
             },
@@ -165,34 +177,6 @@
                 }
               ],
               "time": "19:07"
-            },
-            {
-              "id": "tu-sd-p1",
-              "text": "Malatya'da 4,2 büyüklüğünde deprem oldu",
-              "unverified": false,
-              "time": "16:14",
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/son-dakika-malatyada-4-2-buyuklugunde-deprem-43420888"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/malatyada-4-2-buyuklugunde-deprem/4165163"
-                }
-              ]
-            },
-            {
-              "id": "tu-g-o1",
-              "text": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl kaydedilen en büyük deprem oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035"
-                }
-              ],
-              "time": "12:58"
             }
           ]
         },
@@ -283,6 +267,34 @@
           "title": "Spor",
           "items": [
             {
+              "id": "tu-sp-p3",
+              "text": "Arca Çorum FK, Süper Lig'de çıktığı son 6 maçı kaybetti",
+              "unverified": false,
+              "time": "12:34",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/arca-corum-fk-super-ligde-ciktigi-son-6-macini-kaybetti/4165764"
+                }
+              ]
+            },
+            {
+              "id": "tu-sp-p2",
+              "text": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu",
+              "unverified": false,
+              "time": "12:33",
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-43421589"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-3936625"
+                }
+              ]
+            },
+            {
               "id": "tu-sp-o1",
               "text": "NBA'de Rockets, Alperen Şengün'ün 26 sayısına rağmen kaybetti",
               "unverified": false,
@@ -315,6 +327,34 @@
               "time": "10:01"
             },
             {
+              "id": "tu-sp-p1",
+              "text": "Fenerbahçe, Ziraat Türkiye Kupası'nda bugün Erzincan Futbol Yatırımları'nı ağırlayacak",
+              "unverified": false,
+              "time": "10:00",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-yarin-erzincan-futbol-yatirimlarini-konuk-edecek/4165549"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/fenerbahce-ziraat-turkiye-kupasi-nda-erzincan-karsisinda-3936565"
+                }
+              ]
+            },
+            {
+              "id": "tu-sp-p4",
+              "text": "Gaziantep FK, Samsunspor deplasmanında 10 maç sonra puan aldı",
+              "unverified": false,
+              "time": "09:39",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/gaziantep-fk-10-mac-sonra-puan-aldi/4165542"
+                }
+              ]
+            },
+            {
               "id": "tu-sp-s1",
               "text": "Real Madrid Deportivo'yu yendi; Arda Güler asist yaptı",
               "unverified": false,
@@ -341,62 +381,6 @@
                   "url": "https://www.aa.com.tr/tr/spor/besiktas-sahasindan-3-puanla-ayrildi/4165326"
                 }
               ]
-            },
-            {
-              "id": "tu-spor-n4",
-              "text": "Galatasaray, Süper Lig'de Alanyaspor ile 1-1 berabere kaldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728"
-                }
-              ],
-              "time": "19:56"
-            },
-            {
-              "id": "tu-spor-a5",
-              "text": "Galatasaray'da Roland Sallai cezalı duruma düştü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-roland-sallai-cezali-duruma-dustu-43420201"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/galatasaray-da-roland-sallai-cezali-duruma-dustu-3936315"
-                }
-              ],
-              "time": "19:27"
-            },
-            {
-              "id": "tu-spor-a4",
-              "text": "A Milli Kadın Hentbol Takımı'nın Dünya Şampiyonası Elemeleri rakibi İsveç oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/a-milli-kadin-hentbol-takiminin-dunya-sampiyonasi-elemelerindeki-rakibi-isvec-oldu/4164710"
-                }
-              ],
-              "time": "19:24"
-            },
-            {
-              "id": "tu-sp-v2",
-              "text": "Fenerbahçe Medicana, Manisa Büyükşehir Belediyespor'u 3-1 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-manisada-galip-43421049"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-medicana-deplasmanda-kazandi-2566632"
-                }
-              ],
-              "time": "19:15"
             }
           ]
         },
@@ -404,6 +388,18 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "tu-e-p1",
+              "text": "Türkiye'nin 11 aylık makine ihracatı 26 milyar dolara yükseldi",
+              "unverified": false,
+              "time": "12:31",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-makine-ihracati-26-milyar-dolara-yukseldi/4165762"
+                }
+              ]
+            },
             {
               "id": "tu-e-o1",
               "text": "Avrasya Tüneli'nin ekonomiye 10 yılda katkısı 3,1 milyar dolar oldu",
@@ -415,6 +411,18 @@
                 }
               ],
               "time": "11:46"
+            },
+            {
+              "id": "tu-e-p2",
+              "text": "Rekabet Kurumu bu yıl ihlallere 23 milyar lira ceza kesti",
+              "unverified": false,
+              "time": "11:03",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumu-radarina-takilan-ihlallere-bu-yil-23-milyar-lira-ceza-kesti/4165627"
+                }
+              ]
             },
             {
               "id": "tu-ekonomi-6",
@@ -479,38 +487,6 @@
                 }
               ],
               "time": "17:00"
-            },
-            {
-              "id": "tu-ekonomi-4",
-              "text": "'Made in EU' görüşmelerinde uzlaşma çıkmadı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/made-in-eu-gorusmelerinde-uzlasma-cikmadi-3936056"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/avrupa-parlamentosu-nda-made-in-eu-gorusmeleri-askiya-alindi-p390782"
-                }
-              ],
-              "time": "16:12"
-            },
-            {
-              "id": "tu-ekonomi-7",
-              "text": "Bakan Yumaklı: Lisanslı depolardaki ürün eksikliğinde şüpheliler tutuklandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-lisansli-depolardaki-urun-eksikligi-supheliler-tutuklanmistir/4164620"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/tmo-nun-13-bin-ton-bugdayi-kayip-bakan-yumakli-ciftcinin-tmo-nun-kamunun-zarari-yok-2566341"
-                }
-              ],
-              "time": "16:10"
             }
           ]
         }
@@ -539,22 +515,6 @@
                 }
               ],
               "time": "09:55"
-            },
-            {
-              "id": "du-sd-s1",
-              "text": "Suriye'de öğrenci yurdunda çıkan yangında 50 kişi yaralandı",
-              "unverified": false,
-              "time": "06:24",
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/suriye-de-ogrenci-yurdunda-yangin-50-yarali-3936511"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/suriye-de-ogrenci-yurdunda-yangin-50-yarali-p392315"
-                }
-              ]
             }
           ]
         },
@@ -562,6 +522,34 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "du-g-p1",
+              "text": "Belçika'da kamu kurumları ve şirketler peş peşe siber saldırıya uğradı",
+              "unverified": false,
+              "time": "12:45",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/21/belcika-vergi-idaresi-siber-saldiriya-ugradi-600-bin-mukellefin-verileri-calindi"
+                }
+              ]
+            },
+            {
+              "id": "du-g-p2",
+              "text": "Washington eyaletinde kar yağışı yaklaşık 400 bin ev ve iş yerini elektriksiz bıraktı",
+              "unverified": false,
+              "time": "11:20",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/washington-eyaletinde-kar-yagisi-yaklasik-400-bin-ev-ve-is-yerini-elektriksiz-birakti/4165659"
+                }
+              ]
+            },
             {
               "id": "du-g-o3",
               "text": "Ekvador'daki El Niño kaynaklı sellerde ölü sayısı 19'a yükseldi",
@@ -611,6 +599,22 @@
               "time": "07:47"
             },
             {
+              "id": "du-sd-s1",
+              "text": "Suriye'de öğrenci yurdunda çıkan yangında 50 kişi yaralandı",
+              "unverified": false,
+              "time": "06:24",
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/suriye-de-ogrenci-yurdunda-yangin-50-yarali-3936511"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/suriye-de-ogrenci-yurdunda-yangin-50-yarali-p392315"
+                }
+              ]
+            },
+            {
               "id": "du-sd-s2",
               "text": "Husiler: Suudi Arabistan'ın hava saldırısında aynı aileden 3 kişi yaşamını yitirdi",
               "unverified": false,
@@ -637,54 +641,6 @@
                   "url": "https://www.haberturk.com/dunya/kktc-cumhurbaskani-erhurman-dan-yeni-sinir-kapilarina-iliskin-aciklama-3936499"
                 }
               ]
-            },
-            {
-              "id": "du-g-s2",
-              "text": "Nijerya'da 10 ayda kızamık salgınında 119 çocuk hayatını kaybetti",
-              "unverified": false,
-              "time": "20:10",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/nijeryada-10-ayda-kizamik-salgini-nedeniyle-119-cocuk-hayatini-kaybetti/4165335"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/korkutan-tablo-nijeryada-kizamiktan-119-cocuk-hayatini-kaybetti-43421073"
-                }
-              ]
-            },
-            {
-              "id": "du-sd-n1",
-              "text": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama oldu",
-              "unverified": false,
-              "time": "20:07",
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-infilak-etti-43421079"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/iran-devrim-muhafizlari-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-3936469"
-                }
-              ]
-            },
-            {
-              "id": "du-g-v1",
-              "text": "Gazze'de bir bebek daha aşırı soğuk nedeniyle hayatını kaybetti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-bir-bebek-daha-soguktan-hayatini-kaybetti/4165238"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
-                }
-              ],
-              "time": "19:02"
             }
           ]
         },
@@ -692,6 +648,54 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "du-politika-9",
+              "text": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışı için Kongre'ye bildirimde bulundu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://tr.euronews.com/2026/12/19/trump-yonetimi-israile-yaklasik-7-milyar-dolarlik-silah-satisini-onayladi"
+                }
+              ],
+              "time": "13:54"
+            },
+            {
+              "id": "du-p-p3",
+              "text": "CNN: Trump yönetimi Gazze Barış Kurulu için Hillary Clinton ile temas kurmayı değerlendiriyor",
+              "unverified": false,
+              "time": "12:10",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/cnn-abdde-trump-yonetimi-gazze-baris-kurulu-icin-hillary-clinton-ile-temasi-degerlendiriyor/4165739"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/cnn-abd-de-trump-yonetimi-gazze-baris-kurulu-icin-hillary-clinton-ile-temasi-degerlendiriyor-3936618"
+                }
+              ]
+            },
+            {
+              "id": "du-p-p4",
+              "text": "Katz: İran'a yeni saldırı yapılmaması ABD ile İran arasında kötü bir anlaşmaya yol açar",
+              "unverified": false,
+              "time": "11:43",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/katz-irana-yeni-saldiri-baslatilmamasinin-abd-ile-iran-arasinda-kotu-bir-anlasmaya-yol-acacagini-savundu/4165697"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/katz-iran-a-yeni-saldiri-baslatilmamasinin-abd-ile-iran-arasinda-kotu-bir-anlasmaya-yol-acacagini-savundu-3936605"
+                }
+              ]
+            },
             {
               "id": "du-p-o3",
               "text": "ABD'de Kongre üyeleri İsrail'e 7 milyar dolarlık silah satışına karşı çıkıyor",
@@ -759,50 +763,6 @@
                 }
               ],
               "time": "19:14"
-            },
-            {
-              "id": "du-p-p2",
-              "text": "Papa, yılbaşı ateşkesinin Rusya-Ukrayna savaşında kalıcı olmasını umuyor",
-              "unverified": false,
-              "time": "15:57",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/papa-rusya-ukrayna-savasinda-yilbasi-donemi-icin-duyurulan-ateskesin-daimi-olmasini-umuyor/4165150"
-                }
-              ]
-            },
-            {
-              "id": "du-p-p1",
-              "text": "Suriye ile Polonya diplomatik ilişkileri büyükelçilik düzeyine çıkardı",
-              "unverified": false,
-              "time": "15:29",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/suriye-ve-polonya-diplomatik-iliskileri-buyukelcilik-duzeyine-yukseltti/4165137"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/suriye-ile-polonya-arasinda-14-yil-sonra-yeni-donem-43420858"
-                }
-              ]
-            },
-            {
-              "id": "du-politika-9",
-              "text": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışı için Kongre'ye bildirimde bulundu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://tr.euronews.com/2026/12/19/trump-yonetimi-israile-yaklasik-7-milyar-dolarlik-silah-satisini-onayladi"
-                }
-              ],
-              "time": "13:54"
             }
           ]
         },
@@ -810,6 +770,18 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "du-sp-p1",
+              "text": "LaLiga'da Barcelona üst üste 8. galibiyetini aldı",
+              "unverified": false,
+              "time": "11:40",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/laligada-ust-uste-8-macini-kazanan-barcelona-durdurulamiyor/4165690"
+                }
+              ]
+            },
             {
               "id": "du-sp-s1",
               "text": "Al Nassr, Suudi Süper Kupa'da finale yükseldi",
@@ -917,22 +889,6 @@
                 }
               ],
               "time": "15:55"
-            },
-            {
-              "id": "du-spor-2",
-              "text": "UEFA, yılın erkek ve kadın hakemi ödüllerinin aday listesini açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi/4163888"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/uefa-yilin-erkek-ve-kadin-hakemi-odullerinin-aday-listesini-acikladi-3936046"
-                }
-              ],
-              "time": "15:48"
             }
           ]
         },
@@ -941,16 +897,32 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "du-ekonomi-6",
-              "text": "Almanya'da üretici enflasyonu kasımda 45 ayın zirvesine çıktı",
+              "id": "du-e-p2",
+              "text": "Rusya'nın altın maden rezervleri bu yıl 518,2 ton arttı",
               "unverified": false,
+              "time": "12:35",
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/almanyada-sanayi-urunleri-uretici-enflasyonu-kasimda-45-ayin-zirvesine-cikti/4163472"
+                  "url": "https://www.aa.com.tr/tr/dunya/rusyanin-altin-maden-rezervlerinin-bu-yil-518-2-ton-arttigi-aciklandi/4165766"
                 }
-              ],
-              "time": "11:12"
+              ]
+            },
+            {
+              "id": "du-e-p1",
+              "text": "Rusya, dost olmayan ülkelerden şeker pancarı tohumu kotasını sıfırladı",
+              "unverified": false,
+              "time": "12:19",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/rusya-dost-olmayan-ulkelerden-seker-pancari-tohumu-kotasini-sifirladi/4165746"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/rusya-dost-olmayan-ulkelerden-seker-pancari-tohumu-kotasini-sifirladi-3936622"
+                }
+              ]
             },
             {
               "id": "du-ekonomi-1",

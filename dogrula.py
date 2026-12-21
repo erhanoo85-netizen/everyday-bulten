@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 BOLGELER = ["turkiye", "dunya"]
-KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat"]
+KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat", "tarihte-bugun"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
 EN_ESKI = timedelta(hours=72)
@@ -27,7 +27,13 @@ PENCERE_SAAT = {"son-dakika": 4, "gundem": 4, "politika": 4, "ekonomi": 4, "spor
 KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",
              "cumhuriyet.com.tr", "aljazeera.com", "france24.com", "euronews.com",
              # Yabancı basın (Dünya bölümü; haber kendi cümlemizle Türkçe özetlenir)
-             "bbc.com", "bbc.co.uk", "dw.com", "theguardian.com", "npr.org"]
+             "bbc.com", "bbc.co.uk", "dw.com", "theguardian.com", "npr.org",
+             # Tarihte bugün kaynakları (eski olay; sayfa tarihi aranmaz)
+             "wikipedia.org", "britannica.com", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org",
+             # Açık erişimli araştırma kaynakları (bilim-teknoloji; yayın tarihi kontrolü normal)
+             "plos.org", "elifesciences.org", "nih.gov", "nature.com"]
+TARIH_KAYNAKLARI = {"wikipedia.org", "britannica.com", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org"}
+TARIH_TAVANI = 3          # tarihte-bugun bölge başına en fazla bu kadar madde
 AJANSLAR = {"aa.com.tr", "dha.com.tr"}
 # Ölüm, suç isnadı ve sağlık: iki ayrı kaynak ya da cümlede açıklamayı yapan belli olmalı.
 HASSAS = re.compile(r"(\böldü\b|hayatını kaybet|yaşamını yitir|vefat|intihar|gözaltı|tutuklan|tutuklu|soruşturma|"
@@ -99,6 +105,8 @@ def sayfa_hatasi(url, simdi=None):
     metin = re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", sayfa)
     if len(" ".join(metin.split())) < 600:
         return "sayfada okunabilir metin yok"
+    if alan(url) in TARIH_KAYNAKLARI:
+        return None  # tarihî kaynakta yayın tarihi aranmaz
     tarih = re.search(r'(?:article:published_time"\s+content=|"datePublished"\s*:\s*)"([^"]+)"', sayfa)
     if tarih:
         try:
@@ -174,7 +182,7 @@ def temizle(b, sorunlu):
                 s["items"] = [m for m in s["items"] if (yas_dakika(m, yayin) or 0) <= min(pencere, 24) * 60]
             if yayin:  # en yeni üstte; saatsiz maddeler sonda, kendi sırasıyla
                 s["items"].sort(key=lambda m: (yas_dakika(m, yayin) is None, yas_dakika(m, yayin) or 0))
-            s["items"] = s["items"][:KATEGORI_TAVANI]
+            s["items"] = s["items"][:(TARIH_TAVANI if k == "tarihte-bugun" else KATEGORI_TAVANI)]
         r["sections"] = [bolumler[k] for k in KATEGORILER if k in bolumler and bolumler[k]["items"]]
 
 

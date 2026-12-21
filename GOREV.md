@@ -42,6 +42,18 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - İki kaynak kuralı: aynı olayı iki bağımsız yayın (örn. AA + BBC) veriyorsa doğrulanmıştır. Başka bir ajansın haberini aynen alan yayın bağımsız sayılmaz. Hassas haber kuralları yabancı basında da aynen geçerlidir.
 - Türkiye son dakika için AA `guncel` ve DHA gündem sayfalarını önce tara: oradaki yeni, doğrulanan haberleri son-dakikaya al (ajans haberi tek başına yeter).
 
+## Tarihte bugün (kategori id: `tarihte-bugun`, başlık "Tarihte bugün")
+- Her yayında Türkiye bölgesine 2-3 madde (Türkiye ve Osmanlı tarihi, Türk bilim insanı/sporcu/sanatçı), Dünya bölgesine 2-3 madde (dünya tarihi, bilim, keşif, uzay, spor, sanat). Bölge başına en fazla 3; denetim betiği fazlasını keser. Bugünün gün ve ayında gerçekleşmiş olay seç (ör. 22 Aralık için 22 Aralık). Gün boyu aynı olaylar kalır; saat pencere kuralı yoktur (`time` yazma).
+- Cümle tek, kısa ve yıl ile başlar: "1989: Romanya'da Çavuşesku rejimi devrildi." Kendi cümlenle yaz; Vikipedi veya başka kaynaktan cümle kopyalama (Vikipedi metni atıf ve aynı lisans şartlıdır, bu yüzden metin alınmaz, yalnızca olgu alınır).
+- Doğrulama: yıl ve gün en az iki farklı alan adındaki kaynakta tutmalı (ör. wikipedia.org + britannica.com; Türkiye için ayrıca aa.com.tr arşivi veya tbmm.gov.tr). Kaynaklar çelişirse maddeyi koyma. Araştırma makalesi kaynakları: plos.org, elifesciences.org, nih.gov (PubMed), nature.com. İzinli tarih kaynakları: wikipedia.org (tr ve en tek alan sayılır), britannica.com, history.com, nasa.gov, tbmm.gov.tr, un.org. Link olayın kendi sayfasına gider.
+- Seçim ilkesi: sakin ve bilgilendirici. Katliam, işkence, ayrıntılı şiddet, tartışmalı siyasi yorum ve yaşayan kişiyi ilgilendiren iddia yok. Ölüm ve savaş olayı yalnızca olgusal ve kısa anılır; ölen kişinin sağlık ayrıntısı yazılmaz. Dinî ve etnik gruplar hakkında değerlendirme yok.
+- Türkiye ve Dünya'da her gün bu kategori dolu olsun; haber akışı az olsa da bülten boş görünmesin.
+
+## Bilim ve teknoloji için araştırma makaleleri
+- Açık erişimli dergilerden (PLOS, eLife, Nature Communications ve benzeri), PubMed özetlerinden, üniversite ve kurum basın bültenlerinden bulgu alınabilir; ücretli duvarlı makalenin yalnızca herkese açık özeti kullanılır. Bulguyu kendi cümlenle yaz, kurum veya dergiyi belirt ("X Üniversitesi'ne göre ...").
+- Tek çalışma kesin gerçek gibi yazılmaz; "gösterdi" yerine "buldu/bildirdi". Sağlık tavsiyesi (şunu yiyin, ilacı bırakın) asla yazılmaz. Sağlık konulu maddeler ancak kurum veya hastane açıklaması ya da hakemli dergi atfıyla girer.
+- Kaynak izinli listede olmalı; liste dışı dergi bağlantısı denetimde silinir. Böyle makaleyi AA, Hürriyet gibi bir izinli kaynak da aktarıyorsa onu kaynak göster.
+
 ## Spor beslemeleri (her koşuda hepsini `curl -L` ile çek)
 - https://www.aa.com.tr/tr/rss/default?cat=spor
 - https://www.hurriyet.com.tr/rss/spor
@@ -54,7 +66,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
    - Ajanslar: AA, DHA
    - Türkiye: Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet
    - Dünya: AA, Al Jazeera, France 24, Euronews
-2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi, bilim-teknoloji (başlık "Bilim ve teknoloji"; bilim, teknoloji, bilişim, uzay) ve kultur-sanat (başlık "Kültür ve sanat"; sinema, müzik, edebiyat, sergi, festival, ödül) kategorilerinde doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 12 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
+2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi, bilim-teknoloji (başlık "Bilim ve teknoloji"; bilim, teknoloji, bilişim, uzay) ve kultur-sanat (başlık "Kültür ve sanat"; sinema, müzik, edebiyat, sergi, festival, ödül) kategorilerinde (ayrıca her bölgeye "Tarihte bugün", aşağıdaki bölüme bak) doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 12 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
 3. Her maddeyi kurallara göre doğrula ve yaz.
 4. `docs/aksam.json` biçimini örnek alarak `docs/<slot>.json` dosyasını yaz.
 5. `python dogrula.py --temizle docs/<slot>.json` çalıştır: kurala uymayan, okunamayan veya eski kaynaklı maddeleri siler. "Geçti" demeden yayınlama. `dogrula.py` dosyasını değiştirme, silinen maddeyi denetimi aşacak biçimde yeniden yazma; ancak eksik olan gerçek ikinci kaynağı ekleyebilirsin.

@@ -12,7 +12,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Dünya `gundem` yalnızca ölüm, saldırı, dava haberi olmasın: diplomasi, seçim, afet, bilim ve ülkeler arası gelişmeleri de ara.
 
 ## Haber yaşı (betikle uygulanır)
-- Bülten yalnızca yeni haberi gösterir. Yayın saatine göre izin verilen en eski haber: son-dakika, gundem, politika, ekonomi 4 saat; spor 12 saat; bilim-teknoloji ve kultur-sanat 24 saat. Sabah yayınında (08:00) bu süreler iki katıdır (en çok 24 saat).
+- Bülten yalnızca yeni haberi gösterir. Yayın saatine göre izin verilen en eski haber: son-dakika, gundem, politika, ekonomi 4 saat; spor 12 saat; bilim-teknoloji ve kultur-sanat 24 saat. Sabah (08:00) ve gece (23:00) yayınlarında bu süreler iki katıdır (en çok 24 saat).
 - Bu süreden eski maddeyi seçme; her maddeye gerçek yayın saatini (`time`) yaz ki betik doğru ayıklasın.
 
 ## Tarama bütçesi (hizmet ücretsiz; kullanım israf edilmez)

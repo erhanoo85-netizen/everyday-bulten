@@ -20,7 +20,7 @@ EN_ESKI = timedelta(hours=72)
 SON_DAKIKA_SAAT = 6      # "son-dakika" yalnızca bu kadar saat içindeki haberi taşır
 KATEGORI_TAVANI = 12     # bölge başına kategori başına en fazla madde (en yeniler kalır)
 # Yalnızca yeni haber: bu kadar saatten eski (saati belli) madde yayından düşer.
-# Sabah yayını (10:00'dan önce) gece boyunca birikeni de gösterebilsin diye pencereyi iki katına çıkarır (en çok 24 saat).
+# Sabah (10:00'dan önce) ve gece (22:00'den sonra) yayınları haber az olduğu için pencereyi iki katına çıkarır (en çok 24 saat).
 PENCERE_SAAT = {"son-dakika": 4, "gundem": 4, "politika": 4, "ekonomi": 4, "spor": 12,
                 "bilim-teknoloji": 24, "kultur-sanat": 24}
 
@@ -170,7 +170,7 @@ def temizle(b, sorunlu):
                 bolumler.setdefault("gundem", {"id": "gundem", "title": "Gündem", "items": []})["items"] += eski
         for k, s in bolumler.items():
             if yayin:  # eski haberi at
-                pencere = PENCERE_SAAT.get(k, 24) * (2 if yayin.hour < 10 else 1)
+                pencere = PENCERE_SAAT.get(k, 24) * (2 if yayin.hour < 10 or yayin.hour >= 22 else 1)
                 s["items"] = [m for m in s["items"] if (yas_dakika(m, yayin) or 0) <= min(pencere, 24) * 60]
             if yayin:  # en yeni üstte; saatsiz maddeler sonda, kendi sırasıyla
                 s["items"].sort(key=lambda m: (yas_dakika(m, yayin) is None, yas_dakika(m, yayin) or 0))

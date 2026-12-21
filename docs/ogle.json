@@ -4,8 +4,8 @@
     "id": "2026-12-21-ogle",
     "date": "2026-12-21",
     "slot": "ogle",
-    "generatedAt": "2026-12-21T14:12:00+03:00",
-    "publishedAt": "2026-12-21T14:12:00+03:00"
+    "generatedAt": "2026-12-21T17:01:00+03:00",
+    "publishedAt": "2026-12-21T17:01:00+03:00"
   },
   "regions": [
     {
@@ -16,6 +16,72 @@
           "id": "son-dakika",
           "title": "Son dakika",
           "items": [
+            {
+              "id": "tu-sd-r1",
+              "text": "Van'da 5,4 büyüklüğünde deprem meydana geldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/vanda-5-4-buyuklugunde-deprem/4166037"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-4-buyuklugunde-deprem-cevre-illerden-de-hissedildi-43421904"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-van-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi-3936692"
+                }
+              ],
+              "time": "15:49"
+            }
+          ]
+        },
+        {
+          "id": "gundem",
+          "title": "Gündem",
+          "items": [
+            {
+              "id": "tu-g-r1",
+              "text": "Van'da deprem bölgesine konteyner sevkiyatı başladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi/4166109"
+                }
+              ],
+              "time": "16:39"
+            },
+            {
+              "id": "tu-g-r2",
+              "text": "Silivri'de vinç bir binanın üzerine devrildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/silivride-vinc-binanin-uzerine-devrildi-43421925"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/istanbul-silivri-de-vinc-binanin-uzerine-devrildi-ekipler-bolgeye-sevk-edildi-3936703"
+                }
+              ],
+              "time": "16:02"
+            },
+            {
+              "id": "tu-g-o1",
+              "text": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl kaydedilen en büyük deprem oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035"
+                }
+              ],
+              "time": "12:58"
+            },
             {
               "id": "tu-sd-o3",
               "text": "Gaziantep'te sondaj kuyusuna düşen 12 yaşındaki çocuğun cansız bedenine ulaşıldı",
@@ -47,24 +113,6 @@
                 }
               ],
               "time": "10:03"
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
-            {
-              "id": "tu-g-o1",
-              "text": "Van'daki 5,7'lik deprem, Türkiye'de bu yıl kaydedilen en büyük deprem oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035"
-                }
-              ],
-              "time": "12:58"
             },
             {
               "id": "tu-g-s2",
@@ -113,70 +161,6 @@
                   "url": "https://www.haberturk.com/gundem/izmir-de-barakada-feci-yangin-1-olu-3936506"
                 }
               ]
-            },
-            {
-              "id": "tu-g-n20",
-              "text": "Burdur'da dağda mahsur kalan 3 genç kurtarıldı",
-              "unverified": false,
-              "time": "22:15",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/dagda-mahsur-kalan-3-genci-kurtarma-calismasi-baslatildi/4165390"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/kestel-dagi-nda-mahsur-kalan-3-cocuk-kurtarildi-2566696"
-                }
-              ]
-            },
-            {
-              "id": "tu-g-v2",
-              "text": "Van'ın Muradiye ilçesinde eğitime 2 gün ara verildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/vanin-muradiye-ilcesinde-egitime-2-gun-ara-verildi-43421061"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/van-muradiye-egitime-2-gun-ara-p392258"
-                }
-              ],
-              "time": "19:39"
-            },
-            {
-              "id": "tu-g-v3",
-              "text": "İçişleri Bakanı Çiftçi: Suç çetelerinin finans kaynaklarını kurutacağız",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz/4165300"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz/4165300"
-                }
-              ],
-              "time": "19:26"
-            },
-            {
-              "id": "tu-sd-v1",
-              "text": "DMM: Türk F-16'larının Somali güçlerini bombaladığı iddiası asılsız",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/dmm-turk-f-16-lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialarini-yalanladi-3936458"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/siyaset/dmm-den-aciklama-geldi-turk-f-16-lari-somali-federal-guclerini-yanlislikla-bombaladi-iddiasi-2566636"
-                }
-              ],
-              "time": "19:07"
             }
           ]
         },
@@ -243,22 +227,6 @@
                 }
               ],
               "time": "18:02"
-            },
-            {
-              "id": "tu-politika-2",
-              "text": "Cumhurbaşkanı Erdoğan İzmir Koordinasyon Toplantısı'na katıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-/4163874"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-istanbulda-izmir-koordinasyon-toplantisina-katildi-43419035"
-                }
-              ],
-              "time": "16:27"
             }
           ]
         },
@@ -266,6 +234,46 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-sp-r2",
+              "text": "Dört büyük kulübün başkanları Gazze yürüyüşü için ortak çağrı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/dort-buyuklerden-gazze-yuruyusu-icin-ortak-cagri-vicdani-olan-biri-bu-insanlik-sucunu-kabul-etmez-43421906"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/galatasaray-baskani-dursun-ozbek-filistin-davasinin-takipcisiyiz-3936621"
+                }
+              ],
+              "time": "15:57"
+            },
+            {
+              "id": "tu-sp-r1",
+              "text": "Trabzonspor'da Muçi, Kocaelispor maçı kadrosunda yer almayacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/trabzonsporda-ernest-muci-kocaelispor-maci-kadrosunda-yer-almayacak/4165933"
+                }
+              ],
+              "time": "14:55"
+            },
+            {
+              "id": "tu-sp-r3",
+              "text": "Söylenti: Hürriyet'e göre Trabzonspor, Richarlison için Tottenham ile anlaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/richarlison-adim-adim-trabzonspora-tottenhamla-anlasma-tamam-iste-bonservis-bedeli-43421752"
+                }
+              ],
+              "time": "14:18"
+            },
             {
               "id": "tu-sp-p3",
               "text": "Arca Çorum FK, Süper Lig'de çıktığı son 6 maçı kaybetti",
@@ -341,46 +349,6 @@
                   "url": "https://www.haberturk.com/spor/fenerbahce-ziraat-turkiye-kupasi-nda-erzincan-karsisinda-3936565"
                 }
               ]
-            },
-            {
-              "id": "tu-sp-p4",
-              "text": "Gaziantep FK, Samsunspor deplasmanında 10 maç sonra puan aldı",
-              "unverified": false,
-              "time": "09:39",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/gaziantep-fk-10-mac-sonra-puan-aldi/4165542"
-                }
-              ]
-            },
-            {
-              "id": "tu-sp-s1",
-              "text": "Real Madrid Deportivo'yu yendi; Arda Güler asist yaptı",
-              "unverified": false,
-              "time": "01:04",
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/deportivo-la-coruna-real-madrid-mac-sonucu-iste-real-madrid-deportivo-mac-skoru-ve-detaylari-arda-guler-den-asist-3936502"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/arda-guler-yine-bos-gecmedi-real-madrid-kazandi-p392302"
-                }
-              ]
-            },
-            {
-              "id": "tu-spor-n20",
-              "text": "Beşiktaş, Süper Lig'de Çaykur Rizespor'u 3-0 yendi",
-              "unverified": false,
-              "time": "20:00",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/besiktas-sahasindan-3-puanla-ayrildi/4165326"
-                }
-              ]
             }
           ]
         },
@@ -388,6 +356,38 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "tu-ekonomi-a7",
+              "text": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/enerji-desteginde-kurallar-degisti-odeme-suresi-27-aydan-7-5-aya-indi-ust-limit-rekor-kirdi-p392019"
+                }
+              ],
+              "time": "17:00"
+            },
+            {
+              "id": "tu-e-r1",
+              "text": "Vodafone 20 yılda Türkiye ekonomisine 3,5 trilyon liralık katkı sağladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/vodafonedan-20-yilda-turkiye-ekonomisine-3-5-trilyon-liralik-katki/4165862"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/vodafone-dan-turkiye-ekonomisine-3-5-trilyon-tl-lik-katki-3936653"
+                }
+              ],
+              "time": "13:57"
+            },
             {
               "id": "tu-e-p1",
               "text": "Türkiye'nin 11 aylık makine ihracatı 26 milyar dolara yükseldi",
@@ -459,34 +459,6 @@
                 }
               ],
               "time": "09:32"
-            },
-            {
-              "id": "tu-ekonomi-2",
-              "text": "TCMB Para Politikası Kurulu 2027'de 8 toplantı yapacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak/4164133"
-                }
-              ],
-              "time": "20:28"
-            },
-            {
-              "id": "tu-ekonomi-a7",
-              "text": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/enerji-desteginde-kurallar-degisti-odeme-suresi-27-aydan-7-5-aya-indi-ust-limit-rekor-kirdi-p392019"
-                }
-              ],
-              "time": "17:00"
             }
           ]
         }
@@ -501,20 +473,32 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "du-sd-o1",
-              "text": "İsrail ordusunun Gazze'ye saldırılarında 3 Filistinli yaşamını yitirdi",
+              "id": "du-sd-r2",
+              "text": "UKMTO: Umman açıklarında bir tanker bilinmeyen mühimmatla vuruldu",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-saldirilarinda-3-filistinli-yasamini-yitirdi/4165525"
+                  "url": "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tanker-bilinmeyen-bir-muhimmatla-vuruldu/4166003"
+                }
+              ],
+              "time": "15:24"
+            },
+            {
+              "id": "du-sd-r1",
+              "text": "Fransa Dışişleri Bakanı Barrot, Gazze'ye girdi",
+              "unverified": false,
+              "time": "15:12",
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/israil-yine-ateskesi-tanimadi-gazzede-3-kisi-hayatini-kaybetti-43421331"
+                  "url": "https://www.hurriyet.com.tr/dunya/gazze-ablukasina-ziyaret-arasi-fransa-disisleri-bakani-barrot-soykirim-bolgesine-girdi-43421874"
                 }
-              ],
-              "time": "09:55"
+              ]
             }
           ]
         },
@@ -522,6 +506,22 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "du-g-r1",
+              "text": "Avustralyalı iki YouTuber, İngiliz uçak gemisine takip cihazı yerleştirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi/4165906"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/hollywood-filmlerini-aratmayacak-olay-youtuberlar-ingiliz-gemisine-sizdi-43421926"
+                }
+              ],
+              "time": "14:36"
+            },
             {
               "id": "du-g-p1",
               "text": "Belçika'da kamu kurumları ve şirketler peş peşe siber saldırıya uğradı",
@@ -549,6 +549,22 @@
                   "url": "https://www.aa.com.tr/tr/dunya/washington-eyaletinde-kar-yagisi-yaklasik-400-bin-ev-ve-is-yerini-elektriksiz-birakti/4165659"
                 }
               ]
+            },
+            {
+              "id": "du-sd-o1",
+              "text": "İsrail ordusunun Gazze'ye saldırılarında 3 Filistinli yaşamını yitirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-saldirilarinda-3-filistinli-yasamini-yitirdi/4165525"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/israil-yine-ateskesi-tanimadi-gazzede-3-kisi-hayatini-kaybetti-43421331"
+                }
+              ],
+              "time": "09:55"
             },
             {
               "id": "du-g-o3",
@@ -613,34 +629,6 @@
                   "url": "https://www.sozcu.com.tr/suriye-de-ogrenci-yurdunda-yangin-50-yarali-p392315"
                 }
               ]
-            },
-            {
-              "id": "du-sd-s2",
-              "text": "Husiler: Suudi Arabistan'ın hava saldırısında aynı aileden 3 kişi yaşamını yitirdi",
-              "unverified": false,
-              "time": "03:49",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-hava-saldirisinda-ayni-aileden-3-kisi-yasamini-yitirdi-/4165467"
-                }
-              ]
-            },
-            {
-              "id": "du-g-s1",
-              "text": "KKTC Cumhurbaşkanı Erhürman: Yeni sınır kapıları için çalışma başlayacak",
-              "unverified": false,
-              "time": "00:19",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/kktc-cumhurbaskani-erhurman-yeni-sinir-kapilari-icin-calismalara-baslayacaklarini-duyurdu/4165375"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/kktc-cumhurbaskani-erhurman-dan-yeni-sinir-kapilarina-iliskin-aciklama-3936499"
-                }
-              ]
             }
           ]
         },
@@ -648,6 +636,50 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "du-p-r1",
+              "text": "WSJ: ABD Sağlık Bakanı Kennedy, 2028'de Vance'i desteklemeyi düşünüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/wsj-abd-saglik-bakani-kennedy-jr-2028-baskanlik-secimlerinde-vancei-desteklemeyi-dusunuyor/4166034"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/wsj-abd-saglik-bakani-kennedy-jd-vancein-baskan-adayligini-destekleyecek-43421964"
+                }
+              ],
+              "time": "15:47"
+            },
+            {
+              "id": "du-p-r3",
+              "text": "İsrail, Fas'a ilk büyükelçisini atadı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921"
+                }
+              ],
+              "time": "14:47"
+            },
+            {
+              "id": "du-p-r2",
+              "text": "KKTC Başbakanı Üstel, hükümetin istifasını Cumhurbaşkanı Erhürman'a sundu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/kktcde-basbakan-ustel-hukumetin-istifasini-cumhurbaskani-erhurman-a-sundu/4165879"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/kktcde-yeni-donem-basliyor-basbakan-unal-ustel-istifa-etti-43421769"
+                }
+              ],
+              "time": "14:12"
+            },
             {
               "id": "du-politika-9",
               "text": "ABD yönetimi İsrail'e yaklaşık 7 milyar dolarlık silah satışı için Kongre'ye bildirimde bulundu",
@@ -723,46 +755,6 @@
                   "url": "https://www.aa.com.tr/tr/dunya/ingiltere-basbakani-burnham-2030lara-yarisi-secilmemislerden-olusan-parlamentoyla-girmek-istemiyor/4165455"
                 }
               ]
-            },
-            {
-              "id": "du-p-s2",
-              "text": "Lübnan ile Suriye arasındaki son kara sınır kapısı da açıldı",
-              "unverified": false,
-              "time": "21:04",
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-ile-suriye-arasindaki-son-kara-sinir-kapisi-da-acildi/4165320"
-                }
-              ]
-            },
-            {
-              "id": "du-p-v1",
-              "text": "Lübnan Cumhurbaşkanlığı, Hizbullah lideri Kasım'ın iddiasını yalanladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskanligi-hizbullah-lideri-kasimin-dis-baskiyla-hareket-edildigi-iddiasini-yalanladi/4165299"
-                }
-              ],
-              "time": "19:28"
-            },
-            {
-              "id": "du-politika-a12",
-              "text": "İsrail basını: Trump, Eisenkot ile açık cepheleri kapatma planı hazırlamak istiyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israil-basini-trump-eisenkot-ile-acik-cepheleri-kapatmak-icin-bir-plan-hazirlamak-istiyor/4164702"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/israil-basini-acikladi-trumpin-eisenkot-plani-acik-cepheleri-kapatma-hazirligi-43420212"
-                }
-              ],
-              "time": "19:14"
             }
           ]
         },
@@ -770,6 +762,26 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "du-spor-5",
+              "text": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli turnuvadan men cezası verdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi/4164614"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi-43420044"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-yasanan-siddet-olaylari-nedeniyle-uefa-dan-marsilya-ya-bir-turnuvadan-men-cezasi-2566344"
+                }
+              ],
+              "time": "15:55"
+            },
             {
               "id": "du-sp-p1",
               "text": "LaLiga'da Barcelona üst üste 8. galibiyetini aldı",
@@ -869,26 +881,6 @@
                 }
               ],
               "time": "19:23"
-            },
-            {
-              "id": "du-spor-5",
-              "text": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli turnuvadan men cezası verdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi/4164614"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi-43420044"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-yasanan-siddet-olaylari-nedeniyle-uefa-dan-marsilya-ya-bir-turnuvadan-men-cezasi-2566344"
-                }
-              ],
-              "time": "15:55"
             }
           ]
         },
@@ -896,6 +888,42 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "du-e-r2",
+              "text": "Alphabet, İrlanda dışındaki AB ülkelerinde 2025'te 362 milyon dolar vergi ödedi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/alphabet-irlanda-disindaki-ab-ulkelerinde-2025te-362-milyon-dolar-kurumlar-vergisi-odedi/4166095"
+                }
+              ],
+              "time": "16:32"
+            },
+            {
+              "id": "du-e-r1",
+              "text": "Bundesbank: Çin rekabeti Alman ihracatını önemli ölçüde yavaşlatıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075"
+                }
+              ],
+              "time": "16:15"
+            },
+            {
+              "id": "du-e-r3",
+              "text": "AB'de 'Made in Europe' ve otomotiv emisyon düzenlemeleri 2027'ye kaldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi/4165809"
+                }
+              ],
+              "time": "13:08"
+            },
             {
               "id": "du-e-p2",
               "text": "Rusya'nın altın maden rezervleri bu yıl 518,2 ton arttı",
@@ -967,30 +995,6 @@
                 }
               ],
               "time": "21:19"
-            },
-            {
-              "id": "du-ekonomi-3",
-              "text": "Moody's, Volkswagen'in kredi notu görünümünü negatife düşürdü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168"
-                }
-              ],
-              "time": "21:11"
-            },
-            {
-              "text": "Fransa'nın kamu borcu 3 trilyon 631 milyar avroyu aşarak rekor kırdı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/fransanin-kamu-borcu-3-trilyon-631-milyar-avroyu-asarak-rekor-kirdi/4164094"
-                }
-              ],
-              "time": "19:34",
-              "id": "du-ekonomi-4"
             }
           ]
         }

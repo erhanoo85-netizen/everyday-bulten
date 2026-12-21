@@ -11,11 +11,26 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Her kategoride en yeni haber üstte olsun (betik de saate göre sıralar). Her maddeye `time` yaz; saatsiz madde sona gider.
 - Dünya `gundem` yalnızca ölüm, saldırı, dava haberi olmasın: diplomasi, seçim, afet, bilim ve ülkeler arası gelişmeleri de ara.
 
+## Haber yaşı (betikle uygulanır)
+- Bülten yalnızca yeni haberi gösterir. Yayın saatine göre izin verilen en eski haber: son-dakika, gundem, politika, ekonomi 6 saat; spor 12 saat; bilim-teknoloji ve kultur-sanat 24 saat. Sabah yayınında (08:00) bu süreler iki katıdır (en çok 24 saat).
+- Bu süreden eski maddeyi seçme; her maddeye gerçek yayın saatini (`time`) yaz ki betik doğru ayıklasın.
+
 ## Tarama bütçesi (hizmet ücretsiz; kullanım israf edilmez)
 - Tek tur tara: her beslemeyi bir kez çek, bir betikle yalnızca başlık, saat ve linki yazdır. Ham HTML veya XML'i ekrana dökme.
 - Kategori ve bölge başına en yeni 15 başlığa bakman yeter. Yalnızca seçtiğin haberin sayfasını aç ve sayfadan ilk 1500 karakteri oku.
 - Önceki sürümde duran maddeleri yeniden araştırma; denetim betiği linklerini kontrol eder.
 - Web araması yapma; beslemeler ve kaynak sayfaları yeter.
+
+## Bilim-teknoloji ve kültür-sanat beslemeleri (her koşuda bir kez çek)
+- AA bilim-teknoloji: https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji
+- AA kültür: https://www.aa.com.tr/tr/rss/default?cat=kultur
+- Hürriyet teknoloji: https://www.hurriyet.com.tr/rss/teknoloji
+- Habertürk teknoloji ve kültür-sanat: https://www.haberturk.com/rss/teknoloji.xml · https://www.haberturk.com/rss/kultur-sanat.xml
+- Sözcü bilim-teknoloji: https://www.sozcu.com.tr/feeds-rss-category-bilim-teknoloji
+- Cumhuriyet: https://www.cumhuriyet.com.tr/rss/bilim-teknoloji · https://www.cumhuriyet.com.tr/rss/kultur-sanat
+- Dünya: https://www.france24.com/en/tech/rss · https://www.france24.com/en/culture/rss; AA ve Al Jazeera'dan yabancı bilim, teknoloji ve kültür haberleri de uygun.
+- Hedef: her bölgede mümkünse 3-6 madde; haber yoksa kategoriyi koyma. Ürün tanıtımı, reklam ve sponsorlu içerik haber değildir. Bilim haberinde "keşfedildi", "kanıtlandı" gibi iddiayı yalnızca kaynak (kurum, dergi, ajans) belirtilerek yaz; tek kaynaklı iddia yayınlanmaz.
+- Kültür-sanatta ölüm, hastalık, suç isnadı ve özel hayat haberi için yukarıdaki hassas haber kuralları aynen geçerlidir; ünlünün özel hayatı yayınlanmaz.
 
 ## Spor beslemeleri (her koşuda hepsini `curl -L` ile çek)
 - https://www.aa.com.tr/tr/rss/default?cat=spor
@@ -29,14 +44,14 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
    - Ajanslar: AA, DHA
    - Türkiye: Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet
    - Dünya: AA, Al Jazeera, France 24, Euronews
-2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi kategorilerinde doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 8 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
+2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi, bilim-teknoloji (başlık "Bilim ve teknoloji"; bilim, teknoloji, bilişim, uzay) ve kultur-sanat (başlık "Kültür ve sanat"; sinema, müzik, edebiyat, sergi, festival, ödül) kategorilerinde doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 12 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
 3. Her maddeyi kurallara göre doğrula ve yaz.
 4. `docs/aksam.json` biçimini örnek alarak `docs/<slot>.json` dosyasını yaz.
 5. `python dogrula.py --temizle docs/<slot>.json` çalıştır: kurala uymayan, okunamayan veya eski kaynaklı maddeleri siler. "Geçti" demeden yayınlama. `dogrula.py` dosyasını değiştirme, silinen maddeyi denetimi aşacak biçimde yeniden yazma; ancak eksik olan gerçek ikinci kaynağı ekleyebilirsin.
 6. Değişikliği ana dala gönder. Başaramazsan hiçbir şeyi zorlama, nedenini bildir.
 
 ## Kapsam (yayından önce kontrol et)
-- Önce depodaki mevcut docs/sabah.json, docs/ogle.json ve docs/aksam.json dosyalarını (olanları) oku. Son 24 saatin ölüm, büyük kaza, afet ve ülke çapında önemli haberleri önceki sürümde geçmiş olsa da yeni sürümde kalsın (yeniden doğrulayarak, varsa güncel bilgiyle).
+- Önce depodaki mevcut docs/sabah.json, docs/ogle.json ve docs/aksam.json dosyalarını (olanları) oku. Yalnızca yeni haber yayınlanır: önceki sürümden eski maddeyi taşıma; denetim betiği saati belli maddeyi pencere dışındaysa kendisi siler (aşağıdaki "Haber yaşı" bölümü). Önceki sürümü yalnızca tekrarı önlemek için oku.
 - Seçmeden önce kaynakların son dakika ve manşet sayfalarını tara; yalnızca RSS akışıyla yetinme.
 - Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi ve en az 6 madde hedefle.
 - Hedefe ulaşmak için doğrulama kuralları gevşetilmez. Ulaşamazsan eksik yayınla ve raporda nedenini yaz.
@@ -44,7 +59,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 ## Spor (her yayında ayrıca tara)
 - Spor neredeyse her gün vardır; spor bölümü boşsa yayınlamadan önce spor sayfalarını yeniden tara: aa.com.tr/tr/spor, dha.com.tr/spor, hurriyet.com.tr/sporarena, ntv.com.tr/sporskor, haberturk.com/spor, sozcu.com.tr/spor.
 - Dünya sporu için ayrıca tara: aa.com.tr/tr/spor, aljazeera.com/sports, france24.com/en/sport, tr.euronews.com (spor haberleri). Avrupa ligleri ve kupaları, NBA, tenis, Formula 1, büyük uluslararası turnuvalar. Dünya bölümünde spor boş bırakılmaz; boşsa yeniden tara.
-- Hedef: Türkiye'de en az 5, Dünya'da en az 4 spor maddesi (üst sınır yok). Son 24 saatte oynanan maçlar yeni sayılır. Futbol (Süper Lig, millî takımlar, Avrupa kupaları) yanında basketbol, voleybol ve millî sporcuların sonuçları.
+- Hedef: Türkiye'de en az 5, Dünya'da en az 4 spor maddesi (üst sınır yok). Son 12 saatte oynanan maçlar yeni sayılır. Futbol (Süper Lig, millî takımlar, Avrupa kupaları) yanında basketbol, voleybol ve millî sporcuların sonuçları.
 - Oynanmış maçın sonucu ve resmî fikstür/kura resmî veridir: AA veya DHA haberi tek başına yeterlidir.
 - Kulüp ya da federasyonun resmî açıklaması (KAP bildirimi dahil), AA/DHA aktarıyorsa yeterlidir.
 - Transfer söylentisi yayınlanabilir (yalnızca spor, bölge başına en fazla 2): cümle "Söylenti:" ile başlar ve kimin yazdığını söyler (ör. "Söylenti: Hürriyet'e göre X kulübü Y ile görüşüyor"). Sabit kaynaklardan birinin haberi yeter; kesinleşmiş gibi yazılmaz, rakam ancak kaynağa atfedilerek verilir.

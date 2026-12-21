@@ -13,12 +13,16 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 BOLGELER = ["turkiye", "dunya"]
-KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi"]
+KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
 EN_ESKI = timedelta(hours=72)
 SON_DAKIKA_SAAT = 6      # "son-dakika" yalnızca bu kadar saat içindeki haberi taşır
-KATEGORI_TAVANI = 8      # bölge başına kategori başına en fazla madde (en yeniler kalır)
+KATEGORI_TAVANI = 12     # bölge başına kategori başına en fazla madde (en yeniler kalır)
+# Yalnızca yeni haber: bu kadar saatten eski (saati belli) madde yayından düşer.
+# Sabah yayını (10:00'dan önce) gece boyunca birikeni de gösterebilsin diye pencereyi iki katına çıkarır (en çok 24 saat).
+PENCERE_SAAT = {"son-dakika": 6, "gundem": 6, "politika": 6, "ekonomi": 6, "spor": 12,
+                "bilim-teknoloji": 24, "kultur-sanat": 24}
 
 KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",
              "cumhuriyet.com.tr", "aljazeera.com", "france24.com", "euronews.com"]
@@ -147,7 +151,10 @@ def temizle(b, sorunlu):
             if eski:
                 sd["items"] = [m for m in sd["items"] if m not in eski]
                 bolumler.setdefault("gundem", {"id": "gundem", "title": "Gündem", "items": []})["items"] += eski
-        for s in bolumler.values():
+        for k, s in bolumler.items():
+            if yayin:  # eski haberi at
+                pencere = PENCERE_SAAT.get(k, 24) * (2 if yayin.hour < 10 else 1)
+                s["items"] = [m for m in s["items"] if (yas_dakika(m, yayin) or 0) <= min(pencere, 24) * 60]
             if yayin:  # en yeni üstte; saatsiz maddeler sonda, kendi sırasıyla
                 s["items"].sort(key=lambda m: (yas_dakika(m, yayin) is None, yas_dakika(m, yayin) or 0))
             s["items"] = s["items"][:KATEGORI_TAVANI]

@@ -54,6 +54,13 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Tek çalışma kesin gerçek gibi yazılmaz; "gösterdi" yerine "buldu/bildirdi". Sağlık tavsiyesi (şunu yiyin, ilacı bırakın) asla yazılmaz. Sağlık konulu maddeler ancak kurum veya hastane açıklaması ya da hakemli dergi atfıyla girer.
 - Kaynak izinli listede olmalı; liste dışı dergi bağlantısı denetimde silinir. Böyle makaleyi AA, Hürriyet gibi bir izinli kaynak da aktarıyorsa onu kaynak göster.
 
+## Günün köşesi (kategori id: `gunun-kosesi`, başlık "Günün köşesi")
+- Yalnızca **Türkiye** bölgesine, her yayında tam 3 madde (söz, rakam, kelime), bu sırayla. Gün boyu aynı üçü kalır; öğle ve akşam yayınlarında bugünkü maddeleri değiştirme (önceki sürümden bugünün üçlüsünü aynen taşı). `time` yazma. Her yeni gün yeni üçlü seç; son 30 günde kullanılanı tekrar etme.
+- **Günün sözü** — "Günün sözü: Söz metni. — Yazar" biçiminde. Yazar en az 70 yıl önce ölmüş olmalı (telif bitmiş). Türkçe özgün yazar (Yunus Emre, Mevlânâ, Namık Kemal vb.) tercih et; yabancı yazarda çeviriyi kendin yap, başkasının yayımlanmış çevirisini kullanma. Söz Vikisöz'de (wikiquote.org) kaynaklı/doğrulanmış bölümde geçmeli; "atfedilen" veya "tartışmalı" bölümdeki sözü alma. Kaynaklar: wikiquote.org + yazarın ölüm tarihi için wikipedia.org veya britannica.com (iki farklı alan adı). Siyasi, dinî tartışma yaratan veya yaşayan kişiye gönderme yapan söz seçme.
+- **Bugünün rakamı** — "Bugünün rakamı: ..." tek ilginç, doğrulanabilir veri (nüfus, mesafe, süre, oran). Yuvarlak ve "yaklaşık" ibareli yaz; kaynağın verdiği yılı belirt ("2023 verisine göre"). Kaynak: resmî kurum (tuik.gov.tr, nasa.gov, esa.int, worldbank.org, un.org) tek başına yeter. Güncel siyasi veya tartışmalı veri (seçim sonucu, kayıp sayısı vb.) seçme.
+- **Bugünün kelimesi** — "Bugünün kelimesi: kelime — kısa anlam." TDK'dan güzel ama az bilinen, yaşayan bir Türkçe kelime. Anlamı kendi kısa cümlenle yaz, TDK metnini kopyalama. Kaynak linki tam olarak `https://sozluk.gov.tr/kelime/<kelime>` biçiminde olmalı (kelime TDK'da bulunmazsa denetim siler). Argo ve çocuk/özel kişi örneği yok.
+- Üç maddenin tamamı Türkçe ve tek cümledir; sakin ve bilgilendirici olsun, espri ve yorum yok.
+
 ## Spor beslemeleri (her koşuda hepsini `curl -L` ile çek)
 - https://www.aa.com.tr/tr/rss/default?cat=spor
 - https://www.hurriyet.com.tr/rss/spor
@@ -66,7 +73,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
    - Ajanslar: AA, DHA
    - Türkiye: Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet
    - Dünya: AA, Al Jazeera, France 24, Euronews
-2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi, bilim-teknoloji (başlık "Bilim ve teknoloji"; bilim, teknoloji, bilişim, uzay) ve kultur-sanat (başlık "Kültür ve sanat"; sinema, müzik, edebiyat, sergi, festival, ödül) kategorilerinde (ayrıca her bölgeye "Tarihte bugün", aşağıdaki bölüme bak) doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 12 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
+2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi, bilim-teknoloji (başlık "Bilim ve teknoloji"; bilim, teknoloji, bilişim, uzay) ve kultur-sanat (başlık "Kültür ve sanat"; sinema, müzik, edebiyat, sergi, festival, ödül) kategorilerinde (ayrıca her bölgeye "Tarihte bugün" ve Türkiye'ye "Günün köşesi", aşağıdaki bölümlere bak) doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 12 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
 3. Her maddeyi kurallara göre doğrula ve yaz.
 4. `docs/aksam.json` biçimini örnek alarak `docs/<slot>.json` dosyasını yaz.
 5. `python dogrula.py --temizle docs/<slot>.json` çalıştır: kurala uymayan, okunamayan veya eski kaynaklı maddeleri siler. "Geçti" demeden yayınlama. `dogrula.py` dosyasını değiştirme, silinen maddeyi denetimi aşacak biçimde yeniden yazma; ancak eksik olan gerçek ikinci kaynağı ekleyebilirsin.

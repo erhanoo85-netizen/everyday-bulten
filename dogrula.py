@@ -7,13 +7,14 @@ Kullanım:
 import json
 import re
 import sys
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 BOLGELER = ["turkiye", "dunya"]
-KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat", "tarihte-bugun"]
+KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat", "tarihte-bugun", "gunun-kosesi"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
 EN_ESKI = timedelta(hours=72)
@@ -31,8 +32,14 @@ KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "habert
              # Tarihte bugün kaynakları (eski olay; sayfa tarihi aranmaz)
              "wikipedia.org", "britannica.com", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org",
              # Açık erişimli araştırma kaynakları (bilim-teknoloji; yayın tarihi kontrolü normal)
-             "plos.org", "elifesciences.org", "nih.gov", "nature.com"]
-TARIH_KAYNAKLARI = {"wikipedia.org", "britannica.com", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org"}
+             "plos.org", "elifesciences.org", "nih.gov", "nature.com",
+             # Günün köşesi: söz, rakam, kelime
+             "wikiquote.org", "worldbank.org", "tuik.gov.tr", "esa.int", "sozluk.gov.tr"]
+TARIH_KAYNAKLARI = {"wikipedia.org", "britannica.com", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org",
+                    "wikiquote.org", "worldbank.org", "tuik.gov.tr", "esa.int", "sozluk.gov.tr"}
+# Günün köşesinde resmî kurum tek başına yeter (TDK sözlüğü, TÜİK, NASA, ESA, Dünya Bankası, BM).
+TEK_YETER_KOSE = {"sozluk.gov.tr", "tuik.gov.tr", "nasa.gov", "esa.int", "worldbank.org", "un.org"}
+TAVAN = {"tarihte-bugun": 3, "gunun-kosesi": 3}
 TARIH_TAVANI = 3          # tarihte-bugun bölge başına en fazla bu kadar madde
 AJANSLAR = {"aa.com.tr", "dha.com.tr"}
 # Ölüm, suç isnadı ve sağlık: iki ayrı kaynak ya da cümlede açıklamayı yapan belli olmalı.
@@ -83,15 +90,34 @@ def kural_hatalari(m, kategori):
     else:
         if BELIRSIZ.search(metin):
             hata.append("kesinleşmemiş ifade (iddia, öne sürülen, söylenti)")
-        if len(alanlar) < 2 and not alanlar & AJANSLAR:
+        resmi = AJANSLAR | (TEK_YETER_KOSE if kategori == "gunun-kosesi" else set())
+        if len(alanlar) < 2 and not alanlar & resmi:
             hata.append("tek kaynak ajans değil; ikinci bir kaynak gerekli")
         if HASSAS.search(metin) and len(alanlar) < 2 and not ACIKLAYAN.search(metin):
             hata.append("hassas haber: iki kaynak ya da açıklamayı yapan gerekli")
     return hata
 
 
+def tdk_hatasi(url):
+    """TDK sözlük sayfası betikle açılır; kelime, TDK'nın kendi veri servisinden doğrulanır."""
+    kelime = urllib.parse.unquote(urlparse(url).path.rstrip("/").split("/")[-1])
+    if not kelime or "/kelime/" not in urlparse(url).path:
+        return "TDK bağlantısı https://sozluk.gov.tr/kelime/<kelime> biçiminde olmalı"
+    adres = "https://sozluk.gov.tr/gts?ara=" + urllib.parse.quote(kelime)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(adres, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as c:
+            veri = json.loads(c.read(500_000).decode("utf-8", "ignore"))
+    except Exception as e:
+        return f"TDK doğrulaması yapılamadı ({e})"
+    if not isinstance(veri, list) or not veri:
+        return f"TDK sözlüğünde '{kelime}' bulunamadı"
+    return None
+
+
 def sayfa_hatasi(url, simdi=None):
     """Kaynak sayfası açılıp okunamıyorsa ya da eskiyse nedenini döndürür."""
+    if alan(url) == "sozluk.gov.tr":
+        return tdk_hatasi(url)
     istek = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; bulten-denetim)",
                                                  "Accept-Language": "tr,en"})
     for deneme in (1, 2):
@@ -182,7 +208,7 @@ def temizle(b, sorunlu):
                 s["items"] = [m for m in s["items"] if (yas_dakika(m, yayin) or 0) <= min(pencere, 24) * 60]
             if yayin:  # en yeni üstte; saatsiz maddeler sonda, kendi sırasıyla
                 s["items"].sort(key=lambda m: (yas_dakika(m, yayin) is None, yas_dakika(m, yayin) or 0))
-            s["items"] = s["items"][:(TARIH_TAVANI if k == "tarihte-bugun" else KATEGORI_TAVANI)]
+            s["items"] = s["items"][:TAVAN.get(k, KATEGORI_TAVANI)]
         r["sections"] = [bolumler[k] for k in KATEGORILER if k in bolumler and bolumler[k]["items"]]
 
 

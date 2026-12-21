@@ -12,7 +12,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Dünya `gundem` yalnızca ölüm, saldırı, dava haberi olmasın: diplomasi, seçim, afet, bilim ve ülkeler arası gelişmeleri de ara.
 
 ## Haber yaşı (betikle uygulanır)
-- Bülten yalnızca yeni haberi gösterir. Yayın saatine göre izin verilen en eski haber: son-dakika, gundem, politika, ekonomi 6 saat; spor 12 saat; bilim-teknoloji ve kultur-sanat 24 saat. Sabah yayınında (08:00) bu süreler iki katıdır (en çok 24 saat).
+- Bülten yalnızca yeni haberi gösterir. Yayın saatine göre izin verilen en eski haber: son-dakika, gundem, politika, ekonomi 4 saat; spor 12 saat; bilim-teknoloji ve kultur-sanat 24 saat. Sabah yayınında (08:00) bu süreler iki katıdır (en çok 24 saat).
 - Bu süreden eski maddeyi seçme; her maddeye gerçek yayın saatini (`time`) yaz ki betik doğru ayıklasın.
 
 ## Tarama bütçesi (hizmet ücretsiz; kullanım israf edilmez)
@@ -53,7 +53,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 ## Kapsam (yayından önce kontrol et)
 - Önce depodaki mevcut docs/sabah.json, docs/ogle.json ve docs/aksam.json dosyalarını (olanları) oku. Yalnızca yeni haber yayınlanır: önceki sürümden eski maddeyi taşıma; denetim betiği saati belli maddeyi pencere dışındaysa kendisi siler (aşağıdaki "Haber yaşı" bölümü). Önceki sürümü yalnızca tekrarı önlemek için oku.
 - Seçmeden önce kaynakların son dakika ve manşet sayfalarını tara; yalnızca RSS akışıyla yetinme.
-- Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi ve en az 6 madde hedefle.
+- Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi hedefle. Gündem, politika, spor ve ekonomide her bölgede **kategori başına en az 6 madde** hedefle (haber ve doğrulama varsa); pencere dar olduğu için her beslemeyi eksiksiz tara ve en yeni başlıklardan seç. Bilim-teknoloji ve kültür-sanatta 3-6 madde.
 - Hedefe ulaşmak için doğrulama kuralları gevşetilmez. Ulaşamazsan eksik yayınla ve raporda nedenini yaz.
 
 ## Spor (her yayında ayrıca tara)

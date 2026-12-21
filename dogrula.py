@@ -21,7 +21,7 @@ SON_DAKIKA_SAAT = 6      # "son-dakika" yalnızca bu kadar saat içindeki haberi
 KATEGORI_TAVANI = 12     # bölge başına kategori başına en fazla madde (en yeniler kalır)
 # Yalnızca yeni haber: bu kadar saatten eski (saati belli) madde yayından düşer.
 # Sabah yayını (10:00'dan önce) gece boyunca birikeni de gösterebilsin diye pencereyi iki katına çıkarır (en çok 24 saat).
-PENCERE_SAAT = {"son-dakika": 6, "gundem": 6, "politika": 6, "ekonomi": 6, "spor": 12,
+PENCERE_SAAT = {"son-dakika": 4, "gundem": 4, "politika": 4, "ekonomi": 4, "spor": 12,
                 "bilim-teknoloji": 24, "kultur-sanat": 24}
 
 KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",

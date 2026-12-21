@@ -25,7 +25,9 @@ PENCERE_SAAT = {"son-dakika": 4, "gundem": 4, "politika": 4, "ekonomi": 4, "spor
                 "bilim-teknoloji": 24, "kultur-sanat": 24}
 
 KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",
-             "cumhuriyet.com.tr", "aljazeera.com", "france24.com", "euronews.com"]
+             "cumhuriyet.com.tr", "aljazeera.com", "france24.com", "euronews.com",
+             # Yabancı basın (Dünya bölümü; haber kendi cümlemizle Türkçe özetlenir)
+             "bbc.com", "bbc.co.uk", "dw.com", "theguardian.com", "npr.org"]
 AJANSLAR = {"aa.com.tr", "dha.com.tr"}
 # Ölüm, suç isnadı ve sağlık: iki ayrı kaynak ya da cümlede açıklamayı yapan belli olmalı.
 HASSAS = re.compile(r"(\böldü\b|hayatını kaybet|yaşamını yitir|vefat|intihar|gözaltı|tutuklan|tutuklu|soruşturma|"

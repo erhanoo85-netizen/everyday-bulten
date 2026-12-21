@@ -32,6 +32,14 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Hedef: her bölgede mümkünse 3-6 madde; haber yoksa kategoriyi koyma. Ürün tanıtımı, reklam ve sponsorlu içerik haber değildir. Bilim haberinde "keşfedildi", "kanıtlandı" gibi iddiayı yalnızca kaynak (kurum, dergi, ajans) belirtilerek yaz; tek kaynaklı iddia yayınlanmaz.
 - Kültür-sanatta ölüm, hastalık, suç isnadı ve özel hayat haberi için yukarıdaki hassas haber kuralları aynen geçerlidir; ünlünün özel hayatı yayınlanmaz.
 
+## Ajans ve yabancı basın beslemeleri (her koşuda bir kez çek; son-dakika ve gündemin ana kaynağı)
+- AA (Türkiye ve Dünya son dakika/gündem için ilk bakılacak): https://www.aa.com.tr/tr/rss/default?cat=guncel · https://www.aa.com.tr/tr/rss/default?cat=gundem · https://www.aa.com.tr/tr/rss/default?cat=dunya · https://www.aa.com.tr/tr/rss/default?cat=politika · https://www.aa.com.tr/tr/rss/default?cat=ekonomi
+- DHA'nın RSS'i yok; sayfasından başlık, saat ve link al: https://www.dha.com.tr/gundem (ve /ekonomi, /spor, /dunya benzeri bölümler; açılmayanı atla).
+- Yabancı basın (yalnızca Dünya bölümü, İngilizce akış): https://feeds.bbci.co.uk/news/world/rss.xml · https://rss.dw.com/xml/rss-en-world · https://www.theguardian.com/world/rss · https://feeds.npr.org/1004/rss.xml · ayrıca Al Jazeera https://www.aljazeera.com/xml/rss/all.xml, France 24 https://www.france24.com/en/rss, Euronews https://www.euronews.com/rss?level=theme&name=news
+- Yabancı haberi çevirirken metni kopyalama ve satır satır çevirme: olayı kendi kısa Türkçe cümlenle yaz (kural: tek cümle, ~80 karakter). Kaynak adı basının kendi adıdır (ör. "BBC", "DW", "The Guardian", "NPR"); link haberin kendi sayfasına gider. Sayfası okunamayan (ücretli duvar vb.) haber kaynak gösterilmez; New York Times ve Reuters kullanılmaz.
+- İki kaynak kuralı: aynı olayı iki bağımsız yayın (örn. AA + BBC) veriyorsa doğrulanmıştır. Başka bir ajansın haberini aynen alan yayın bağımsız sayılmaz. Hassas haber kuralları yabancı basında da aynen geçerlidir.
+- Türkiye son dakika için AA `guncel` ve DHA gündem sayfalarını önce tara: oradaki yeni, doğrulanan haberleri son-dakikaya al (ajans haberi tek başına yeter).
+
 ## Spor beslemeleri (her koşuda hepsini `curl -L` ile çek)
 - https://www.aa.com.tr/tr/rss/default?cat=spor
 - https://www.hurriyet.com.tr/rss/spor

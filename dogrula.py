@@ -42,10 +42,25 @@ def alan(url):
     return next((k for k in KAYNAKLAR if ad == k or ad.endswith("." + k)), None)
 
 
+INGILIZCE = re.compile(r"\b(the|and|of|to|in|is|are|was|were|has|have|for|with|that|on|at|by|from|says|after|over|as|its|his|her|their|will|says)\b", re.I)
+
+
+def ingilizce_mi(metin):
+    """Madde Türkçe olmalı; İngilizce görünen metin yayınlanmaz."""
+    kelimeler = re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü']+", metin)
+    if len(kelimeler) < 4:
+        return False
+    ing = len(INGILIZCE.findall(metin))
+    turkce_harf = bool(re.search(r"[çğıöşüÇĞİÖŞÜ]", metin))
+    return ing >= 3 or (ing >= 2 and not turkce_harf)
+
+
 def kural_hatalari(m, kategori):
     """Ağ gerektirmeyen içerik kuralları."""
     hata = []
     metin = m.get("text", "")
+    if ingilizce_mi(metin):
+        hata.append("metin Türkçe değil (İngilizce görünüyor)")
     alanlar = set()
     for k in m.get("sources", []):
         a = alan(k.get("url", ""))

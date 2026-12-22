@@ -4,8 +4,8 @@
     "id": "2026-12-22-aksam",
     "date": "2026-12-22",
     "slot": "aksam",
-    "generatedAt": "2026-12-22T20:15:00+03:00",
-    "publishedAt": "2026-12-22T20:15:00+03:00"
+    "generatedAt": "2026-12-22T22:32:00+03:00",
+    "publishedAt": "2026-12-22T22:32:00+03:00"
   },
   "regions": [
     {
@@ -41,13 +41,13 @@
               "time": "18:24"
             },
             {
-              "id": "tu-son-61",
-              "text": "Asgari Ücret Tespit Komisyonu üçüncü toplantısına başladı",
+              "id": "a-tu-sd1",
+              "text": "Asgari ücret 2027 için net 36 bin 521 lira olarak belirlendi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-basladi/4167454"
+                  "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
                 }
               ],
               "time": "16:51"
@@ -71,6 +71,30 @@
           "title": "Gündem",
           "items": [
             {
+              "id": "a-tu-g1",
+              "text": "Kars'ta Sarıkamış şehitleri için sıfırın altında 13 derecede temsili nöbet tutuldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/karsta-sarikamis-sehitleri-icin-sifirin-altinda-13-derecede-temsili-nobet-tutuldu/4167691"
+                }
+              ],
+              "time": "20:33"
+            },
+            {
+              "id": "a-tu-g2",
+              "text": "Bakan Çiftçi, Van'daki depremlerin ardından yürütülen çalışmaları anlattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4167628"
+                }
+              ],
+              "time": "19:31"
+            },
+            {
               "id": "e-tu-g1",
               "text": "İmamoğlu davasında savcılık mütalaasında kamu zararları aktarıldı",
               "unverified": false,
@@ -81,6 +105,18 @@
                 }
               ],
               "time": "18:55"
+            },
+            {
+              "id": "a-tu-g3",
+              "text": "Antalya'da 9 Esenlik Merkezi hizmete girdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/antalyada-9-esenlik-merkezi-faaliyete-gecti/4167540"
+                }
+              ],
+              "time": "18:06"
             },
             {
               "id": "e-tu-g2",
@@ -129,6 +165,18 @@
           "title": "Politika",
           "items": [
             {
+              "id": "a-tu-p1",
+              "text": "Bakan Çiftçi, Şanlıurfa'da \"Terörsüz Türkiye\" toplantısında kaymakamlarla buluşacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-sanliurfada-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek/4167764"
+                }
+              ],
+              "time": "21:52"
+            },
+            {
               "id": "e-tu-p1",
               "text": "Türkiye ile Türkmenistan arasında göç alanında işbirliği mutabakatı imzalandı",
               "unverified": false,
@@ -163,6 +211,30 @@
                 }
               ],
               "time": "17:11"
+            },
+            {
+              "id": "a-tu-p2",
+              "text": "İletişim Başkanı Duran, dijital çağda demokrasinin güvenliğini değerlendirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-zihni-disaridan-sekillendirilen-bir-toplumun-sandigi-da-iradesi-de-bagimsiz-ve-ozgur-sayilmaz/4167360"
+                }
+              ],
+              "time": "15:42"
+            },
+            {
+              "id": "a-tu-p3",
+              "text": "TBMM Başkanı Kurtulmuş: Yeni, sivil ve katılımcı bir anayasa için kolları sıvamalıyız",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-yeni-sivil-demokrat-katilimci-bir-anayasayi-yapmak-icin-kollari-sivamak-zorundayiz/4167273"
+                }
+              ],
+              "time": "14:59"
             }
           ]
         },
@@ -171,20 +243,48 @@
           "title": "Spor",
           "items": [
             {
-              "id": "e-tu-s1",
+              "id": "a-tu-s1",
+              "text": "Fenerbahçe Tarfin, EuroLeague'de deplasmanda Beşiktaş Fuzul'ü 90-71 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/besiktas-fuzul-71-fenerbahce-tarfin-90-mac-sonucu-euroleague-3937062"
+                }
+              ],
+              "time": "22:15"
+            },
+            {
+              "id": "a-tu-s2",
+              "text": "Türkiye Yağlı Güreş Ligi 2026 sezonu ödül töreni yapıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/turkiye-yagli-gures-ligi-2026-sezonu-odul-toreni-gerceklestirildi/4167710"
+                }
+              ],
+              "time": "20:55"
+            },
+            {
+              "id": "a-tu-s3",
               "text": "Süper Lig'den 6 kulüp PFDK'ya sevk edildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/super-ligden-6-kulup-pfdkya-sevk-edildi-43423333"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/super-ligden-6-kulup-pfdkye-sevk-edildi/4167680"
                 },
                 {
                   "title": "Habertürk",
                   "url": "https://www.haberturk.com/spor/super-lig-den-6-kulup-pfdk-ya-sevk-edildi-3937023"
                 }
               ],
-              "time": "18:37"
+              "time": "20:26"
             },
             {
               "id": "tu-spo-60",
@@ -277,62 +377,6 @@
                 }
               ],
               "time": "11:15"
-            },
-            {
-              "id": "tu-spo-11",
-              "text": "Mustafa Kamil Abitoğlu, MHK'deki görevinden istifa etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/mustafa-kamil-abitoglu-mhkdeki-gorevinden-istifa-etti/4166857"
-                }
-              ],
-              "time": "10:47"
-            },
-            {
-              "id": "tu-spo-8",
-              "text": "Sivasspor, Türkiye Kupası'nda Samsunspor'u konuk edecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/sivasspor-kupada-samsunsporu-konuk-edecek-/4166787"
-                }
-              ],
-              "time": "10:15"
-            },
-            {
-              "id": "tu-spo-7",
-              "text": "Fenerbahçe, Ziraat Türkiye Kupası'nda Erzincanspor'u konuk edecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-turkiye-kupasinda-erzincansporu-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43422472"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/fenerbahce-erzincan-futbol-yatirimlari-maci-canli-anlatim-fb-erzincan-maci-ne-zaman-saat-kacta-ve-3936838"
-                }
-              ],
-              "time": "10:02"
-            },
-            {
-              "id": "tu-spo-12",
-              "text": "EuroLeague'de Beşiktaş ile Fenerbahçe Türk derbisinde karşılaşacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-besiktas-fenerbahce-macinin-heyecani-canli-yayin-ile-mislide-43422414"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/euroleague-de-turk-derbisi-besiktas-fuzul-fenerbahce-tarfin-3936839"
-                }
-              ],
-              "time": "09:33"
             }
           ]
         },
@@ -340,6 +384,30 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "a-tu-e1",
+              "text": "Ticaret Bakanı Bolat: Fahiş fiyat artışına yeltenenlere fırsat verilmeyecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecektir/4167793"
+                }
+              ],
+              "time": "22:20"
+            },
+            {
+              "id": "a-tu-e2",
+              "text": "Türkiye ile Suudi Arabistan savunma sanayisinde ortak üretim imkanlarını ele aldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-imkanlarini-ele-aldi/4167677"
+                }
+              ],
+              "time": "20:24"
+            },
             {
               "id": "e-tu-e1",
               "text": "Borsa günü düşüşle tamamladı",
@@ -363,6 +431,18 @@
                 }
               ],
               "time": "16:19"
+            },
+            {
+              "id": "a-tu-e3",
+              "text": "TİM Başkanı Gültepe, Avrupa Parlamentosu'nun \"Made in EU\" kararını değerlendirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351"
+                }
+              ],
+              "time": "15:37"
             }
           ]
         },
@@ -370,6 +450,18 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "a-tu-b1",
+              "text": "Güvenlik güçlerine 2 KIZILELMA daha teslim edildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/guvenlik-guclerine-2-kizilelma-daha-teslim-edildi/4167776"
+                }
+              ],
+              "time": "22:05"
+            },
             {
               "id": "tu-bil-20",
               "text": "GÖKSUR gece dikey atış testini başarıyla tamamladı",
@@ -400,6 +492,30 @@
           "id": "kultur-sanat",
           "title": "Kültür ve sanat",
           "items": [
+            {
+              "id": "a-tu-k1",
+              "text": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
+                }
+              ],
+              "time": "21:20"
+            },
+            {
+              "id": "a-tu-k2",
+              "text": "Fotoğraf sanatçısı Süleyman Gündüz'ün eserleri Sakarya'da sanatseverlerle buluştu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/fotograf-sanatcisi-suleyman-gunduzun-eserleri-sakaryada-sanatseverlerle-bulustu/4167706"
+                }
+              ],
+              "time": "20:51"
+            },
             {
               "id": "e-tu-k1",
               "text": "Bakan Ersoy: Antalya'nın turizm hareketliliğini yıla yaymayı hedefliyoruz",
@@ -437,6 +553,70 @@
               "time": "09:46"
             }
           ]
+        },
+        {
+          "id": "tarihte-bugun",
+          "title": "Tarihte bugün",
+          "items": [
+            {
+              "id": "a-tu-t1",
+              "text": "1914: Sarıkamış Harekâtı başladı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Vikipedi",
+                  "url": "https://en.wikipedia.org/wiki/December_22"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/karsta-sarikamis-sehitleri-icin-sifirin-altinda-13-derecede-temsili-nobet-tutuldu/4167691"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gunun-kosesi",
+          "title": "Günün köşesi",
+          "items": [
+            {
+              "id": "a-tu-ko1",
+              "text": "Günün sözü: İnsan her gün bir şarkı dinlemeli, bir şiir okumalı, güzel bir resim görmeli. — Goethe",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Vikisöz",
+                  "url": "https://en.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe"
+                },
+                {
+                  "title": "Vikipedi",
+                  "url": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+                }
+              ]
+            },
+            {
+              "id": "a-tu-ko2",
+              "text": "Bugünün rakamı: 2024 verisine göre dünyada doğuşta yaşam beklentisi yaklaşık 73 yıl.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Dünya Bankası",
+                  "url": "https://api.worldbank.org/v2/country/WLD/indicator/SP.DYN.LE00.IN?format=json&per_page=10"
+                }
+              ]
+            },
+            {
+              "id": "a-tu-ko3",
+              "text": "Bugünün kelimesi: gönenç — bolluk ve rahatlık içinde iyi yaşama, refah.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "TDK",
+                  "url": "https://sozluk.gov.tr/kelime/gönenç"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -448,6 +628,30 @@
           "id": "son-dakika",
           "title": "Son dakika",
           "items": [
+            {
+              "id": "a-du-sd1",
+              "text": "ABD, Orta Doğu'daki vatandaşlarına güvenlik ve seyahat uyarısı yayımladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-/4167756"
+                }
+              ],
+              "time": "21:37"
+            },
+            {
+              "id": "a-du-sd2",
+              "text": "BM: Hürmüz Boğazı mekanizmasına ilişkin görüşmelerde açık ilerleme kaydedildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi/4167744"
+                }
+              ],
+              "time": "21:25"
+            },
             {
               "id": "e-du-sd1",
               "text": "Netanyahu: İran'a saldırı önerisi Eisenkot tarafından reddedildi",
@@ -495,6 +699,46 @@
           "title": "Gündem",
           "items": [
             {
+              "id": "a-du-g1",
+              "text": "ABD Kızılhaçı, tarihî merkez binasının Trump'a bağlı vakfa satışına itiraz etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
+                }
+              ],
+              "time": "21:34"
+            },
+            {
+              "id": "a-du-g2",
+              "text": "İsrail, UNRWA'nın Doğu Kudüs'te el konulan genel merkezini askeri tesise dönüştürüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-unrwanin-dogu-kuduste-el-konulan-genel-merkezini-askeri-tesise-donusturuyor/4167747"
+                }
+              ],
+              "time": "21:30"
+            },
+            {
+              "id": "a-du-g3",
+              "text": "İsrail, Suriye'nin Dera ili kırsalında askeri tahkimat yapıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-suriyenin-dera-ili-kirsalinda-askeri-tahkimat-yapiyor/4167746"
+                }
+              ],
+              "time": "21:27"
+            },
+            {
               "id": "e-du-g1",
               "text": "ABD Federal Ticaret Komisyonu, çocuk güvenliği gerekçesiyle Roblox'a dava açtı",
               "unverified": false,
@@ -517,6 +761,18 @@
                 }
               ],
               "time": "16:34"
+            },
+            {
+              "id": "a-du-g4",
+              "text": "Kanada, halka 72 saatlik temel ihtiyaçlar için nakit bulundurma çağrısı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi/4167348"
+                }
+              ],
+              "time": "15:35"
             }
           ]
         },
@@ -535,6 +791,46 @@
                 }
               ],
               "time": "18:14"
+            },
+            {
+              "id": "a-du-p2",
+              "text": "Putin: AEB, çok kutuplu dünyanın merkezlerinden biri haline geldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/putin-aebnin-cok-kutuplu-dunyanin-merkezlerinden-biri-haline-geldigini-soyledi/4167374"
+                }
+              ],
+              "time": "15:52"
+            },
+            {
+              "id": "a-du-p3",
+              "text": "AB, ABD'nin ihracat kısıtlamaları nedeniyle Washington ile uzlaşma arıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-ihracat-kisitlamalarindan-rahatsiz-olan-ab-washington-ile-uzlasma-arayisinda/4167340"
+                }
+              ],
+              "time": "15:30"
+            },
+            {
+              "id": "a-du-p1",
+              "text": "Fransa Cumhurbaşkanı Macron, Beyrut'ta Lübnanlı mevkidaşı Avn ile bir araya geldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon"
+                }
+              ],
+              "time": "15:29"
             }
           ]
         },
@@ -542,6 +838,22 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "a-du-s1",
+              "text": "Maradona'nın ölümüyle ilgili davada sağlık ekibinden 6 kişiye hapis cezası verildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753"
+                },
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+                }
+              ],
+              "time": "21:36"
+            },
             {
               "id": "du-spo-51",
               "text": "Manchester City'nin mali kuralları ihlaliyle ilgili karar ocakta açıklanacak",
@@ -589,6 +901,18 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "a-du-e1",
+              "text": "S&P Global, Nvidia'nın kredi notunu düşürdü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724"
+                }
+              ],
+              "time": "21:16"
+            },
+            {
               "id": "e-du-e1",
               "text": "Gazprom, 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
               "unverified": false,
@@ -599,6 +923,18 @@
                 }
               ],
               "time": "19:49"
+            },
+            {
+              "id": "a-du-e2",
+              "text": "AB'nin Rusya'dan LNG ithalatı kasımda yüzde 84 arttı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abnin-rusyadan-lng-ithalati-kasimda-yuzde-84-artti/4167356"
+                }
+              ],
+              "time": "15:41"
             }
           ]
         },
@@ -629,6 +965,18 @@
                 }
               ],
               "time": "17:07"
+            },
+            {
+              "id": "a-du-b1",
+              "text": "Palantir ortağı Lonsdale: Yapay zeka ABD'nin ileri imalatta Çin'e yetişmesine yardım edecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/palantir-ortagi-lonsdalee-gore-yapay-zeka-abdnin-ileri-imalatta-cine-yetismesine-yardim-edecek/4167448"
+                }
+              ],
+              "time": "16:47"
             },
             {
               "id": "du-bil-60",
@@ -687,6 +1035,42 @@
                 }
               ],
               "time": "16:48"
+            }
+          ]
+        },
+        {
+          "id": "tarihte-bugun",
+          "title": "Tarihte bugün",
+          "items": [
+            {
+              "id": "a-du-t1",
+              "text": "1894: Fransa'da Yüzbaşı Dreyfus haksız yere vatana ihanetten mahkûm edildi.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Vikipedi",
+                  "url": "https://en.wikipedia.org/wiki/December_22"
+                },
+                {
+                  "title": "History",
+                  "url": "https://www.history.com/this-day-in-history/december-22/dreyfus-affair-begins-in-france"
+                }
+              ]
+            },
+            {
+              "id": "a-du-t2",
+              "text": "1864: General Sherman, Savannah'ın ele geçirilişini Lincoln'e Noel hediyesi olarak bildirdi.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Vikipedi",
+                  "url": "https://en.wikipedia.org/wiki/December_22"
+                },
+                {
+                  "title": "History",
+                  "url": "https://www.history.com/this-day-in-history/december-22/sherman-presents-lincoln-with-a-christmas-gift"
+                }
+              ]
             }
           ]
         }

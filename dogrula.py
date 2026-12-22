@@ -30,15 +30,15 @@ KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "habert
              # Yabancı basın (Dünya bölümü; haber kendi cümlemizle Türkçe özetlenir)
              "bbc.com", "bbc.co.uk", "dw.com", "theguardian.com", "npr.org",
              # Tarihte bugün kaynakları (eski olay; sayfa tarihi aranmaz)
-             "wikipedia.org", "britannica.com", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org",
+             "wikipedia.org", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org",
              # Açık erişimli araştırma kaynakları (bilim-teknoloji; yayın tarihi kontrolü normal)
              "plos.org", "elifesciences.org", "nih.gov", "nature.com",
              # Günün köşesi: söz, rakam, kelime
-             "wikiquote.org", "worldbank.org", "tuik.gov.tr", "esa.int", "sozluk.gov.tr"]
-TARIH_KAYNAKLARI = {"wikipedia.org", "britannica.com", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org",
-                    "wikiquote.org", "worldbank.org", "tuik.gov.tr", "esa.int", "sozluk.gov.tr"}
-# Günün köşesinde resmî kurum tek başına yeter (TDK sözlüğü, TÜİK, NASA, ESA, Dünya Bankası, BM).
-TEK_YETER_KOSE = {"sozluk.gov.tr", "tuik.gov.tr", "nasa.gov", "esa.int", "worldbank.org", "un.org"}
+             "wikiquote.org", "tuik.gov.tr", "esa.int", "sozluk.gov.tr"]
+TARIH_KAYNAKLARI = {"wikipedia.org", "history.com", "nasa.gov", "tbmm.gov.tr", "un.org",
+                    "wikiquote.org", "tuik.gov.tr", "esa.int", "sozluk.gov.tr"}
+# Günün köşesinde resmî kurum tek başına yeter (TDK sözlüğü, TÜİK, NASA, ESA, BM).
+TEK_YETER_KOSE = {"sozluk.gov.tr", "tuik.gov.tr", "nasa.gov", "esa.int", "un.org"}
 TAVAN = {"tarihte-bugun": 3, "gunun-kosesi": 3}
 TARIH_TAVANI = 3          # tarihte-bugun bölge başına en fazla bu kadar madde
 AJANSLAR = {"aa.com.tr", "dha.com.tr"}

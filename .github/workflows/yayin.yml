@@ -18,7 +18,7 @@ jobs:
       name: github-pages
       url: ${{ steps.yayinla.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Denetle
         run: |
           for f in docs/sabah.json docs/ogle.json docs/aksam.json; do
@@ -29,8 +29,8 @@ jobs:
               curl -fsS "https://erhanoo85-netizen.github.io/everyday-bulten/$(basename "$f")" -o "$f"
             fi
           done
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - id: yayinla
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

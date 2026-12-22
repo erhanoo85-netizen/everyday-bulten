@@ -12,11 +12,8 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  yayin:
+  denetle:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.yayinla.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - name: Denetle
@@ -32,5 +29,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
+  yayin:
+    needs: denetle
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayinla.outputs.page_url || steps.yayinla2.outputs.page_url }}
+    steps:
+      # GitHub bazen paketi hemen bulamıyor; bir kez bekleyip yeniden dener.
       - id: yayinla
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.yayinla.outcome == 'failure'
+        run: sleep 45
+      - id: yayinla2
+        if: steps.yayinla.outcome == 'failure'
         uses: actions/deploy-pages@v5

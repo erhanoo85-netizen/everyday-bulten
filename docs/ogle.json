@@ -4,8 +4,8 @@
     "id": "2026-12-22-ogle",
     "date": "2026-12-22",
     "slot": "ogle",
-    "generatedAt": "2026-12-22T14:10:00+03:00",
-    "publishedAt": "2026-12-22T14:10:00+03:00"
+    "generatedAt": "2026-12-22T17:10:00+03:00",
+    "publishedAt": "2026-12-22T17:10:00+03:00"
   },
   "regions": [
     {
@@ -17,44 +17,28 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "tu-son-50",
-              "text": "Konya'da kısmen çöken bina enkazından bir çocuk kurtarıldı",
+              "id": "tu-son-61",
+              "text": "Asgari Ücret Tespit Komisyonu üçüncü toplantısına başladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-bina-enkazindan-kurtarilan-cocuk-gorevlilerce-teselli-edildi-/4167001"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-basladi/4167454"
                 }
               ],
-              "time": "11:52"
+              "time": "16:51"
             },
             {
-              "id": "tu-son-2",
-              "text": "Mustafa Kamil Abitoğlu, MHK'deki görevinden istifa etti",
+              "id": "tu-son-60",
+              "text": "İçişleri: İstanbul'da DHKP/C operasyonlarında 16 şüpheli gözaltına alındı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/mustafa-kamil-abitoglu-mhkdeki-gorevinden-istifa-etti/4166857"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/yasa-disi-bahis-ve-hakemler-dosyasi-sorusturmada-gozaltina-alinan-mustafa-kamil-abitoglu-mhk-den-istifa-etti-3936827"
+                  "url": "https://www.aa.com.tr/tr/gundem/istanbulda-teror-orgutu-dhkp-cye-yonelik-operasyonlarda-16-supheli-gozaltina-alindi/4167449"
                 }
               ],
-              "time": "10:47"
-            },
-            {
-              "id": "tu-son-1",
-              "text": "Beşiktaş'ta bir üst geçidin merdiveni çöktü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/besiktasta-ust-gecidin-merdiveni-coktu/4166819"
-                }
-              ],
-              "time": "10:33"
+              "time": "16:48"
             }
           ]
         },
@@ -62,6 +46,18 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "tu-gun-60",
+              "text": "1. dönem 2. ortak yazılı sınavların tarihleri açıklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/ulke-genelinde-yapilacak-1-donem-2-ortak-yazili-sinav-tarihleri-aciklandi/4167429"
+                }
+              ],
+              "time": "16:33"
+            },
             {
               "id": "tu-gun-50",
               "text": "MSB, Sarıkamış şehitlerini andı",
@@ -97,102 +93,6 @@
                 }
               ],
               "time": "13:14"
-            },
-            {
-              "id": "tu-gun-53",
-              "text": "Kayak merkezlerinde en yüksek kar kalınlığı Palandöken'de 165 santim",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-165-santimetreyle-palandokende-olculdu/4167046"
-                }
-              ],
-              "time": "12:17"
-            },
-            {
-              "id": "tu-gun-54",
-              "text": "MEB'in Maarif Modeli çalışma kitapları EBA'da yayımlandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-yayimlandi/4166985"
-                }
-              ],
-              "time": "11:43"
-            },
-            {
-              "id": "tu-gun-56",
-              "text": "Meteoroloji'ye göre bu kış sıcaklıklar mevsim normallerinin üzerinde seyredecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/turkiyede-bu-kis-sicakliklarin-mevsim-normallerinin-uzerinde-seyretmesi-bekleniyor/4166895"
-                }
-              ],
-              "time": "11:04"
-            },
-            {
-              "id": "tu-gun-3",
-              "text": "Ankara'da 2 kardeşi yaralayan pitbullun sahiplerine hapis cezası verildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi/4166881"
-                }
-              ],
-              "time": "10:57"
-            },
-            {
-              "id": "tu-gun-55",
-              "text": "Sezonun ilk Turistik Doğu Ekspresi seferi Erzincan'a ulaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877"
-                }
-              ],
-              "time": "10:55"
-            },
-            {
-              "id": "tu-gun-6",
-              "text": "Uzmanından viral enfeksiyon geçiren çocuklarda ateş takibi uyarısı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/uzmanindan-viral-enfeksiyon-geciren-cocuklarda-ates-takibi-uyarisi/4166839"
-                }
-              ],
-              "time": "10:38"
-            },
-            {
-              "id": "tu-gun-5",
-              "text": "Kahramanmaraş'taki okul saldırısı davasında saldırganın yazışmalarının çevirisi dosyaya girdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/kahramanmarastaki-okul-saldirganinin-discord-yazismalarinin-turkce-cevirisi-dava-dosyasina-girdi/4166800"
-                }
-              ],
-              "time": "10:22"
-            },
-            {
-              "id": "tu-gun-4",
-              "text": "Doğu Anadolu'da soğuk hava buzlanma ve kırağıya yol açtı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-soguk-hava-buzlanma-ve-kiragiya-neden-oldu/4166780"
-                }
-              ],
-              "time": "10:10"
             }
           ]
         },
@@ -201,28 +101,16 @@
           "title": "Politika",
           "items": [
             {
-              "id": "tu-pol-50",
-              "text": "Dışişleri, Husilerin Suudi Arabistan ve Yemen'deki saldırılarını kınadı",
+              "id": "tu-pol-60",
+              "text": "TBMM Başkanı Kurtulmuş: Yeni, sivil ve katılımcı bir anayasa için çalışmalıyız",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistan-ve-yemendeki-saldirilarini-en-guclu-sekilde-kinadi/4167102"
+                  "url": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-yeni-sivil-demokrat-katilimci-bir-anayasayi-yapmak-icin-kollari-sivamak-zorundayiz/4167273"
                 }
               ],
-              "time": "13:03"
-            },
-            {
-              "id": "tu-pol-51",
-              "text": "Bakan Tekin: UNESCO, UNICEF, OECD ve PISA ile çok sayıda ortak projemiz var",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/bakan-tekin-unescoyla-unicefle-oecdyle-ve-pisayla-cok-sayida-projede-birlikte-calisiyoruz/4167052"
-                }
-              ],
-              "time": "12:24"
+              "time": "14:59"
             }
           ]
         },
@@ -230,6 +118,38 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "tu-spo-60",
+              "text": "TFF Başkanı Hacıosmanoğlu: Görev süremizin sonuna kadar devam edeceğiz",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/tff-baskani-haciosmanoglu-gorev-suresini-tamamlayacaklarini-duyurdu/4167400"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/tff-baskani-ibrahim-haciosmanoglu-19-haziran-da-kim-aday-olmak-istiyorsa-olur-3936969"
+                }
+              ],
+              "time": "16:15"
+            },
+            {
+              "id": "tu-spo-61",
+              "text": "Fenerbahçe Medicana, Sultanlar Ligi'nde Aras Kargo'yu 3-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/aras-kargo-0-fenerbahce-medicana-3-mac-sonucu-3936985"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-sultanlar-liginde-13te-13-yapti-43423117"
+                }
+              ],
+              "time": "15:50"
+            },
             {
               "id": "tu-spo-50",
               "text": "Esenler Erokspor, FIBA Avrupa Kupası'nda yarın Sporting'e konuk olacak",
@@ -357,30 +277,6 @@
                 }
               ],
               "time": "09:19"
-            },
-            {
-              "id": "tu-spo-10",
-              "text": "Galatasaray, Türkiye Kupası'nda yarın Muşspor'u ağırlayacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-turkiye-kupasinda-yarin-mussporu-agirlayacak/4166724"
-                }
-              ],
-              "time": "09:14"
-            },
-            {
-              "id": "tu-spo-13",
-              "text": "Söylenti: Hürriyet'e göre Beşiktaş, Liverpool'dan Federico Chiesa için girişim yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/besiktasta-rota-chiesa-43422264"
-                }
-              ],
-              "time": "07:00"
             }
           ]
         },
@@ -389,136 +285,40 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "tu-eko-51",
-              "text": "Elektrik kurulu gücünde rüzgar ve güneşin payı yüzde 35'i aştı",
+              "id": "tu-eko-62",
+              "text": "DEİK, AB'yi Türkiye ile ilişkilerde stratejik ortaklığı gözetmeye çağırdı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-kurulu-gucunde-ruzgar-ve-gunesin-payi-yuzde-35i-asti/4167074"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi/4167344"
                 }
               ],
-              "time": "12:38"
+              "time": "15:32"
             },
             {
-              "id": "tu-eko-52",
-              "text": "Kayseri Şeker, 2025-2026 kampanyasında 507 bin ton şeker üretti",
+              "id": "tu-eko-60",
+              "text": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/kayseri-seker-2025-2026-kampanya-doneminde-507-bin-ton-seker-uretti/4167067"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221"
                 }
               ],
-              "time": "12:34"
+              "time": "14:18"
             },
             {
-              "id": "tu-eko-50",
-              "text": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
+              "id": "tu-eko-61",
+              "text": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti/4167214"
                 }
               ],
-              "time": "12:33"
-            },
-            {
-              "id": "tu-eko-53",
-              "text": "TOBB Başkanı Hisarcıklıoğlu'ndan Made in EU tepkisi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tobb-baskani-hisarciklioglundan-match-yasasini-elestiren-von-der-leyene-made-in-eu-tepkisi/4167022"
-                }
-              ],
-              "time": "12:00"
-            },
-            {
-              "id": "tu-eko-54",
-              "text": "Türkiye-Birleşik Krallık STA'sında elektrikli araç ve pil kuralları güncellendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-birlesik-krallik-arasindaki-stada-elektrikli-arac-ve-pil-kurallari-guncellendi/4166997"
-                }
-              ],
-              "time": "11:50"
-            },
-            {
-              "id": "tu-eko-55",
-              "text": "Pegasus 9 ayda 33,4 milyon yolcu taşıdı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/pegasus-9-ayda-33-4-milyon-yolcu-tasiyarak-gelirini-2-8-milyar-avroya-cikardi/4166984"
-                }
-              ],
-              "time": "11:43"
-            },
-            {
-              "id": "tu-eko-14",
-              "text": "TÜİK, Türkiye Gençlik Endeksi verilerini ilk kez açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tuik-turkiye-genclik-endeksi-verilerini-ilk-kez-acikladi/4166862"
-                }
-              ],
-              "time": "10:50"
-            },
-            {
-              "id": "tu-eko-17",
-              "text": "AJet, fabrika çıkışlı 4 uçağı daha filosuna kattı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/ajet-fabrika-cikisli-4-ucagi-daha-filosuna-katti/4166845"
-                }
-              ],
-              "time": "10:42"
-            },
-            {
-              "id": "tu-eko-19",
-              "text": "İKV ve KSO, Türkiye'nin \"Made in Europe\" kapsamına alınmasını istedi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832"
-                }
-              ],
-              "time": "10:35"
-            },
-            {
-              "id": "tu-eko-15",
-              "text": "Türkiye'de gelir dağılımı rakamları açıklandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-gelir-dagilimi-rakamlari-aciklandi/4166808"
-                }
-              ],
-              "time": "10:28"
-            },
-            {
-              "id": "tu-eko-16",
-              "text": "Tarımsal girdi fiyat endeksi ekimde yıllık yüzde 34,43 arttı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tarimsal-girdi-fiyat-endeksi-ekimde-yillik-bazda-yuzde-34-43-aylik-yuzde-3-64-artti/4166785"
-                }
-              ],
-              "time": "10:12"
+              "time": "14:14"
             }
           ]
         },
@@ -593,6 +393,18 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "du-son-60",
+              "text": "Irak kara sularında MT Trident 9 adlı petrol tankerine İHA saldırısı yapıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-bir-petrol-tankerine-iha-saldirisi-duzenlendi/4167309"
+                }
+              ],
+              "time": "15:20"
+            },
+            {
               "id": "du-son-50",
               "text": "Sırbistan'daki mühimmat fabrikası patlamasında ölü sayısı 20'ye yükseldi",
               "unverified": false,
@@ -603,18 +415,6 @@
                 }
               ],
               "time": "13:48"
-            },
-            {
-              "id": "du-son-24",
-              "text": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan petrol tankeri alev aldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166806"
-                }
-              ],
-              "time": "10:27"
             }
           ]
         },
@@ -622,6 +422,42 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "du-gun-60",
+              "text": "Japonya, Fukuşima santralinin devreden çıkarma takvimini 2027'de revize edecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek/4167432"
+                }
+              ],
+              "time": "16:34"
+            },
+            {
+              "id": "du-gun-61",
+              "text": "Rusya'da Google'a 7,6 milyon ruble para cezası verildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381"
+                }
+              ],
+              "time": "15:58"
+            },
+            {
+              "id": "du-gun-62",
+              "text": "Kanada hükümeti siber saldırılara karşı halka nakit bulundurma çağrısı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi/4167348"
+                }
+              ],
+              "time": "15:35"
+            },
             {
               "id": "du-gun-50",
               "text": "İsrail Genelkurmay Başkanı Zamir: Savaş henüz sona ermedi",
@@ -657,30 +493,6 @@
                 }
               ],
               "time": "13:30"
-            },
-            {
-              "id": "du-gun-52",
-              "text": "Rusya, Ukrayna'da enerji ve ulaşım altyapısı ile yük gemilerini vurduğunu açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-enerji-ve-ulasim-altyapisi-ile-yuk-gemilerini-vurduk/4166849"
-                }
-              ],
-              "time": "10:43"
-            },
-            {
-              "id": "du-gun-26",
-              "text": "Hasina'nın Bangladeş'e dönüşü için yeni tarih açıklandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/bangladeste-hakkinda-idam-karari-bulunan-eski-basbakan-hasinadan-geri-donus-icin-yeni-tarih/4166821"
-                }
-              ],
-              "time": "10:33"
             }
           ]
         },
@@ -688,6 +500,46 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "du-pol-62",
+              "text": "İsrailli Eisenkot, Florida'da Trump ile görüşecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+                }
+              ],
+              "time": "16:00"
+            },
+            {
+              "id": "du-pol-60",
+              "text": "Macron, Beyrut'ta Lübnan Cumhurbaşkanı Avn ile bir araya geldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337"
+                }
+              ],
+              "time": "15:29"
+            },
+            {
+              "id": "du-pol-61",
+              "text": "Lübnan Cumhurbaşkanı Avn, Hizbullah kararından geri adım atmayacaklarını belirtti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avn-hizbullaha-iliskin-karardan-geri-adim-atmayacaklarini-belirtti/4167319"
+                }
+              ],
+              "time": "15:24"
+            },
             {
               "id": "du-pol-52",
               "text": "Irak, ABD'ye topraklarının saldırı için kullanılmasına izin vermeyeceğini iletti",
@@ -711,22 +563,6 @@
                 }
               ],
               "time": "13:14"
-            },
-            {
-              "id": "du-pol-50",
-              "text": "BM Güvenlik Konseyi, Catherine Pollard'ı geçici genel sekreter olarak önerdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
-                }
-              ],
-              "time": "12:25"
             }
           ]
         },
@@ -781,6 +617,30 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "du-eko-61",
+              "text": "AB'nin Rusya'dan LNG ithalatı kasımda yüzde 84 arttı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abnin-rusyadan-lng-ithalati-kasimda-yuzde-84-artti/4167356"
+                }
+              ],
+              "time": "15:41"
+            },
+            {
+              "id": "du-eko-60",
+              "text": "AB, ABD'nin çip ihracatını kısıtlayan MATCH Yasası'na karşı adım atmaya hazır",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-ihracat-kisitlamalarindan-rahatsiz-olan-ab-washington-ile-uzlasma-arayisinda/4167340"
+                }
+              ],
+              "time": "15:30"
+            },
+            {
               "id": "du-eko-50",
               "text": "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı",
               "unverified": false,
@@ -803,18 +663,6 @@
                 }
               ],
               "time": "13:35"
-            },
-            {
-              "id": "du-eko-34",
-              "text": "İngiltere ekonomisi üçüncü çeyrekte yüzde 0,6 büyüdü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/ingiltere-ekonomisi-ucuncu-ceyrekte-yuzde-0-6-buyudu/4166858"
-                }
-              ],
-              "time": "10:48"
             }
           ]
         },
@@ -822,6 +670,18 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "du-bil-60",
+              "text": "Ifo: Almanya dijitalleşmede geride kalıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262"
+                }
+              ],
+              "time": "14:53"
+            },
             {
               "id": "du-bil-38",
               "text": "Yapay zeka İngiltere'nin kamu maliyesinde 110 milyar sterlinlik açığa yol açabilir",

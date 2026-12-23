@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-22-aksam",
-    "date": "2026-12-22",
+    "id": "2026-12-23-aksam",
+    "date": "2026-12-23",
     "slot": "aksam",
-    "generatedAt": "2026-12-22T23:05:00+03:00",
-    "publishedAt": "2026-12-22T23:05:00+03:00"
+    "generatedAt": "2026-12-23T20:10:00+03:00",
+    "publishedAt": "2026-12-23T20:10:00+03:00"
   },
   "regions": [
     {
@@ -13,216 +13,60 @@
       "title": "Türkiye",
       "sections": [
         {
-          "id": "son-dakika",
-          "title": "Son dakika",
-          "items": [
-            {
-              "id": "e-tu-sd2",
-              "text": "Bakan Göktaş: 15 yaşını doldurmayanlar sosyal medyada hesap açamayacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/bakan-goktas-yeni-duzenlemeyle-15-yasini-doldurmamis-cocuklarimiz-sosyal-medyada-hesap-acamayacak/4167587"
-                }
-              ],
-              "time": "18:37"
-            },
-            {
-              "id": "e-tu-sd1",
-              "text": "FETÖ kumpas davalarındaki 47 eski hâkim ve savcının yargılanmasına başlandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/fetonun-kumpas-davalarinda-gorev-yapan-47-eski-hakim-ve-savcinin-yargilanmasina-baslandi/4167572"
-                }
-              ],
-              "time": "18:24"
-            }
-          ]
-        },
-        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
             {
-              "id": "a-tu-g1",
-              "text": "Kars'ta Sarıkamış şehitleri için sıfırın altında 13 derecede temsili nöbet tutuldu",
+              "id": "v20-2",
+              "text": "\"2026 Yılının Kelimesi/Kavramı\" için 5 aday halk oylamasına açıldı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/karsta-sarikamis-sehitleri-icin-sifirin-altinda-13-derecede-temsili-nobet-tutuldu/4167691"
+                  "url": "https://www.aa.com.tr/tr/gundem/2026-yilinin-kelimesi-kavraminda-5-kelime-ve-kavram-halk-oylamasina-acildi/4168972"
                 }
               ],
-              "time": "20:33"
+              "time": "19:11",
+              "summary": "Çalışma, Türk Dil Kurumu ile Ankara Üniversitesi İletişim Araştırmaları ve Uygulama Merkezi (İLAUM) işbirliğiyle yürütülüyor. Sonuçta belirlenen 5 kelime ve kavram halk oylamasına sunuldu."
             },
             {
-              "id": "a-tu-g2",
-              "text": "Bakan Çiftçi, Van'daki depremlerin ardından yürütülen çalışmaları anlattı",
+              "id": "v20-1",
+              "text": "Van'ın Muradiye ilçesinde merkez mahallelere 7 konteyner kent kurulacak",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4167628"
+                  "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak/4168944"
                 }
               ],
-              "time": "19:31"
+              "time": "18:41",
+              "summary": "Anadolu Ajansı'na göre Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından barınma ihtiyacını karşılamak için ilçe merkezindeki yedi mahalleye konteyner kent kurulacak."
             },
             {
-              "id": "e-tu-g1",
-              "text": "İmamoğlu davasında savcılık mütalaasında kamu zararları aktarıldı",
+              "id": "r17-2",
+              "text": "Rus turistlerin tatil tercihlerinde Türkiye liderliğini korudu",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi/4167596"
+                  "url": "https://www.aa.com.tr/tr/gundem/rus-turistlerin-tatil-tercihlerinde-turkiye-liderligini-korudu/4168743"
                 }
               ],
-              "time": "18:55"
+              "time": "16:31",
+              "summary": "Rusya Turizm Endüstrisi Birliği, Türkiye'nin Rus turistlerin yurt dışında en çok tercih ettiği ülke olma konumunu koruduğunu bildirdi. Birliğe göre Çin ikinci sıraya yükseldi."
             },
             {
-              "id": "a-tu-g3",
-              "text": "Antalya'da 9 Esenlik Merkezi hizmete girdi",
+              "id": "r17-1",
+              "text": "Adalet Bakanı Gürlek: 13. Yargı Paketi'ni Adalet Komisyonu'na göndereceğiz",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/antalyada-9-esenlik-merkezi-faaliyete-gecti/4167540"
+                  "url": "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-13-yargi-paketini-adalet-komisyonuna-gonderecegiz/4168722"
                 }
               ],
-              "time": "18:06"
-            },
-            {
-              "id": "e-tu-g2",
-              "text": "26'ncı \"İyilik Treni\" yardım malzemeleriyle Afganistan'a hareket etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/yardim-malzemeleri-tasiyan-iyilik-treninin-26ncisi-afganistana-hareket-etti/4167531"
-                },
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/26nci-iyilik-treni-afganistana-gidiyor-3005353"
-                }
-              ],
-              "time": "18:01"
-            },
-            {
-              "id": "e-tu-g3",
-              "text": "Turistik Doğu Ekspresi yeni sezonun ilk seferiyle Erzurum'a ulaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzuruma-ulasti/4167474"
-                }
-              ],
-              "time": "17:02"
-            },
-            {
-              "id": "a-tu-sd1",
-              "text": "Asgari ücret 2027 için net 36 bin 521 lira olarak belirlendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
-                }
-              ],
-              "time": "16:51"
-            },
-            {
-              "id": "tu-son-60",
-              "text": "İçişleri: İstanbul'da DHKP/C operasyonlarında 16 şüpheli gözaltına alındı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/istanbulda-teror-orgutu-dhkp-cye-yonelik-operasyonlarda-16-supheli-gozaltina-alindi/4167449"
-                }
-              ],
-              "time": "16:48"
-            },
-            {
-              "id": "tu-gun-60",
-              "text": "1. dönem 2. ortak yazılı sınavların tarihleri açıklandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/ulke-genelinde-yapilacak-1-donem-2-ortak-yazili-sinav-tarihleri-aciklandi/4167429"
-                }
-              ],
-              "time": "16:33"
-            }
-          ]
-        },
-        {
-          "id": "politika",
-          "title": "Politika",
-          "items": [
-            {
-              "id": "a-tu-p1",
-              "text": "Bakan Çiftçi, Şanlıurfa'da \"Terörsüz Türkiye\" toplantısında kaymakamlarla buluşacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-sanliurfada-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek/4167764"
-                }
-              ],
-              "time": "21:52"
-            },
-            {
-              "id": "e-tu-p1",
-              "text": "Türkiye ile Türkmenistan arasında göç alanında işbirliği mutabakatı imzalandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-ile-turkmenistan-arasinda-goc-alaninda-isbirligi-mutabakati-imzalandi/4167593"
-                }
-              ],
-              "time": "18:51"
-            },
-            {
-              "id": "e-tu-p3",
-              "text": "Cumhurbaşkanı Erdoğan, eski KKTC Başbakanı Ünal Üstel'i kabul etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-unal-usteli-kabul-etti/4167492"
-                }
-              ],
-              "time": "17:16"
-            },
-            {
-              "id": "e-tu-p2",
-              "text": "TBMM'ye yeni dokunulmazlık dosyaları sevk edildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/tbmmye-yeni-dokunulmazlik-dosyalari-sevk-edildi/4167487"
-                }
-              ],
-              "time": "17:11"
-            },
-            {
-              "id": "a-tu-p2",
-              "text": "İletişim Başkanı Duran, dijital çağda demokrasinin güvenliğini değerlendirdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-zihni-disaridan-sekillendirilen-bir-toplumun-sandigi-da-iradesi-de-bagimsiz-ve-ozgur-sayilmaz/4167360"
-                }
-              ],
-              "time": "15:42"
+              "time": "16:17",
+              "summary": "Adalet Bakanı Akın Gürlek, hazırlıkları süren 13. Yargı Paketi'nde bir kısım önemli düzenlemeler bulunduğunu söyledi. Paket, Adalet Komisyonu'na gönderilecek."
             }
           ]
         },
@@ -231,156 +75,81 @@
           "title": "Spor",
           "items": [
             {
-              "id": "n-tu-s1",
-              "text": "Fenerbahçe, Türkiye Kupası'nda rakibini 6 golle geçerek tur atladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/fenerbahce-erzincan-futbol-yatirimlari-maci-canli-anlatim-fb-erzincan-maci-ne-zaman-saat-kacta-ve-3936838"
-                }
-              ],
-              "time": "22:47"
-            },
-            {
-              "id": "a-tu-s1",
-              "text": "Fenerbahçe Tarfin, EuroLeague'de deplasmanda Beşiktaş Fuzul'ü 90-71 yendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/besiktas-fuzul-71-fenerbahce-tarfin-90-mac-sonucu-euroleague-3937062"
-                }
-              ],
-              "time": "22:15"
-            },
-            {
-              "id": "a-tu-s2",
-              "text": "Türkiye Yağlı Güreş Ligi 2026 sezonu ödül töreni yapıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/turkiye-yagli-gures-ligi-2026-sezonu-odul-toreni-gerceklestirildi/4167710"
-                }
-              ],
-              "time": "20:55"
-            },
-            {
-              "id": "a-tu-s3",
-              "text": "Süper Lig'den 6 kulüp PFDK'ya sevk edildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/super-ligden-6-kulup-pfdkye-sevk-edildi/4167680"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/super-lig-den-6-kulup-pfdk-ya-sevk-edildi-3937023"
-                }
-              ],
-              "time": "20:26"
-            },
-            {
-              "id": "tu-spo-60",
-              "text": "TFF Başkanı Hacıosmanoğlu: Görev süremizin sonuna kadar devam edeceğiz",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/tff-baskani-haciosmanoglu-gorev-suresini-tamamlayacaklarini-duyurdu/4167400"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/tff-baskani-ibrahim-haciosmanoglu-19-haziran-da-kim-aday-olmak-istiyorsa-olur-3936969"
-                }
-              ],
-              "time": "16:15"
-            },
-            {
-              "id": "tu-spo-61",
-              "text": "Fenerbahçe Medicana, Sultanlar Ligi'nde Aras Kargo'yu 3-0 yendi",
+              "id": "v20-6",
+              "text": "Konyaspor, Mohamed, Colley ve Gonçalves ile yolları ayırıyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/aras-kargo-0-fenerbahce-medicana-3-mac-sonucu-3936985"
+                  "url": "https://www.haberturk.com/spor/konyaspor-da-mostafa-mohamed-ebrima-colley-ve-diogo-goncalves-ile-yollarin-ayriliyor-3937278"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-sultanlar-liginde-13te-13-yapti-43423117"
+                  "url": "https://www.hurriyet.com.tr/sporarena/konyasporda-uc-futbolcuyla-yollar-ayriliyor-43424546"
                 }
               ],
-              "time": "15:50"
+              "time": "17:30",
+              "summary": "Kulübün Genel Sekreteri ve Basın Sözcüsü Cengiz Yönet, Mostafa Mohamed, Ebrima Colley ve Diogo Gonçalves ile yolların ayrılmasının kararlaştırıldığını açıkladı."
             },
             {
-              "id": "tu-spo-50",
-              "text": "Esenler Erokspor, FIBA Avrupa Kupası'nda yarın Sporting'e konuk olacak",
+              "id": "r17-10",
+              "text": "Galatasaray Çağdaş Faktoring'in başantrenörlüğüne Ekrem Memnun getirildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/esenler-erokspor-fiba-erkekler-avrupa-kupasinda-yarin-sportinge-konuk-olacak/4167113"
+                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoringin-basantrenorluk-gorevine-ekrem-memnun-getirildi/4168771"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-de-ekrem-memnun-donemi-3937287"
                 }
               ],
-              "time": "13:14"
+              "time": "16:41",
+              "summary": "Galatasaray Çağdaş Faktoring Kadın Basketbol Takımı'nda başantrenörlük görevine Ekrem Memnun getirildi. Takım bugün daha önce başantrenör Frederic Dusart ile yolların ayrıldığını duyurmuştu."
             },
             {
-              "id": "tu-spo-51",
-              "text": "Galatasaray MCT Technic, yarın Cibona Zagreb'i ağırlayacak",
+              "id": "r17-8",
+              "text": "Fenerbahçe Başkan Vekili Göktürk görevinden istifa etti",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-yarin-cibona-zagrebi-konuk-edecek/4167098"
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-baskan-vekili-gokturk-gorevinden-istifa-etti/4168655"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/son-dakika-fenerbahce-baskan-vekili-baris-gokturk-istifa-etti-3937268"
                 }
               ],
-              "time": "12:56"
+              "time": "15:39",
+              "summary": "Fenerbahçe Kulübü Başkan Vekili Barış Göktürk, görevinden istifa ettiğini kendisi açıkladı."
             },
             {
-              "id": "tu-spo-52",
-              "text": "Anadolu Efes, EuroLeague'de yarın Maccabi Tel Aviv'e konuk olacak",
+              "id": "r17-9",
+              "text": "Gençlerbirliği, Ziraat Türkiye Kupası'nda son 16 turuna yükseldi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/anadolu-efes-avrupa-liginde-yarin-israilin-maccabi-tel-aviv-takimina-konuk-olacak/4167077"
+                  "url": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4168650"
                 }
               ],
-              "time": "12:40"
+              "time": "15:36",
+              "summary": "Ziraat Türkiye Kupası 5. eleme turunda Gençlerbirliği, deplasmanda Bandırmaspor'u 2-0 yendi. Kırmızı-siyahlı ekip bu skorla son 16 turuna yükseldi."
             },
             {
-              "id": "tu-spo-53",
-              "text": "Gift Orban, Süper Lig'de ilk yarının gol kralı oldu",
+              "id": "r17-11",
+              "text": "Hamdi Ulukaya: Chobani'nin Fenerbahçe'ye desteği sürecek",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/gift-orban-super-ligde-sezonun-ilk-bolumunun-gol-krali-oldu/4167035"
+                  "url": "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168201"
                 }
               ],
-              "time": "12:08"
-            },
-            {
-              "id": "tu-spo-54",
-              "text": "Trabzonspor, Süper Lig'de 218 gün sonra sahasında kaybetti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/trabzonspor-super-ligde-218-gun-sonra-sahasinda-kaybetti/4166928"
-                }
-              ],
-              "time": "11:15"
+              "time": "11:48",
+              "summary": "Chobani Yönetim Kurulu Başkanı Hamdi Ulukaya, Fenerbahçe'ye desteğinin süreceğini belirtti. Hürriyet'e göre Ulukaya, kendisinin ve Chobani'nin desteğinin koşulsuz olduğunu söyledi."
             }
           ]
         },
@@ -389,64 +158,43 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "a-tu-e1",
-              "text": "Ticaret Bakanı Bolat: Fahiş fiyat artışına yeltenenlere fırsat verilmeyecek",
+              "id": "v20-4",
+              "text": "TCDD Taşımacılık'tan bilet için yalnızca resmi satış kanallarını kullanma uyarısı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecektir/4167793"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tcdd-tasimaciliktan-resmi-satis-kanallarinin-kullanilmasi-uyarisi/4168937"
                 }
               ],
-              "time": "22:20"
+              "time": "18:33",
+              "summary": "TCDD Taşımacılık AŞ, bilet işlemlerinde mağduriyet yaşanmaması için çevrim içi işlemlerin yalnızca resmi satış kanalları üzerinden yapılmasını istedi."
             },
             {
-              "id": "a-tu-e2",
-              "text": "Türkiye ile Suudi Arabistan savunma sanayisinde ortak üretim imkanlarını ele aldı",
+              "id": "v20-3",
+              "text": "Borsa İstanbul günü yükselişle tamamladı: BIST 100 yüzde 0,18 arttı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-imkanlarini-ele-aldi/4167677"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4168926"
                 }
               ],
-              "time": "20:24"
+              "time": "18:22",
+              "summary": "BIST 100 endeksi günü yüzde 0,18 değer kazanarak 10.949,43 puandan tamamladı. Haber Anadolu Ajansı'ndan."
             },
             {
-              "id": "e-tu-e1",
-              "text": "Borsa günü düşüşle tamamladı",
+              "id": "v20-5",
+              "text": "Bakan Uraloğlu: Kalkınma Yolu'nda çalışmalara gelecek yılın ilk aylarında başlamayı hedefliyoruz",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4167567"
+                  "url": "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-kalkinma-yolu-projesinde-calismalara-gelecek-yilin-ilk-aylarinda-baslamayi-hedefliyoruz/4168898"
                 }
               ],
-              "time": "18:21"
-            },
-            {
-              "id": "e-tu-e2",
-              "text": "İş dünyası temsilcileri AB'nin \"Made in EU\" düzenlemesini değerlendirdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/is-dunyasi-temsilcilerinden-abnin-made-in-eu-duzenlemesine-iliskin-degerlendirme/4167404"
-                }
-              ],
-              "time": "16:19"
-            },
-            {
-              "id": "a-tu-e3",
-              "text": "TİM Başkanı Gültepe, Avrupa Parlamentosu'nun \"Made in EU\" kararını değerlendirdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351"
-                }
-              ],
-              "time": "15:37"
+              "time": "18:06",
+              "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi'nde çalışmalara gelecek yılın ilk aylarında başlamayı hedeflediklerini söyledi."
             }
           ]
         },
@@ -455,40 +203,43 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
-              "id": "tu-bil-50",
-              "text": "Milli füze SUNGUR'un Avrupa'ya ihracat yolu göründü",
+              "id": "p-tu-9",
+              "text": "ASELSAN, yarım asırlık birikimini uzay sistemlerine taşıyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsanin-yarim-asirlik-birikimi-uzayda-gokbagina-donusuyor/4168247"
                 }
               ],
-              "time": "23:47"
+              "time": "12:20",
+              "summary": "ASELSAN'ın haberleşme alanındaki yarım asra yaklaşan birikimi, GÖKBAĞI Haberleşme Uydu Takımı'na yansıyor. AA'ya göre proje yurt içinde ve dışında stratejik kazanımlar sağlayacak."
             },
             {
-              "id": "a-tu-b1",
-              "text": "Güvenlik güçlerine 2 KIZILELMA daha teslim edildi",
+              "id": "o-tu-bil21",
+              "text": "Van'da üç genç, görme engelliler için yapay zekâ destekli akıllı gözlük geliştirdi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/guvenlik-guclerine-2-kizilelma-daha-teslim-edildi/4167776"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923"
                 }
               ],
-              "time": "22:05"
+              "time": "01:32",
+              "summary": "Van'da girişimci üç genç, görme engellilerin yön bulma, engelleri fark etme, para tanıma ve metin okuma gibi ihtiyaçlarını kolaylaştıracak bir sistem geliştirdi. Sistem, akıllı gözlük ile sesli asistandan oluşuyor."
             },
             {
-              "id": "tu-bil-20",
-              "text": "GÖKSUR gece dikey atış testini başarıyla tamamladı",
+              "id": "o-tu-bil22",
+              "text": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706"
+                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858"
                 }
               ],
-              "time": "08:46"
+              "time": "00:00",
+              "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde, Türkiye Bilişim Derneği'nin düzenlediği ödül töreninde kazananlar belli oldu."
             }
           ]
         },
@@ -497,19 +248,7 @@
           "title": "Kültür ve sanat",
           "items": [
             {
-              "id": "a-tu-k1",
-              "text": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
-                }
-              ],
-              "time": "21:20"
-            },
-            {
-              "id": "a-tu-k2",
+              "id": "o-tu-kul27",
               "text": "Fotoğraf sanatçısı Süleyman Gündüz'ün eserleri Sakarya'da sanatseverlerle buluştu",
               "unverified": false,
               "sources": [
@@ -518,43 +257,73 @@
                   "url": "https://www.aa.com.tr/tr/kultur/fotograf-sanatcisi-suleyman-gunduzun-eserleri-sakaryada-sanatseverlerle-bulustu/4167706"
                 }
               ],
-              "time": "20:51"
+              "time": "20:51",
+              "summary": "Fotoğraf sanatçısı ve eski milletvekili Süleyman Gündüz'ün \"Bir Ömür, Bin Tanıklık\" adlı retrospektif sergisi Sakarya'da açıldı. Sergi, Büyükşehir Belediyesi'nin etkinlikleri kapsamında Ofis Sanat Merkezi'nde."
             },
             {
-              "id": "e-tu-k1",
-              "text": "Bakan Ersoy: Antalya'nın turizm hareketliliğini yıla yaymayı hedefliyoruz",
+              "id": "p-tu-10",
+              "text": "16. yüzyıla ait 7 İznik çinisi ABD'den Türkiye'ye iade edildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-hedefimiz-antalya-nin-yaz-aylarindaki-turizm-hareketliligini-yilin-diger-aylarina-da-tasiyabilmek/4167131"
+                  "url": "https://www.aa.com.tr/tr/kultur/16nci-yuzyila-ait-7-iznik-cinisinin-abdden-turkiyeye-iadesi-saglandi/4168223"
                 }
               ],
-              "time": "13:27"
+              "time": "12:05",
+              "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, New York'ta müzayedeye çıkarılan 16. yüzyıla ait 7 İznik çinisinin Türkiye'ye iadesinin sağlandığını bildirdi."
             },
             {
-              "id": "tu-kul-50",
-              "text": "Sultan 2. Selim'in mührü Edirne'de ziyaretçilerle buluşuyor",
+              "id": "o-tu-kul23",
+              "text": "Sarıkaya Roma Hamamı'nın tarihine dijital teknolojiyle ışık tutuluyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/sultan-2-selimin-muhru-edirnede-ziyaretcilerle-bulusuyor/4166992"
+                  "url": "https://www.aa.com.tr/tr/kultur/sarikaya-roma-hamaminin-tarihine-dijital-teknolojiyle-isik-tutuluyor/4168030"
                 }
               ],
-              "time": "11:47"
+              "time": "10:07",
+              "summary": "Yozgat'ın Sarıkaya ilçesindeki Roma Hamamı UNESCO Dünya Mirası Geçici Listesi'nde yer alıyor. Yapının tarihsel ve mimari gelişimini aydınlatmak için arkeolojik ve mimari belgeleme çalışmaları yapıldı."
             },
             {
-              "id": "tu-kul-22",
-              "text": "Sezai Karakoç'un şiirleri yılın en uzun gecesinde seslendirildi",
+              "id": "o-tu-kul24",
+              "text": "Türk diplomasisinin hafızası \"Söz ve Mühür\" sergisi açıldı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/sezai-karakocun-siirleri-yilin-en-uzun-gecesinde-seslendirildi/4166755"
+                  "url": "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979"
                 }
               ],
-              "time": "09:46"
+              "time": "09:02",
+              "summary": "Dışişleri Bakanlığı'nın hazırladığı \"Söz ve Mühür\" Türk Diplomasi Tarihi Sergisi, Cumhurbaşkanlığı Millet Kütüphanesi'nde ziyarete açıldı."
+            },
+            {
+              "id": "o-tu-kul25",
+              "text": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850"
+                }
+              ],
+              "time": "23:51",
+              "summary": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası 22 Aralık gecesi İstanbul'da yapıldı."
+            },
+            {
+              "id": "o-tu-kul26",
+              "text": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
+                }
+              ],
+              "time": "21:20",
+              "summary": "Geleneksel Türk tiyatrosunun anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek \"Sahne Senin - Bir Meddahın İzinde\" programıyla yaşatılacak."
             }
           ]
         },
@@ -563,17 +332,17 @@
           "title": "Tarihte bugün",
           "items": [
             {
-              "id": "a-tu-t1",
-              "text": "1914: Sarıkamış Harekâtı başladı.",
+              "id": "r17-24",
+              "text": "1876: Osmanlı'nın ilk anayasası Kanun-i Esasi ilan edildi, I. Meşrutiyet başladı.",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/December_22"
+                  "url": "https://tr.wikipedia.org/wiki/23_Aral%C4%B1k"
                 },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/karsta-sarikamis-sehitleri-icin-sifirin-altinda-13-derecede-temsili-nobet-tutuldu/4167691"
+                  "title": "TBMM",
+                  "url": "https://www.tbmm.gov.tr/kurumsal-tarihce"
                 }
               ]
             }
@@ -584,39 +353,39 @@
           "title": "Günün köşesi",
           "items": [
             {
-              "id": "a-tu-ko1",
-              "text": "Günün sözü: İnsan her gün bir şarkı dinlemeli, bir şiir okumalı, güzel bir resim görmeli. — Goethe",
+              "id": "b-tu-ko1",
+              "text": "Günün sözü: Gerçek elimizdeki en değerli şeydir; onu idareli kullanalım. — Mark Twain",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikisöz",
-                  "url": "https://en.wikiquote.org/wiki/Johann_Wolfgang_von_Goethe"
+                  "url": "https://en.wikiquote.org/wiki/Mark_Twain"
                 },
                 {
                   "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+                  "url": "https://en.wikipedia.org/wiki/Mark_Twain"
                 }
               ]
             },
             {
-              "id": "n-tu-ko2",
-              "text": "Bugünün rakamı: NASA verisine göre Güneş'in ışığı Dünya'ya yaklaşık 8,4 dakikada ulaşıyor.",
+              "id": "b-tu-ko2",
+              "text": "Bugünün rakamı: NASA verisine göre Ay, Dünya'dan ortalama yaklaşık 384 bin kilometre uzaklıkta.",
               "unverified": false,
               "sources": [
                 {
                   "title": "NASA",
-                  "url": "https://science.nasa.gov/earth/facts/"
+                  "url": "https://science.nasa.gov/moon/facts/"
                 }
               ]
             },
             {
-              "id": "a-tu-ko3",
-              "text": "Bugünün kelimesi: gönenç — bolluk ve rahatlık içinde iyi yaşama, refah.",
+              "id": "b-tu-ko3",
+              "text": "Bugünün kelimesi: esenlik — sağlıklı ve huzurlu olma durumu.",
               "unverified": false,
               "sources": [
                 {
                   "title": "TDK",
-                  "url": "https://sozluk.gov.tr/kelime/gönenç"
+                  "url": "https://sozluk.gov.tr/kelime/esenlik"
                 }
               ]
             }
@@ -633,56 +402,17 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "a-du-sd1",
-              "text": "ABD, Orta Doğu'daki vatandaşlarına güvenlik ve seyahat uyarısı yayımladı",
+              "id": "r23-2",
+              "text": "Irak'ın Basra Limanı'nda iki petrol tankerine İHA ile saldırı düzenlendi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-/4167756"
+                  "url": "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168823"
                 }
               ],
-              "time": "21:37"
-            },
-            {
-              "id": "a-du-sd2",
-              "text": "BM: Hürmüz Boğazı mekanizmasına ilişkin görüşmelerde açık ilerleme kaydedildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi/4167744"
-                }
-              ],
-              "time": "21:25"
-            },
-            {
-              "id": "e-du-sd1",
-              "text": "Netanyahu: İran'a saldırı önerisi Eisenkot tarafından reddedildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/netanyahu-irana-yonelik-saldiri-onerisinin-eisenkot-tarafindan-reddedildigini-one-surdu/4167638"
-                }
-              ],
-              "time": "19:40"
-            },
-            {
-              "id": "e-du-sd3",
-              "text": "Irak'taki İHA saldırısında en az dört kişi hayatını kaybetti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base"
-                }
-              ],
-              "time": "19:35"
+              "time": "17:05",
+              "summary": "İki petrol tankerinin Basra Limanı açıklarında insansız hava aracıyla saldırıya uğradığı bildirildi. Haber, Anadolu Ajansı'nın akışında 16:44'te ilk kez yer aldı."
             }
           ]
         },
@@ -691,104 +421,21 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "n-du-g1",
-              "text": "ABD'de kar fırtınası Noel öncesinde binlerce uçuşu aksattı",
+              "id": "v20-7",
+              "text": "Kenya, 42 gün yeni vaka görülmemesinin ardından Ebola salgınının bittiğini ilan etti",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdde-kar-firtinasi-noel-tatili-ve-yeni-yil-oncesinde-binlerce-ucusu-aksatti/4167796"
-                }
-              ],
-              "time": "22:31"
-            },
-            {
-              "id": "a-du-g1",
-              "text": "ABD Kızılhaçı, tarihî merkez binasının Trump'a bağlı vakfa satışına itiraz etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
                 },
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
                 }
               ],
-              "time": "21:34"
-            },
-            {
-              "id": "a-du-g2",
-              "text": "İsrail, UNRWA'nın Doğu Kudüs'te el konulan genel merkezini askeri tesise dönüştürüyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israil-unrwanin-dogu-kuduste-el-konulan-genel-merkezini-askeri-tesise-donusturuyor/4167747"
-                }
-              ],
-              "time": "21:30"
-            },
-            {
-              "id": "a-du-g3",
-              "text": "İsrail, Suriye'nin Dera ili kırsalında askeri tahkimat yapıyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israil-suriyenin-dera-ili-kirsalinda-askeri-tahkimat-yapiyor/4167746"
-                }
-              ],
-              "time": "21:27"
-            },
-            {
-              "id": "e-du-g1",
-              "text": "ABD Federal Ticaret Komisyonu, çocuk güvenliği gerekçesiyle Roblox'a dava açtı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-robloxa-dava-acti/4167614"
-                }
-              ],
-              "time": "19:14"
-            },
-            {
-              "id": "e-du-sd2",
-              "text": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 4 petrol tankerinde patlama oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-geceden-bu-yana-4-petrol-tankerinde-patlama-meydana-geldi/4167471"
-                }
-              ],
-              "time": "17:01"
-            },
-            {
-              "id": "du-gun-60",
-              "text": "Japonya, Fukuşima santralinin devreden çıkarma takvimini 2027'de revize edecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek/4167432"
-                }
-              ],
-              "time": "16:34"
-            },
-            {
-              "id": "a-du-g4",
-              "text": "Kanada, halka 72 saatlik temel ihtiyaçlar için nakit bulundurma çağrısı yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi/4167348"
-                }
-              ],
-              "time": "15:35"
+              "time": "18:52",
+              "summary": "Kenya Sağlık Bakanlığı, 42 gün boyunca yeni vaka kaydedilmediğini belirterek ülkenin Ebola'dan arındığını duyurdu."
             }
           ]
         },
@@ -797,56 +444,17 @@
           "title": "Politika",
           "items": [
             {
-              "id": "e-du-p1",
-              "text": "ABD Savunma Bakanı, Senato'da İran konusunda ifade vermeye çağrıldı",
+              "id": "v20-8",
+              "text": "Fransa'da cumhurbaşkanı seçimi 11 ve 25 Nisan'a alındı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi/4167556"
+                  "url": "https://www.aa.com.tr/tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi/4168940"
                 }
               ],
-              "time": "18:14"
-            },
-            {
-              "id": "a-du-p2",
-              "text": "Putin: AEB, çok kutuplu dünyanın merkezlerinden biri haline geldi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/putin-aebnin-cok-kutuplu-dunyanin-merkezlerinden-biri-haline-geldigini-soyledi/4167374"
-                }
-              ],
-              "time": "15:52"
-            },
-            {
-              "id": "a-du-p3",
-              "text": "AB, ABD'nin ihracat kısıtlamaları nedeniyle Washington ile uzlaşma arıyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-ihracat-kisitlamalarindan-rahatsiz-olan-ab-washington-ile-uzlasma-arayisinda/4167340"
-                }
-              ],
-              "time": "15:30"
-            },
-            {
-              "id": "a-du-p1",
-              "text": "Fransa Cumhurbaşkanı Macron, Beyrut'ta Lübnanlı mevkidaşı Avn ile bir araya geldi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon"
-                }
-              ],
-              "time": "15:29"
+              "time": "18:38",
+              "summary": "Gelecek yıl iki turlu yapılacak seçimin daha önce belirlenen tarihleri muhalefet partilerinin itirazı üzerine değiştirildi. Yeni tarihler 11 ve 25 Nisan oldu."
             }
           ]
         },
@@ -855,60 +463,47 @@
           "title": "Spor",
           "items": [
             {
-              "id": "a-du-s1",
-              "text": "Maradona'nın ölümüyle ilgili davada sağlık ekibinden 6 kişiye hapis cezası verildi",
+              "id": "r17-18",
+              "text": "UEFA Başkanı Ceferin: Rusya'nın men edilmesi için siyasi baskı gördük",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefa-baskani-ceferin-rusyanin-men-edilmesi-icin-siyasi-baski-gorduklerini-soyledi/4168242"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/uefa-baskani-ceferin-den-olay-itiraf-rusya-nin-men-edilmesi-icin-siyasi-baski-altindaydik-3937243"
+                }
+              ],
+              "time": "12:18",
+              "summary": "UEFA Başkanı Aleksander Ceferin, Rusya'nın futbol turnuvalarından men edilmesi sürecinde \"siyasi baskı\" altında kaldıklarını açıkladı."
+            },
+            {
+              "id": "o-du-spo40",
+              "text": "NBA'de Quickley'nin 40 sayısı Raptors'a Wizards karşısında yetmedi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/nbade-quickleynin-40-sayisi-raptorsa-wizards-karsisinda-galibiyet-getirmedi/4168061"
+                }
+              ],
+              "time": "10:30",
+              "summary": "Amerikan Basketbol Ligi'nde (NBA) Toronto Raptors, deplasmanda Washington Wizards'a 109-102 yenildi. Raptors'ta Immanuel Quickley 40 sayı attı."
+            },
+            {
+              "id": "o-du-spo42",
+              "text": "Arjantin'de Maradona davasında 6 kişi suçlu bulundu, ağır cezalar verildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
                   "url": "https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753"
-                },
-                {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
                 }
               ],
-              "time": "21:36"
-            },
-            {
-              "id": "du-spo-51",
-              "text": "Manchester City'nin mali kuralları ihlaliyle ilgili karar ocakta açıklanacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/manchester-citynin-mali-kurallari-ihlaliyle-ilgili-karar-ocak-ayinda-aciklanacak/4166943"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/manchester-city-icin-kritik-karar-ocak-ayinda-aciklanacak-3936886"
-                }
-              ],
-              "time": "11:22"
-            },
-            {
-              "id": "du-spo-33",
-              "text": "NBA'de Klay Thompson, kariyerinde 3 bin üç sayı isabetine ulaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/nbade-klay-thompson-kariyerinde-3-bin-uc-sayi-isabetine-ulasti/4166841"
-                }
-              ],
-              "time": "10:41"
-            },
-            {
-              "id": "du-spo-32",
-              "text": "Neymar, Santos ile sözleşmesini 2027 sonuna kadar uzattı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/neymar-santos-ile-sozlesmesini-2027-sonuna-kadar-uzatti/4166802"
-                }
-              ],
-              "time": "10:23"
+              "time": "09:18",
+              "summary": "Diego Maradona'nın ölümüyle ilgili Arjantin'deki davada karar çıktı. Maradona'nın tıbbi ekibinden altı kişi mahkûm edildi."
             }
           ]
         },
@@ -917,40 +512,17 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "a-du-e1",
-              "text": "S&P Global, Nvidia'nın kredi notunu düşürdü",
+              "id": "r17-17",
+              "text": "ABD ekonomisi bu yılın üçüncü çeyreğinde yüzde 4,3 büyüdü",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757"
                 }
               ],
-              "time": "21:16"
-            },
-            {
-              "id": "e-du-e1",
-              "text": "Gazprom, 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi/4167648"
-                }
-              ],
-              "time": "19:49"
-            },
-            {
-              "id": "a-du-e2",
-              "text": "AB'nin Rusya'dan LNG ithalatı kasımda yüzde 84 arttı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abnin-rusyadan-lng-ithalati-kasimda-yuzde-84-artti/4167356"
-                }
-              ],
-              "time": "15:41"
+              "time": "16:35",
+              "summary": "Rakam, ABD'de yılın üçüncü çeyreğine ait büyüme verisini gösteriyor. Haber Anadolu Ajansı'nda bugün 16:35'te yayımlandı."
             }
           ]
         },
@@ -959,80 +531,82 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
-              "id": "e-du-b1",
-              "text": "İsrail, Hollanda merkezli yapay zeka şirketi Nebius ile 778 milyon dolarlık anlaşma imzaladı",
+              "id": "r23-6",
+              "text": "Axios: Yapay zekadaki gelişmeler kriptografi sistemlerinin ömrünü kısaltıyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor/4168624"
                 }
               ],
-              "time": "17:56"
+              "time": "15:18",
+              "summary": "Axios'un haberine göre yapay zekadaki gelişmeler modern kriptografi sistemlerinin ömrünü kısaltıyor. Güvenlik şirketlerinin bu sistemleri yenilemek için 6 aydan kısa süresi olduğu öne sürüldü."
             },
             {
-              "id": "e-du-b2",
-              "text": "Nvidia CEO'su Huang, ABD'nin yapay zekada küresel payının yüzde 90 olmasını istiyor",
+              "id": "p-du-21",
+              "text": "Almanya, TikTok'a Avrupa ortaklığı için görüşme çağrısı yaptı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-ceosu-huang-abdnin-yapay-zekada-dunyada-yuzde-90-paya-ulasmasini-istiyor/4167482"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/almanyadan-tiktoka-avrupa-ortakligi-icin-gorusme-cagrisi/4168454"
                 }
               ],
-              "time": "17:07"
+              "time": "13:51",
+              "summary": "Almanya Kültür ve Medyadan Sorumlu Devlet Bakanı Wolfram Weimer, TikTok'u Avrupa operasyonlarında çoğunluk kontrolünün Avrupalı yatırımcılara devrine ilişkin görüşmeleri başlatmaya çağırdı."
             },
             {
-              "id": "a-du-b1",
-              "text": "Palantir ortağı Lonsdale: Yapay zeka ABD'nin ileri imalatta Çin'e yetişmesine yardım edecek",
+              "id": "r17-19",
+              "text": "Çin'de yapay zekâ kullanıcı sayısı 711 milyona ulaştı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/palantir-ortagi-lonsdalee-gore-yapay-zeka-abdnin-ileri-imalatta-cine-yetismesine-yardim-edecek/4167448"
+                  "url": "https://www.aa.com.tr/tr/dunya/cinde-yapay-zeka-kullanici-sayisi-711-milyona-ulasti/4168448"
                 }
               ],
-              "time": "16:47"
+              "time": "13:44",
+              "summary": "AA'nın aktardığına göre Çin'de yapay zeka kullanıcı sayısı geçen yılın sonuna kıyasla yüzde 18,1 arttı."
             },
             {
-              "id": "du-bil-60",
-              "text": "Ifo: Almanya dijitalleşmede geride kalıyor",
+              "id": "o-du-bil-av",
+              "text": "Avustralya, siber saldırılarda Çin yapımı yapay zeka yazılımı kullanıldığını inceliyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldirilarda-cin-menseli-yapay-zeka-destekli-yazilimin-kullanildigini-degerlendiriyor/4168099"
                 }
               ],
-              "time": "14:53"
+              "time": "10:59",
+              "summary": "Avustralya hükümeti, son dönemde kamu kuruluşlarını da etkileyen siber saldırıları düzenleyen suç çetelerinin Çin menşeli, yapay zeka destekli ARTEX yazılımını kullandığını değerlendiriyor."
             },
             {
-              "id": "du-bil-38",
-              "text": "Yapay zeka İngiltere'nin kamu maliyesinde 110 milyar sterlinlik açığa yol açabilir",
+              "id": "o-du-bil43",
+              "text": "SpaceX, Starship ve itici roketiyle \"çifte yakalama\" gerçekleştirdi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ingilterenin-kamu-maliyesinde-110-milyar-sterlinlik-aciga-yol-acabilir/4166782"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905"
                 }
               ],
-              "time": "10:11"
+              "time": "00:58",
+              "summary": "ABD merkezli SpaceX, 16. Starship test uçuşunda uzay aracı ile itici roketini fırlatma kulesinin mekanik kollarıyla yakaladı."
             },
             {
-              "id": "du-bil-50",
-              "text": "Anthropic, Claude Opus ve Sonnet modellerinin yeni sürümlerini tanıttı",
+              "id": "o-du-bil45",
+              "text": "Nobel ödüllü bilim insanı Hinton, yapay zekaya vergi getirilmesini önerdi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/anthropic-claude-un-yeni-surumlerini-tanitti-3936863"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
                 }
               ],
-              "time": "03:13"
+              "time": "23:43",
+              "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın kitlesel işsizliğe yol açabileceğini ve hükümetlerin vergi tabanını kaybedebileceğini söyledi. Hinton'a göre hükümetler yapay zekayı vergilendirmenin yolunu bulmak zorunda kalacak."
             }
           ]
         },
@@ -1041,16 +615,46 @@
           "title": "Kültür ve sanat",
           "items": [
             {
-              "id": "du-kul-39",
-              "text": "Harry Potter dizisinin dünya galası Londra'da yapıldı",
+              "id": "r17-20",
+              "text": "Kanye West, 2027'nin ilk konserini Abu Dabi'de verecek",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/harry-potter-dizisinin-dunya-galasi-londrada-yapildi/4166126"
+                  "url": "https://www.aa.com.tr/tr/kultur/kanye-west-2027nin-ilk-konserini-abu-dabide-verecek/4168770"
                 }
               ],
-              "time": "16:48"
+              "time": "16:40",
+              "summary": "Müzik dünyasında \"Ye\" adıyla tanınan ABD'li rapçi Kanye West, 2 Ocak 2027'de Birleşik Arap Emirlikleri'nin başkenti Abu Dabi'de konser verecek."
+            },
+            {
+              "id": "p-du-22",
+              "text": "Güney Kore, insan katkısı ağırlıklı yapay zekâ şarkılarına telif hakkı tanıyacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/guney-korede-insan-katkisinin-agirlikli-oldugu-yapay-zeka-destekli-sarkilara-telif-hakki-taninacak/4168164"
+                }
+              ],
+              "time": "11:20",
+              "summary": "Güney Kore'de, yapım sürecinde yapay zekadan yararlanılan şarkılar insan katkısı ağırlıklı olduğu sürece telif hakkı kapsamında tescil edilebilecek. Uygulama 4 Ocak 2027'de başlıyor."
+            },
+            {
+              "id": "o-du-kul46",
+              "text": "Clint Eastwood 96 yaşında öldü; ailesi huzur içinde yaşamını yitirdiğini bildirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "DW",
+                  "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director"
+                }
+              ],
+              "time": "07:01"
             }
           ]
         },
@@ -1059,32 +663,32 @@
           "title": "Tarihte bugün",
           "items": [
             {
-              "id": "a-du-t1",
-              "text": "1894: Fransa'da Yüzbaşı Dreyfus haksız yere vatana ihanetten mahkûm edildi.",
+              "id": "b-du-t1",
+              "text": "1986: Voyager uçağı, yakıt ikmali yapmadan dünyanın çevresini dolaşan ilk uçak oldu.",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/December_22"
+                  "url": "https://en.wikipedia.org/wiki/December_23"
                 },
                 {
                   "title": "History",
-                  "url": "https://www.history.com/this-day-in-history/december-22/dreyfus-affair-begins-in-france"
+                  "url": "https://www.history.com/this-day-in-history/december-23/voyager-completes-global-flight"
                 }
               ]
             },
             {
-              "id": "a-du-t2",
-              "text": "1864: General Sherman, Savannah'ın ele geçirilişini Lincoln'e Noel hediyesi olarak bildirdi.",
+              "id": "b-du-t2",
+              "text": "1823: \"Noel'den Önceki Gece\" şiiri Troy Sentinel gazetesinde isimsiz olarak yayımlandı.",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/December_22"
+                  "url": "https://en.wikipedia.org/wiki/December_23"
                 },
                 {
                   "title": "History",
-                  "url": "https://www.history.com/this-day-in-history/december-22/sherman-presents-lincoln-with-a-christmas-gift"
+                  "url": "https://www.history.com/this-day-in-history/december-23/a-visit-from-st-nicholas-poem-first-published"
                 }
               ]
             }

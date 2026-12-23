@@ -275,6 +275,9 @@ def denetle(b):
                         hata.append(f"{ad}: kaynak adı veya https adresi eksik")
                     elif not any(c.isdigit() for c in url.path):
                         uyari.append(f"{ad}: link haber sayfası değil gibi: {k['url']}")
+                if (s.get("id") not in OZETSIZ and not m.get("summary") and not HASSAS.search(m.get("text", ""))
+                        and not m.get("text", "").lower().startswith("söylenti")):
+                    uyari.append(f"{ad}: özet yok")
     if not idler:
         hata.append("bülten boş")
     return hata, uyari

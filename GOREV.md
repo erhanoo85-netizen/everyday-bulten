@@ -2,6 +2,10 @@
 
 Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her biri öncekinin üzerine yazar); 20:00 ve 23:00 (aksam; 23:00 20:00'ninkinin üzerine yazar). Kullanıcılar kategori seçebildiği için, doğrulanmış haber varsa her bölgede her kategoriye (spor ve ekonomi dahil) madde koy; doğrulanamayanla doldurma. Bu depoda yalnızca `docs/<slot>.json` değişir.
 
+## Zorunlu: her haber maddesine özet
+- Her haber maddesine `summary` alanı yaz (kurallar aşağıda "Özet" maddesinde). Önceki bültenden taşıdığın maddeler dahil: özeti olmayan maddeye ekle. İstisnalar: hassas haber (ölüm, tutuklama/soruşturma/suç, sağlık), söylenti, Tarihte bugün, Günün köşesi.
+- Denetim betiği özetsiz haber maddesi için "UYARI ... özet yok" yazar; bu uyarıları özet ekleyerek gider. Raporda özetli madde sayısını yaz.
+
 ## Her koşu tam taramadır
 - Aynı slot az önce yayımlanmış olsa bile yalnızca yeni gelişmeleri ekleyip bırakma: bütün kategorileri ve spor beslemelerini yeniden tara, aşağıdaki hedefleri tek tek say.
 - Raporda her bölge ve kategori için madde sayısını ve denetimin sildiği maddeleri yaz.

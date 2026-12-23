@@ -4,8 +4,8 @@
     "id": "2026-12-23-ogle",
     "date": "2026-12-23",
     "slot": "ogle",
-    "generatedAt": "2026-12-23T14:10:00+03:00",
-    "publishedAt": "2026-12-23T14:10:00+03:00"
+    "generatedAt": "2026-12-23T17:04:00+03:00",
+    "publishedAt": "2026-12-23T17:04:00+03:00"
   },
   "regions": [
     {
@@ -13,126 +13,44 @@
       "title": "Türkiye",
       "sections": [
         {
-          "id": "son-dakika",
-          "title": "Son dakika",
-          "items": [
-            {
-              "id": "p-tu-1",
-              "text": "Konya'da kısmen çöken binada ölü sayısı 3'e yükseldi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binada-can-kaybi-3e-yukseldi/4168182"
-                },
-                {
-                  "title": "DHA",
-                  "url": "https://www.dha.com.tr/gundem/konyada-kismen-coken-binada-olu-sayisi-3e-cikti-bilirkisi-heyeti-inceleme-baslatti-3005686"
-                }
-              ],
-              "time": "11:33"
-            },
-            {
-              "id": "o-tu-son1",
-              "text": "Bakan Göktaş: İkinci çocuk için doğum yardımı 2 bin lira olacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/bakan-goktas-ikinci-cocuk-icin-dogum-yardimini-2-bin-lira-yapiyoruz/4168038"
-                }
-              ],
-              "time": "10:13"
-            }
-          ]
-        },
-        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
             {
-              "id": "p-tu-2",
-              "text": "Adalet Bakanı Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin \"Tayfun Kahraman\" kararını değerlendirdi",
+              "id": "r17-2",
+              "text": "Rus turistlerin tatil tercihlerinde Türkiye liderliğini korudu",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254"
+                  "url": "https://www.aa.com.tr/tr/gundem/rus-turistlerin-tatil-tercihlerinde-turkiye-liderligini-korudu/4168743"
                 }
               ],
-              "time": "12:24"
+              "time": "16:31"
             },
             {
-              "id": "p-tu-3",
-              "text": "İstanbul'da ramazan ayı hazırlık ve koordinasyon toplantısı yapıldı",
+              "id": "r17-1",
+              "text": "Adalet Bakanı Gürlek: 13. Yargı Paketi'ni Adalet Komisyonu'na göndereceğiz",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/istanbulda-ramazan-ayi-hazirlik-ve-koordinasyon-toplantisi-duzenlendi/4168186"
+                  "url": "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-13-yargi-paketini-adalet-komisyonuna-gonderecegiz/4168722"
                 }
               ],
-              "time": "11:37"
+              "time": "16:17"
             },
             {
-              "id": "p-tu-4",
-              "text": "Van'daki depremlerin ardından uzmanlar yapı stoku konusunda uyardı",
+              "id": "r17-3",
+              "text": "Ticaret Bakanı Bolat, \"Made in EU\" düzenlemesini AK Parti milletvekillerine anlattı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-uzmanlardan-yapi-stoku-uyarisi/4168147"
+                  "url": "https://www.aa.com.tr/tr/gundem/ticaret-bakani-bolat-made-in-eu-duzenlemesine-iliskin-ak-parti-milletvekillerini-bilgilendirdi/4168592"
                 }
               ],
-              "time": "11:14"
-            },
-            {
-              "id": "p-tu-5",
-              "text": "Antalya yılbaşına hazır",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/milyonlarca-turisti-agirlayan-antalya-yilbasina-hazir/4168123"
-                }
-              ],
-              "time": "11:07"
-            },
-            {
-              "id": "o-tu-gun3",
-              "text": "Doğu Anadolu'da sulak alanlar buzla kaplandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-sulak-alanlar-buzla-kaplandi/4168049"
-                }
-              ],
-              "time": "10:18"
-            },
-            {
-              "id": "o-tu-gun2",
-              "text": "Van'da depremden etkilenenler için barınma ve altyapı çalışmaları sürüyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-barinma-ve-altyapi-calismalari-suruyor/4168043"
-                }
-              ],
-              "time": "10:15"
-            },
-            {
-              "id": "o-tu-gun4",
-              "text": "Çevreyi kirletenlere 2027'de verilecek cezalar belli oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/cevreyi-kirletenlere-2027de-verilecek-cezalar-belli-oldu/4168036"
-                }
-              ],
-              "time": "10:12"
+              "time": "15:14"
             }
           ]
         },
@@ -140,6 +58,30 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "r17-4",
+              "text": "Dışişleri Bakanı Fidan, eski KKTC Başbakanı Üstel ile Ankara'da görüştü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591"
+                }
+              ],
+              "time": "15:07"
+            },
+            {
+              "id": "r17-5",
+              "text": "Cumhurbaşkanı Erdoğan: Bölgemizdeki her ülke için huzur, barış ve istikrar istiyoruz",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-bolgemizdeki-her-ulke-icin-huzur-baris-ve-istikrar-istiyoruz/4168501"
+                }
+              ],
+              "time": "14:13"
+            },
             {
               "id": "p-tu-6",
               "text": "İçişleri Bakanı Çiftçi: Terörsüz Türkiye sürecinin her aşamasını değerlendireceğiz",
@@ -151,18 +93,6 @@
                 }
               ],
               "time": "13:08"
-            },
-            {
-              "id": "p-tu-7",
-              "text": "Cumhurbaşkanı Erdoğan: Türkiye, barışın mücadelesini veriyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/-cumhurbaskani-erdogan-turkiye-barisin-mucadelesini-veriyor/4168172"
-                }
-              ],
-              "time": "11:24"
             }
           ]
         },
@@ -170,6 +100,62 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "r17-10",
+              "text": "Galatasaray Çağdaş Faktoring'in başantrenörlüğüne Ekrem Memnun getirildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoringin-basantrenorluk-gorevine-ekrem-memnun-getirildi/4168771"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-de-ekrem-memnun-donemi-3937287"
+                }
+              ],
+              "time": "16:41"
+            },
+            {
+              "id": "r17-8",
+              "text": "Fenerbahçe Başkan Vekili Göktürk görevinden istifa etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-baskan-vekili-gokturk-gorevinden-istifa-etti/4168655"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/son-dakika-fenerbahce-baskan-vekili-baris-gokturk-istifa-etti-3937268"
+                }
+              ],
+              "time": "15:39"
+            },
+            {
+              "id": "r17-9",
+              "text": "Gençlerbirliği, Ziraat Türkiye Kupası'nda son 16 turuna yükseldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4168650"
+                }
+              ],
+              "time": "15:36"
+            },
+            {
+              "id": "r17-11",
+              "text": "Hamdi Ulukaya: Chobani'nin Fenerbahçe'ye desteği sürecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168164"
+                }
+              ],
+              "time": "11:48"
+            },
             {
               "id": "p-tu-12",
               "text": "Anadolu Efes, EuroLeague'de bu gece Maccabi Tel Aviv deplasmanında",
@@ -257,6 +243,30 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "r17-6",
+              "text": "Aksa Jeneratör, Gulf Power'ın hisselerinin yüzde 51'ini almak için anlaşma imzaladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168709"
+                }
+              ],
+              "time": "16:03"
+            },
+            {
+              "id": "r17-7",
+              "text": "QNB Türkiye Genel Müdürü Tan, net faiz marjında iyileşmenin sürmesini bekliyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/qnb-turkiye-genel-muduru-tan-net-faiz-marjinda-iyilesmenin-surmesini-bekliyor/4168535"
+                }
+              ],
+              "time": "14:50"
+            },
+            {
               "id": "p-tu-8",
               "text": "TMB Başkanı Eren'den AB'ye \"Made in EU\" düzenlemesi için uyarı",
               "unverified": false,
@@ -267,66 +277,6 @@
                 }
               ],
               "time": "13:39"
-            },
-            {
-              "id": "o-tu-eko8",
-              "text": "5G abone sayısı Türkiye nüfusunun yarısını aştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/5g-abone-sayisi-turkiye-nufusunun-yarisini-asti/4168079"
-                }
-              ],
-              "time": "10:41"
-            },
-            {
-              "id": "o-tu-eko9",
-              "text": "Güven endeksi aralıkta inşaat ve hizmet sektöründe arttı, perakendede azaldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/guven-endeksi-aralikta-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi/4168057"
-                }
-              ],
-              "time": "10:25"
-            },
-            {
-              "id": "o-tu-eko10",
-              "text": "TCMB aralık ayı Hanehalkı Beklenti Anketi'ni yayımladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-aralik-ayi-hanehalki-beklenti-anketini-yayimladi/4168050"
-                }
-              ],
-              "time": "10:19"
-            },
-            {
-              "id": "o-tu-eko11",
-              "text": "TCMB Sektörel Enflasyon Beklentileri'ni yayımladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-sektorel-enflasyon-beklentilerini-yayimladi/4168046"
-                }
-              ],
-              "time": "10:18"
-            },
-            {
-              "id": "o-tu-eko12",
-              "text": "Ticaret Bakanlığı 11 ayda 1,4 milyonun üzerinde ürün denetledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-11-ayda-1-4-milyonun-uzerinde-urun-denetledi/4168035"
-                }
-              ],
-              "time": "10:11"
             }
           ]
         },
@@ -451,6 +401,27 @@
           ]
         },
         {
+          "id": "tarihte-bugun",
+          "title": "Tarihte bugün",
+          "items": [
+            {
+              "id": "r17-24",
+              "text": "1876: Osmanlı'nın ilk anayasası Kanun-i Esasi ilan edildi, I. Meşrutiyet başladı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Vikipedi",
+                  "url": "https://tr.wikipedia.org/wiki/23_Aral%C4%B1k"
+                },
+                {
+                  "title": "TBMM",
+                  "url": "https://www.tbmm.gov.tr/kurumsal-tarihce"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "gunun-kosesi",
           "title": "Günün köşesi",
           "items": [
@@ -504,6 +475,22 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "r17-12",
+              "text": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankeri alev aldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-3-petrol-tankeri-daha-alev-aldi/4168492"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+                }
+              ],
+              "time": "14:34"
+            },
+            {
               "id": "p-du-13",
               "text": "Rusya, Noel ateşkesinden saatler önce Ukrayna'ya saldırı düzenledi",
               "unverified": false,
@@ -518,18 +505,6 @@
                 }
               ],
               "time": "13:15"
-            },
-            {
-              "id": "o-du-son28",
-              "text": "İran: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri patladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-patladi/4168075"
-                }
-              ],
-              "time": "10:40"
             }
           ]
         },
@@ -537,6 +512,22 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "r17-23",
+              "text": "Nepal, Suriye'de İsrail ateşiyle öldürülen BM barış gücü askerlerinin cenazelerini aldı",
+              "unverified": false,
+              "time": "15:58",
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal"
+                }
+              ]
+            },
             {
               "id": "p-du-16",
               "text": "Bulgaristan'ın Varna kentinde grip nedeniyle uzaktan eğitime geçildi",
@@ -560,50 +551,6 @@
                 }
               ],
               "time": "13:38"
-            },
-            {
-              "id": "p-du-14",
-              "text": "Lübnan Başbakanı Selam, Hizbullah destekçilerinin yol kapatmasını eleştirdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-hizbullah-destekcilerinin-protestolarina-fitne-uyarisi/4168358"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-"
-                }
-              ],
-              "time": "12:59"
-            },
-            {
-              "id": "p-du-15",
-              "text": "Kuzey Kore, Japonya'nın askerî güçlenmesini \"pervasız\" diyerek eleştirdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
-                },
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says"
-                }
-              ],
-              "time": "11:12"
-            },
-            {
-              "id": "o-du-gun31",
-              "text": "Avustralya aşırı sıcakların yol açtığı orman yangınlarıyla mücadele ediyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor/4168077"
-                }
-              ],
-              "time": "10:40"
             }
           ]
         },
@@ -611,6 +558,34 @@
           "id": "politika",
           "title": "Politika",
           "items": [
+            {
+              "id": "r17-14",
+              "text": "Trump, Küba'da silah üretimi saptanırsa askerî müdahale olabileceğini söyledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilecegini-soyledi/4168678"
+                }
+              ],
+              "time": "15:49"
+            },
+            {
+              "id": "r17-22",
+              "text": "Trump: Eisenkot görüşmesinin ardından İran'a yeni askerî harekât planı yok",
+              "unverified": false,
+              "time": "13:59",
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+                },
+                {
+                  "title": "NPR",
+                  "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+                }
+              ]
+            },
             {
               "id": "p-du-18",
               "text": "Fransa Dışişleri Bakanı Barrot: Önceliğimiz Ukrayna hava sahasını korumak",
@@ -634,30 +609,6 @@
                 }
               ],
               "time": "13:31"
-            },
-            {
-              "id": "o-du-pol35",
-              "text": "Kırgızistan'da cumhurbaşkanlığı seçim kampanyası başladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/kirgizistan-da-cumhurbaskanligi-secim-kampanya-sureci-basladi/4168108"
-                }
-              ],
-              "time": "11:02"
-            },
-            {
-              "id": "o-du-pol36",
-              "text": "ABD'li kongre üyeleri, BAE'li Nusseibeh'in BM Genel Sekreterliği adaylığına karşı çıktı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-kongre-uyeleri-baeli-nusseibehin-bm-genel-sekreterligi-adayligina-karsi-cikilmasini-talep-etti/4168052"
-                }
-              ],
-              "time": "10:19"
             }
           ]
         },
@@ -665,6 +616,22 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "r17-18",
+              "text": "UEFA Başkanı Ceferin: Rusya'nın men edilmesi için siyasi baskı gördük",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/uefa-baskani-ceferin-rusyanin-men-edilmesi-icin-siyasi-baski-gorduklerini-soyledi/4168242"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/uefa-baskani-ceferin-den-olay-itiraf-rusya-nin-men-edilmesi-icin-siyasi-baski-altindaydik-3937243"
+                }
+              ],
+              "time": "12:18"
+            },
             {
               "id": "o-du-spo40",
               "text": "NBA'de Quickley'nin 40 sayısı Raptors'a Wizards karşısında yetmedi",
@@ -696,6 +663,18 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "r17-17",
+              "text": "ABD ekonomisi bu yılın üçüncü çeyreğinde yüzde 4,3 büyüdü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757"
+                }
+              ],
+              "time": "16:35"
+            },
+            {
               "id": "p-du-20",
               "text": "Rusya, ocak ayında benzin ithalatını sürdürecek",
               "unverified": false,
@@ -724,6 +703,18 @@
                 }
               ],
               "time": "13:51"
+            },
+            {
+              "id": "r17-19",
+              "text": "Çin'de yapay zekâ kullanıcı sayısı 711 milyona ulaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/cinde-yapay-zeka-kullanici-sayisi-711-milyona-ulasti/4168448"
+                }
+              ],
+              "time": "13:44"
             },
             {
               "id": "o-du-bil-av",
@@ -767,6 +758,18 @@
           "id": "kultur-sanat",
           "title": "Kültür ve sanat",
           "items": [
+            {
+              "id": "r17-20",
+              "text": "Kanye West, 2027'nin ilk konserini Abu Dabi'de verecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/kanye-west-2027nin-ilk-konserini-abu-dabide-verecek/4168770"
+                }
+              ],
+              "time": "16:40"
+            },
             {
               "id": "p-du-22",
               "text": "Güney Kore, insan katkısı ağırlıklı yapay zekâ şarkılarına telif hakkı tanıyacak",

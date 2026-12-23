@@ -17,6 +17,8 @@ BOLGELER = ["turkiye", "dunya"]
 KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat", "tarihte-bugun", "gunun-kosesi"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
+OZET_EN_UZUN = 400
+OZETSIZ = {"tarihte-bugun", "gunun-kosesi"}
 EN_ESKI = timedelta(hours=72)
 SON_DAKIKA_SAAT = 6      # "son-dakika" yalnızca bu kadar saat içindeki haberi taşır
 KATEGORI_TAVANI = 12     # bölge başına kategori başına en fazla madde (en yeniler kalır)
@@ -98,6 +100,29 @@ def kural_hatalari(m, kategori):
     return hata
 
 
+def ozet_temizle(m, kategori):
+    """Kurala uymayan özeti siler (madde kalır). Silindiyse nedeni döner."""
+    ozet = m.get("summary")
+    if ozet is None:
+        return None
+    neden = None
+    if not isinstance(ozet, str) or not ozet.strip():
+        neden = "boş"
+    elif len(ozet) > OZET_EN_UZUN:
+        neden = f"{OZET_EN_UZUN} karakterden uzun"
+    elif kategori in OZETSIZ:
+        neden = "bu kategoride özet yok"
+    elif HASSAS.search(m.get("text", "")) or HASSAS.search(ozet):
+        neden = "hassas haberde özet yok"
+    elif m.get("text", "").lower().startswith("söylenti"):
+        neden = "söylentide özet yok"
+    elif ingilizce_mi(ozet):
+        neden = "Türkçe değil"
+    if neden:
+        del m["summary"]
+    return neden
+
+
 def tdk_hatasi(url):
     """TDK sözlük sayfası betikle açılır; kelime, TDK'nın kendi veri servisinden doğrulanır."""
     kelime = urllib.parse.unquote(urlparse(url).path.rstrip("/").split("/")[-1])
@@ -174,6 +199,9 @@ def sorunlu_maddeler(b, ag=True):
             sorunlu[m.get("id")] = nedenler
         else:
             m["sources"] = kalan
+            ozet_neden = ozet_temizle(m, kategori)
+            if ozet_neden:
+                print("ÖZET SİLİNDİ", m.get("id"), "-", ozet_neden)
     return sorunlu
 
 

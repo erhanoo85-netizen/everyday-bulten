@@ -4,8 +4,8 @@
     "id": "2026-12-23-aksam",
     "date": "2026-12-23",
     "slot": "aksam",
-    "generatedAt": "2026-12-23T20:10:00+03:00",
-    "publishedAt": "2026-12-23T20:10:00+03:00"
+    "generatedAt": "2026-12-23T23:05:00+03:00",
+    "publishedAt": "2026-12-23T23:05:00+03:00"
   },
   "regions": [
     {
@@ -16,6 +16,45 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "v23-2",
+              "text": "Bakan Ersoy, 2027 turizm sezonu için Moskova'da temaslarda bulundu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/kultur-ve-turizm-bakani-ersoy-rusyada-temaslarda-bulundu/4169096"
+                }
+              ],
+              "time": "21:37",
+              "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2027 turizm sezonuna yönelik hazırlıklar kapsamında Rusya'nın başkenti Moskova'da temaslarda bulundu."
+            },
+            {
+              "id": "v23-1",
+              "text": "AFAD: Van'daki depremlerin ardından 1601 personel çalışma yürütüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086"
+                }
+              ],
+              "time": "21:26",
+              "summary": "AFAD, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından müdahale ve iyileştirme çalışmalarının sürdüğünü bildirdi. Çalışmalarda toplam 1601 personel görev yapıyor."
+            },
+            {
+              "id": "v23-3",
+              "text": "Dışişleri Bakanı Fidan bazı büyükelçilikler için yeni görevleri tebliğ etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012"
+                }
+              ],
+              "time": "20:04",
+              "summary": "Dışişleri Bakanı Hakan Fidan, bazı büyükelçilik ve daimi temsilcilikler için yeni görevleri tebliğ etti."
+            },
             {
               "id": "v20-2",
               "text": "\"2026 Yılının Kelimesi/Kavramı\" için 5 aday halk oylamasına açıldı",
@@ -71,9 +110,45 @@
           ]
         },
         {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "v23-4",
+              "text": "TBMM, Türk Devletleri Teşkilatı Sivil Koruma Mekanizması anlaşmasını kabul etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/turk-devletleri-teskilatina-iliskin-anlasmanin-onaylanmasinin-uygun-bulunduguna-dair-kanun-teklifi-tbmmde-kabul-edildi/4169017"
+                }
+              ],
+              "time": "20:07",
+              "summary": "TBMM Genel Kurulu, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının Kurulmasına İlişkin Anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifini kabul etti."
+            }
+          ]
+        },
+        {
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "v23-5",
+              "text": "Galatasaray, Ziraat Türkiye Kupası'nda Muş Spor'u 7-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/galatasaray-mussporu-farkli-yendi/4169158"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/galatasaray-mus-spor-mac-sonucu-iste-gs-mus-spor-maci-ozeti-ve-golleri-ziraat-turkiye-kupasi-3937142"
+                }
+              ],
+              "time": "22:38",
+              "summary": "Kupanın 5. turunda oynanan maçı kazanan Galatasaray son 16 turuna yükseldi. Berat Luş ve Renato Nhaga ikişer gol attı."
+            },
             {
               "id": "v20-6",
               "text": "Konyaspor, Mohamed, Colley ve Gonçalves ile yolları ayırıyor",
@@ -203,6 +278,19 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
+              "id": "o-tu-bil22",
+              "text": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858"
+                }
+              ],
+              "time": "00:00",
+              "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde, Türkiye Bilişim Derneği'nin düzenlediği ödül töreninde kazananlar belli oldu."
+            },
+            {
               "id": "p-tu-9",
               "text": "ASELSAN, yarım asırlık birikimini uzay sistemlerine taşıyor",
               "unverified": false,
@@ -227,19 +315,6 @@
               ],
               "time": "01:32",
               "summary": "Van'da girişimci üç genç, görme engellilerin yön bulma, engelleri fark etme, para tanıma ve metin okuma gibi ihtiyaçlarını kolaylaştıracak bir sistem geliştirdi. Sistem, akıllı gözlük ile sesli asistandan oluşuyor."
-            },
-            {
-              "id": "o-tu-bil22",
-              "text": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858"
-                }
-              ],
-              "time": "00:00",
-              "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde, Türkiye Bilişim Derneği'nin düzenlediği ödül töreninde kazananlar belli oldu."
             }
           ]
         },
@@ -247,6 +322,45 @@
           "id": "kultur-sanat",
           "title": "Kültür ve sanat",
           "items": [
+            {
+              "id": "o-tu-kul25",
+              "text": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850"
+                }
+              ],
+              "time": "23:51",
+              "summary": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası 22 Aralık gecesi İstanbul'da yapıldı."
+            },
+            {
+              "id": "o-tu-kul26",
+              "text": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
+                }
+              ],
+              "time": "21:20",
+              "summary": "Geleneksel Türk tiyatrosunun anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek \"Sahne Senin - Bir Meddahın İzinde\" programıyla yaşatılacak."
+            },
+            {
+              "id": "v23-7",
+              "text": "1. Uluslararası Filistin Filmleri Festivali'nde \"Umutsuz Alkış\" izleyiciyle buluştu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/filistinli-yonetmen-omar-saleh-1-uluslararasi-filistin-filmleri-festivaline-konuk-oldu/4169084"
+                }
+              ],
+              "time": "21:20",
+              "summary": "Festival, Türkiye'de tamamı Filistin konulu filmlerden oluşan ilk kısa film festivali. Yönetmen Omar Saleh konuk oldu."
+            },
             {
               "id": "o-tu-kul27",
               "text": "Fotoğraf sanatçısı Süleyman Gündüz'ün eserleri Sakarya'da sanatseverlerle buluştu",
@@ -259,6 +373,19 @@
               ],
               "time": "20:51",
               "summary": "Fotoğraf sanatçısı ve eski milletvekili Süleyman Gündüz'ün \"Bir Ömür, Bin Tanıklık\" adlı retrospektif sergisi Sakarya'da açıldı. Sergi, Büyükşehir Belediyesi'nin etkinlikleri kapsamında Ofis Sanat Merkezi'nde."
+            },
+            {
+              "id": "v23-6",
+              "text": "121 yıllık Osmanlı saray saati restore edilip Saraybosna'ya getirildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/121-yillik-osmanli-saray-saati-turkiyede-restore-edilerek-saraybosnaya-getirildi/4168982"
+                }
+              ],
+              "time": "19:17",
+              "summary": "İstanbul'da 1905'te üretildiği bilinen saat, uzun yıllardır Saraybosna'da korunuyordu. Çalışmayan saat, Dolmabahçe Sarayı'ndaki uzmanların restorasyonuyla yeniden işler hale getirildi."
             },
             {
               "id": "p-tu-10",
@@ -298,32 +425,6 @@
               ],
               "time": "09:02",
               "summary": "Dışişleri Bakanlığı'nın hazırladığı \"Söz ve Mühür\" Türk Diplomasi Tarihi Sergisi, Cumhurbaşkanlığı Millet Kütüphanesi'nde ziyarete açıldı."
-            },
-            {
-              "id": "o-tu-kul25",
-              "text": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850"
-                }
-              ],
-              "time": "23:51",
-              "summary": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası 22 Aralık gecesi İstanbul'da yapıldı."
-            },
-            {
-              "id": "o-tu-kul26",
-              "text": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
-                }
-              ],
-              "time": "21:20",
-              "summary": "Geleneksel Türk tiyatrosunun anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek \"Sahne Senin - Bir Meddahın İzinde\" programıyla yaşatılacak."
             }
           ]
         },
@@ -463,6 +564,23 @@
           "title": "Spor",
           "items": [
             {
+              "id": "v23-8",
+              "text": "Al Nassr, Al Ahli'yi 3-1 yenerek Suudi Arabistan Süper Kupası'nı kazandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup"
+                }
+              ],
+              "time": "22:33",
+              "summary": "Al Jazeera'ya göre finalde Cristiano Ronaldo da gol attı ve kupayı Al Nassr formasıyla kaldırdı."
+            },
+            {
               "id": "r17-18",
               "text": "UEFA Başkanı Ceferin: Rusya'nın men edilmesi için siyasi baskı gördük",
               "unverified": false,
@@ -531,6 +649,19 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
+              "id": "o-du-bil45",
+              "text": "Nobel ödüllü bilim insanı Hinton, yapay zekaya vergi getirilmesini önerdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
+                }
+              ],
+              "time": "23:43",
+              "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın kitlesel işsizliğe yol açabileceğini ve hükümetlerin vergi tabanını kaybedebileceğini söyledi. Hinton'a göre hükümetler yapay zekayı vergilendirmenin yolunu bulmak zorunda kalacak."
+            },
+            {
               "id": "r23-6",
               "text": "Axios: Yapay zekadaki gelişmeler kriptografi sistemlerinin ömrünü kısaltıyor",
               "unverified": false,
@@ -594,19 +725,6 @@
               ],
               "time": "00:58",
               "summary": "ABD merkezli SpaceX, 16. Starship test uçuşunda uzay aracı ile itici roketini fırlatma kulesinin mekanik kollarıyla yakaladı."
-            },
-            {
-              "id": "o-du-bil45",
-              "text": "Nobel ödüllü bilim insanı Hinton, yapay zekaya vergi getirilmesini önerdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
-                }
-              ],
-              "time": "23:43",
-              "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın kitlesel işsizliğe yol açabileceğini ve hükümetlerin vergi tabanını kaybedebileceğini söyledi. Hinton'a göre hükümetler yapay zekayı vergilendirmenin yolunu bulmak zorunda kalacak."
             }
           ]
         },

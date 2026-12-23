@@ -4,8 +4,8 @@
     "id": "2026-12-23-ogle",
     "date": "2026-12-23",
     "slot": "ogle",
-    "generatedAt": "2026-12-23T17:04:00+03:00",
-    "publishedAt": "2026-12-23T17:04:00+03:00"
+    "generatedAt": "2026-12-23T17:20:00+03:00",
+    "publishedAt": "2026-12-23T17:20:00+03:00"
   },
   "regions": [
     {
@@ -26,7 +26,8 @@
                   "url": "https://www.aa.com.tr/tr/gundem/rus-turistlerin-tatil-tercihlerinde-turkiye-liderligini-korudu/4168743"
                 }
               ],
-              "time": "16:31"
+              "time": "16:31",
+              "summary": "Rusya Turizm Endüstrisi Birliği, Türkiye'nin Rus turistlerin yurt dışında en çok tercih ettiği ülke olma konumunu koruduğunu bildirdi. Birliğe göre Çin ikinci sıraya yükseldi."
             },
             {
               "id": "r17-1",
@@ -38,7 +39,8 @@
                   "url": "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-13-yargi-paketini-adalet-komisyonuna-gonderecegiz/4168722"
                 }
               ],
-              "time": "16:17"
+              "time": "16:17",
+              "summary": "Adalet Bakanı Akın Gürlek, hazırlıkları süren 13. Yargı Paketi'nde bir kısım önemli düzenlemeler bulunduğunu söyledi. Paket, Adalet Komisyonu'na gönderilecek."
             },
             {
               "id": "r17-3",
@@ -47,10 +49,24 @@
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/ticaret-bakani-bolat-made-in-eu-duzenlemesine-iliskin-ak-parti-milletvekillerini-bilgilendirdi/4168592"
+                  "url": "https://www.aa.com.tr/tr/gundem/ticaret-bakani-bolat-made-in-eu-duzenlemesine-iliskin-ak-parti-milletvekillerini-bilgilendirdi/4168609"
                 }
               ],
-              "time": "15:14"
+              "time": "15:14",
+              "summary": "Bolat, AB'nin \"Made in EU\" düzenlemesini AK Parti milletvekillerine anlattı. Müteahhitler Birliği (TMB) ve ASKON da düzenlemenin Türk firmalarını dışlayabileceği uyarısı yaptı."
+            },
+            {
+              "id": "r23-1",
+              "text": "MEB, uzman öğretmenlik ve başöğretmenlik başvurularının 30 Aralık'ta başlayacağını duyurdu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520"
+                }
+              ],
+              "time": "14:36",
+              "summary": "Milli Eğitim Bakanlığı'nın yayımladığı, öğretmenlik mesleği kariyer basamaklarında ilerlemeye ilişkin kılavuza göre uzman öğretmenlik ve başöğretmenlik eğitim programlarına başvurular 30 Aralık'ta başlayacak."
             }
           ]
         },
@@ -68,7 +84,8 @@
                   "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591"
                 }
               ],
-              "time": "15:07"
+              "time": "15:07",
+              "summary": "Dışişleri Bakanı Hakan Fidan, eski KKTC Başbakanı Ünal Üstel ile Ankara'da görüştü. Görüşme Anadolu Ajansı'na göre öğleden sonra gerçekleşti."
             },
             {
               "id": "r17-5",
@@ -77,22 +94,11 @@
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-bolgemizdeki-her-ulke-icin-huzur-baris-ve-istikrar-istiyoruz/4168501"
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-bolgemizdeki-her-ulke-icin-huzur-baris-ve-istikrar-istiyoruz/4168480"
                 }
               ],
-              "time": "14:13"
-            },
-            {
-              "id": "p-tu-6",
-              "text": "İçişleri Bakanı Çiftçi: Terörsüz Türkiye sürecinin her aşamasını değerlendireceğiz",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386"
-                }
-              ],
-              "time": "13:08"
+              "time": "14:13",
+              "summary": "Cumhurbaşkanı Erdoğan, Türkiye'nin kendisi için istediği kadar bölgesindeki her ülke için de huzur, barış ve istikrar istediğini söyledi."
             }
           ]
         },
@@ -114,7 +120,8 @@
                   "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-de-ekrem-memnun-donemi-3937287"
                 }
               ],
-              "time": "16:41"
+              "time": "16:41",
+              "summary": "Galatasaray Çağdaş Faktoring Kadın Basketbol Takımı'nda başantrenörlük görevine Ekrem Memnun getirildi. Takım bugün daha önce başantrenör Frederic Dusart ile yolların ayrıldığını duyurmuştu."
             },
             {
               "id": "r17-8",
@@ -130,7 +137,8 @@
                   "url": "https://www.haberturk.com/spor/son-dakika-fenerbahce-baskan-vekili-baris-gokturk-istifa-etti-3937268"
                 }
               ],
-              "time": "15:39"
+              "time": "15:39",
+              "summary": "Fenerbahçe Kulübü Başkan Vekili Barış Göktürk, görevinden istifa ettiğini kendisi açıkladı."
             },
             {
               "id": "r17-9",
@@ -142,7 +150,8 @@
                   "url": "https://www.aa.com.tr/tr/spor/genclerbirligi-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4168650"
                 }
               ],
-              "time": "15:36"
+              "time": "15:36",
+              "summary": "Ziraat Türkiye Kupası 5. eleme turunda Gençlerbirliği, deplasmanda Bandırmaspor'u 2-0 yendi. Kırmızı-siyahlı ekip bu skorla son 16 turuna yükseldi."
             },
             {
               "id": "r17-11",
@@ -151,10 +160,11 @@
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168164"
+                  "url": "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168201"
                 }
               ],
-              "time": "11:48"
+              "time": "11:48",
+              "summary": "Chobani Yönetim Kurulu Başkanı Hamdi Ulukaya, Fenerbahçe'ye desteğinin süreceğini belirtti. Hürriyet'e göre Ulukaya, kendisinin ve Chobani'nin desteğinin koşulsuz olduğunu söyledi."
             },
             {
               "id": "p-tu-12",
@@ -170,7 +180,8 @@
                   "url": "https://www.haberturk.com/spor/anadolu-efes-euroleague-de-maccabi-tel-aviv-e-konuk-olacak-3937181"
                 }
               ],
-              "time": "11:28"
+              "time": "11:28",
+              "summary": "Anadolu Efes, EuroLeague'in 19. haftasında bu akşam İsrail temsilcisi Maccabi Tel Aviv'e konuk olacak."
             },
             {
               "id": "p-tu-11",
@@ -186,7 +197,8 @@
                   "url": "https://www.haberturk.com/spor/galatasaray-mus-spor-kulubu-maci-canli-anlatim-gs-musspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-iste-ilk-11-ler-ve-mac-kadrosu-3937142"
                 }
               ],
-              "time": "11:18"
+              "time": "11:18",
+              "summary": "Ziraat Türkiye Kupası 5. eleme turunda Galatasaray, bu akşam sahasında 2. Lig Beyaz Grup ekiplerinden Muşspor ile karşılaşacak."
             },
             {
               "id": "o-tu-spo16",
@@ -198,7 +210,8 @@
                   "url": "https://www.aa.com.tr/tr/spor/gaziantep-fk-turkiye-kupasinda-yarin-balikesirsporu-konuk-edecek/4168010"
                 }
               ],
-              "time": "09:43"
+              "time": "09:43",
+              "summary": "Gaziantep FK, Ziraat Türkiye Kupası'nın 5. eleme turunda Nesine 3. Lig ekiplerinden Balıkesirspor ile karşılaşacak."
             },
             {
               "id": "o-tu-spo17",
@@ -210,7 +223,8 @@
                   "url": "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990"
                 }
               ],
-              "time": "09:16"
+              "time": "09:16",
+              "summary": "Arca Çorum FK, Ziraat Türkiye Kupası 5. eleme turunda Göztepe ile karşı karşıya gelecek."
             },
             {
               "id": "o-tu-spo18",
@@ -222,7 +236,8 @@
                   "url": "https://www.aa.com.tr/tr/spor/besiktas-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4167991"
                 }
               ],
-              "time": "09:16"
+              "time": "09:16",
+              "summary": "Beşiktaş, Ziraat Türkiye Kupası 5. eleme turunda Nesine 3. Lig takımlarından Eskişehirspor'u ağırlayacak."
             },
             {
               "id": "o-tu-spo19",
@@ -234,7 +249,8 @@
                   "url": "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981"
                 }
               ],
-              "time": "09:07"
+              "time": "09:07",
+              "summary": "Trendyol 1. Lig ekiplerinden Ankara Keçiörengücü, Ziraat Türkiye Kupası 5. eleme turunda sahasında Trendyol Süper Lig temsilcisi Kocaelispor ile oynayacak."
             }
           ]
         },
@@ -252,7 +268,8 @@
                   "url": "https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168709"
                 }
               ],
-              "time": "16:03"
+              "time": "16:03",
+              "summary": "Anlaşmayla Türk enerji ekipmanı üreticisi Aksa Jeneratör, Suudi Arabistan merkezli Gulf Power'da çoğunluk hissesine sahip olacak. Anlaşma, Anadolu Ajansı'nın haberine göre bugün imzalandı."
             },
             {
               "id": "r17-7",
@@ -264,7 +281,8 @@
                   "url": "https://www.aa.com.tr/tr/ekonomi/qnb-turkiye-genel-muduru-tan-net-faiz-marjinda-iyilesmenin-surmesini-bekliyor/4168535"
                 }
               ],
-              "time": "14:50"
+              "time": "14:50",
+              "summary": "QNB Türkiye Genel Müdürü Ömür Tan, 2027'de faiz indirimleriyle birlikte net faiz marjındaki iyileşmenin hızlanmasını beklediklerini söyledi. Tan, AA'nın \"Bankacılık Söyleşileri\" kapsamında konuştu."
             },
             {
               "id": "p-tu-8",
@@ -276,7 +294,8 @@
                   "url": "https://www.aa.com.tr/tr/ekonomi/tmb-baskani-erenden-abye-made-in-eu-duzenlemesine-iliskin-uyari/4168439"
                 }
               ],
-              "time": "13:39"
+              "time": "13:39",
+              "summary": "TMB Başkanı Eren, Avrupa ülkeleri eskiyen altyapılarını yenilerken Türk müteahhitlerinin AB kamu alımları pazarından dışlanmasının yatırımların rekabetçi maliyetle yapılmasını zorlaştıracağını bildirdi."
             }
           ]
         },
@@ -294,7 +313,8 @@
                   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsanin-yarim-asirlik-birikimi-uzayda-gokbagina-donusuyor/4168247"
                 }
               ],
-              "time": "12:20"
+              "time": "12:20",
+              "summary": "ASELSAN'ın haberleşme alanındaki yarım asra yaklaşan birikimi, GÖKBAĞI Haberleşme Uydu Takımı'na yansıyor. AA'ya göre proje yurt içinde ve dışında stratejik kazanımlar sağlayacak."
             },
             {
               "id": "o-tu-bil21",
@@ -306,7 +326,8 @@
                   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923"
                 }
               ],
-              "time": "01:32"
+              "time": "01:32",
+              "summary": "Van'da girişimci üç genç, görme engellilerin yön bulma, engelleri fark etme, para tanıma ve metin okuma gibi ihtiyaçlarını kolaylaştıracak bir sistem geliştirdi. Sistem, akıllı gözlük ile sesli asistandan oluşuyor."
             },
             {
               "id": "o-tu-bil22",
@@ -318,7 +339,8 @@
                   "url": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858"
                 }
               ],
-              "time": "00:00"
+              "time": "00:00",
+              "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde, Türkiye Bilişim Derneği'nin düzenlediği ödül töreninde kazananlar belli oldu."
             }
           ]
         },
@@ -336,7 +358,8 @@
                   "url": "https://www.aa.com.tr/tr/kultur/16nci-yuzyila-ait-7-iznik-cinisinin-abdden-turkiyeye-iadesi-saglandi/4168223"
                 }
               ],
-              "time": "12:05"
+              "time": "12:05",
+              "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, New York'ta müzayedeye çıkarılan 16. yüzyıla ait 7 İznik çinisinin Türkiye'ye iadesinin sağlandığını bildirdi."
             },
             {
               "id": "o-tu-kul23",
@@ -348,7 +371,8 @@
                   "url": "https://www.aa.com.tr/tr/kultur/sarikaya-roma-hamaminin-tarihine-dijital-teknolojiyle-isik-tutuluyor/4168030"
                 }
               ],
-              "time": "10:07"
+              "time": "10:07",
+              "summary": "Yozgat'ın Sarıkaya ilçesindeki Roma Hamamı UNESCO Dünya Mirası Geçici Listesi'nde yer alıyor. Yapının tarihsel ve mimari gelişimini aydınlatmak için arkeolojik ve mimari belgeleme çalışmaları yapıldı."
             },
             {
               "id": "o-tu-kul24",
@@ -360,7 +384,8 @@
                   "url": "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979"
                 }
               ],
-              "time": "09:02"
+              "time": "09:02",
+              "summary": "Dışişleri Bakanlığı'nın hazırladığı \"Söz ve Mühür\" Türk Diplomasi Tarihi Sergisi, Cumhurbaşkanlığı Millet Kütüphanesi'nde ziyarete açıldı."
             },
             {
               "id": "o-tu-kul25",
@@ -372,7 +397,8 @@
                   "url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850"
                 }
               ],
-              "time": "23:51"
+              "time": "23:51",
+              "summary": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası 22 Aralık gecesi İstanbul'da yapıldı."
             },
             {
               "id": "o-tu-kul26",
@@ -384,7 +410,8 @@
                   "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
                 }
               ],
-              "time": "21:20"
+              "time": "21:20",
+              "summary": "Geleneksel Türk tiyatrosunun anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek \"Sahne Senin - Bir Meddahın İzinde\" programıyla yaşatılacak."
             },
             {
               "id": "o-tu-kul27",
@@ -396,7 +423,8 @@
                   "url": "https://www.aa.com.tr/tr/kultur/fotograf-sanatcisi-suleyman-gunduzun-eserleri-sakaryada-sanatseverlerle-bulustu/4167706"
                 }
               ],
-              "time": "20:51"
+              "time": "20:51",
+              "summary": "Fotoğraf sanatçısı ve eski milletvekili Süleyman Gündüz'ün \"Bir Ömür, Bin Tanıklık\" adlı retrospektif sergisi Sakarya'da açıldı. Sergi, Büyükşehir Belediyesi'nin etkinlikleri kapsamında Ofis Sanat Merkezi'nde."
             }
           ]
         },
@@ -475,6 +503,19 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "r23-2",
+              "text": "Irak'ın Basra Limanı'nda iki petrol tankerine İHA ile saldırı düzenlendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168823"
+                }
+              ],
+              "time": "17:05",
+              "summary": "İki petrol tankerinin Basra Limanı açıklarında insansız hava aracıyla saldırıya uğradığı bildirildi. Haber, Anadolu Ajansı'nın akışında 16:44'te ilk kez yer aldı."
+            },
+            {
               "id": "r17-12",
               "text": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankeri alev aldı",
               "unverified": false,
@@ -488,23 +529,8 @@
                   "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
                 }
               ],
-              "time": "14:34"
-            },
-            {
-              "id": "p-du-13",
-              "text": "Rusya, Noel ateşkesinden saatler önce Ukrayna'ya saldırı düzenledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire"
-                }
-              ],
-              "time": "13:15"
+              "time": "14:34",
+              "summary": "Açıklamayı İran ordusu yaptı; Euronews, Devrim Muhafızları'nın da üç tankerin mayına çarptıktan sonra patladığını söylediğini aktardı."
             }
           ]
         },
@@ -538,7 +564,25 @@
                   "url": "https://www.aa.com.tr/tr/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi/4168456"
                 }
               ],
-              "time": "13:51"
+              "time": "13:51",
+              "summary": "Bulgaristan'ın Karadeniz kıyısındaki Varna'da grip ve Kovid-19 vakalarındaki artış nedeniyle salgın ilan edildi. Öğrenciler, tatil öncesi son üç okul günü için uzaktan eğitime geçti."
+            },
+            {
+              "id": "r23-3",
+              "text": "Lübnan Başbakanı Selam, Beyrut'ta yolları kapatan Hizbullah destekçilerini eleştirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-hizbullah-destekcilerinin-protestolarina-fitne-uyarisi/4168358"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-"
+                }
+              ],
+              "time": "13:48",
+              "summary": "Hizbullah destekçileri Beyrut'ta yolları kapatarak protesto düzenledi. Başbakan Selam, bu eylemleri eleştirdi."
             },
             {
               "id": "p-du-17",
@@ -550,7 +594,8 @@
                   "url": "https://www.aa.com.tr/tr/dunya/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor/4168437"
                 }
               ],
-              "time": "13:38"
+              "time": "13:38",
+              "summary": "AA'ya göre Avrupa'da grip salgını etkisini artırıyor. Kovid-19 ve bronşiolit vakalarındaki artış da hastanelerde yoğunluğa yol açtı."
             }
           ]
         },
@@ -568,7 +613,21 @@
                   "url": "https://www.aa.com.tr/tr/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilecegini-soyledi/4168678"
                 }
               ],
-              "time": "15:49"
+              "time": "15:49",
+              "summary": "Trump, Küba'da askerî adım gerektiren \"acil bir durum\" olmadığını, ancak ülkenin silah ürettiğinin tespit edilmesi halinde askerî adım atılabileceğini belirtti."
+            },
+            {
+              "id": "r23-4",
+              "text": "Lavrov: Orta Doğu ve Kuzey Afrika'daki çatışmalar ancak diplomasiyle çözülür",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/lavrov-orta-dogu-ve-kuzey-afrikada-catismalarin-ancak-diplomasiyle-cozulecegini-belirtti/4168466"
+                }
+              ],
+              "time": "14:01",
+              "summary": "Rusya Dışişleri Bakanı Sergey Lavrov, bölgedeki çok sayıda çatışmanın ancak uluslararası hukuk temelinde siyasi ve diplomatik yöntemlerle çözülebileceğini söyledi."
             },
             {
               "id": "r17-22",
@@ -584,7 +643,8 @@
                   "title": "NPR",
                   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
                 }
-              ]
+              ],
+              "summary": "Yeni İsrail Başbakanı Eisenkot, Trump ile ilk görüşmesinde onu \"İsrail'in en iyi dostu\" olarak niteledi. Trump, görüşmenin ardından İran'a yönelik yakın bir askerî harekât planı olmadığını söyledi."
             },
             {
               "id": "p-du-18",
@@ -596,7 +656,8 @@
                   "url": "https://www.aa.com.tr/tr/dunya/fransa-disisleri-bakani-barrot-onceligimiz-ukrayna-hava-sahasini-korumak/4168441"
                 }
               ],
-              "time": "13:40"
+              "time": "13:40",
+              "summary": "Fransa Dışişleri Bakanı Jean-Noel Barrot, Rus füzelerini durdurabilecek savunma sistemlerine sahip olmak gerektiğini söyledi."
             },
             {
               "id": "p-du-19",
@@ -608,7 +669,8 @@
                   "url": "https://www.aa.com.tr/tr/dunya/almanya-ekonomi-ve-enerji-bakani-reicheden-nukleer-enerjiden-cikis-kararini-gozden-gecirme-cagrisi/4168426"
                 }
               ],
-              "time": "13:31"
+              "time": "13:31",
+              "summary": "Almanya Ekonomi ve Enerji Bakanı Katherina Reiche, ülkenin Nisan 2023'te son nükleer reaktörlerini devre dışı bırakmasıyla hayata geçen nükleerden çıkış kararının yeniden gözden geçirilmesi gerektiğini belirtti."
             }
           ]
         },
@@ -630,7 +692,8 @@
                   "url": "https://www.haberturk.com/spor/uefa-baskani-ceferin-den-olay-itiraf-rusya-nin-men-edilmesi-icin-siyasi-baski-altindaydik-3937243"
                 }
               ],
-              "time": "12:18"
+              "time": "12:18",
+              "summary": "UEFA Başkanı Aleksander Ceferin, Rusya'nın futbol turnuvalarından men edilmesi sürecinde \"siyasi baskı\" altında kaldıklarını açıkladı."
             },
             {
               "id": "o-du-spo40",
@@ -642,7 +705,8 @@
                   "url": "https://www.aa.com.tr/tr/spor/nbade-quickleynin-40-sayisi-raptorsa-wizards-karsisinda-galibiyet-getirmedi/4168061"
                 }
               ],
-              "time": "10:30"
+              "time": "10:30",
+              "summary": "Amerikan Basketbol Ligi'nde (NBA) Toronto Raptors, deplasmanda Washington Wizards'a 109-102 yenildi. Raptors'ta Immanuel Quickley 40 sayı attı."
             },
             {
               "id": "o-du-spo42",
@@ -672,7 +736,21 @@
                   "url": "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757"
                 }
               ],
-              "time": "16:35"
+              "time": "16:35",
+              "summary": "Rakam, ABD'de yılın üçüncü çeyreğine ait büyüme verisini gösteriyor. Haber Anadolu Ajansı'nda bugün 16:35'te yayımlandı."
+            },
+            {
+              "id": "r23-5",
+              "text": "IEA Başkanı Birol: 2027'de enerji işbirliklerinde \"güven\" kilit rol oynayacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-enerji-isbirliklerinin-guven-odakli-olacagini-belirtti/4168657"
+                }
+              ],
+              "time": "15:40",
+              "summary": "Uluslararası Enerji Ajansı Başkanı Fatih Birol, ABD/İsrail-İran Savaşı'nın etkilerinin 2027'de de dünya enerji piyasalarında ciddi biçimde hissedileceğini söyledi."
             },
             {
               "id": "p-du-20",
@@ -684,7 +762,8 @@
                   "url": "https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431"
                 }
               ],
-              "time": "13:34"
+              "time": "13:34",
+              "summary": "Rusya Başbakan Yardımcısı Aleksandr Novak, Ocak 2027'de benzin ithalatına devam edileceğini söyledi. Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında yeniden gözden geçirileceğini de belirtti."
             }
           ]
         },
@@ -692,6 +771,19 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "r23-6",
+              "text": "Axios: Yapay zekadaki gelişmeler kriptografi sistemlerinin ömrünü kısaltıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor/4168624"
+                }
+              ],
+              "time": "15:18",
+              "summary": "Axios'un haberine göre yapay zekadaki gelişmeler modern kriptografi sistemlerinin ömrünü kısaltıyor. Güvenlik şirketlerinin bu sistemleri yenilemek için 6 aydan kısa süresi olduğu öne sürüldü."
+            },
             {
               "id": "p-du-21",
               "text": "Almanya, TikTok'a Avrupa ortaklığı için görüşme çağrısı yaptı",
@@ -702,7 +794,8 @@
                   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/almanyadan-tiktoka-avrupa-ortakligi-icin-gorusme-cagrisi/4168454"
                 }
               ],
-              "time": "13:51"
+              "time": "13:51",
+              "summary": "Almanya Kültür ve Medyadan Sorumlu Devlet Bakanı Wolfram Weimer, TikTok'u Avrupa operasyonlarında çoğunluk kontrolünün Avrupalı yatırımcılara devrine ilişkin görüşmeleri başlatmaya çağırdı."
             },
             {
               "id": "r17-19",
@@ -714,7 +807,8 @@
                   "url": "https://www.aa.com.tr/tr/dunya/cinde-yapay-zeka-kullanici-sayisi-711-milyona-ulasti/4168448"
                 }
               ],
-              "time": "13:44"
+              "time": "13:44",
+              "summary": "AA'nın aktardığına göre Çin'de yapay zeka kullanıcı sayısı geçen yılın sonuna kıyasla yüzde 18,1 arttı."
             },
             {
               "id": "o-du-bil-av",
@@ -726,7 +820,8 @@
                   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldirilarda-cin-menseli-yapay-zeka-destekli-yazilimin-kullanildigini-degerlendiriyor/4168099"
                 }
               ],
-              "time": "10:59"
+              "time": "10:59",
+              "summary": "Avustralya hükümeti, son dönemde kamu kuruluşlarını da etkileyen siber saldırıları düzenleyen suç çetelerinin Çin menşeli, yapay zeka destekli ARTEX yazılımını kullandığını değerlendiriyor."
             },
             {
               "id": "o-du-bil43",
@@ -738,7 +833,8 @@
                   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905"
                 }
               ],
-              "time": "00:58"
+              "time": "00:58",
+              "summary": "ABD merkezli SpaceX, 16. Starship test uçuşunda uzay aracı ile itici roketini fırlatma kulesinin mekanik kollarıyla yakaladı."
             },
             {
               "id": "o-du-bil45",
@@ -750,7 +846,8 @@
                   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
                 }
               ],
-              "time": "23:43"
+              "time": "23:43",
+              "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın kitlesel işsizliğe yol açabileceğini ve hükümetlerin vergi tabanını kaybedebileceğini söyledi. Hinton'a göre hükümetler yapay zekayı vergilendirmenin yolunu bulmak zorunda kalacak."
             }
           ]
         },
@@ -768,7 +865,8 @@
                   "url": "https://www.aa.com.tr/tr/kultur/kanye-west-2027nin-ilk-konserini-abu-dabide-verecek/4168770"
                 }
               ],
-              "time": "16:40"
+              "time": "16:40",
+              "summary": "Müzik dünyasında \"Ye\" adıyla tanınan ABD'li rapçi Kanye West, 2 Ocak 2027'de Birleşik Arap Emirlikleri'nin başkenti Abu Dabi'de konser verecek."
             },
             {
               "id": "p-du-22",
@@ -780,7 +878,8 @@
                   "url": "https://www.aa.com.tr/tr/kultur/guney-korede-insan-katkisinin-agirlikli-oldugu-yapay-zeka-destekli-sarkilara-telif-hakki-taninacak/4168164"
                 }
               ],
-              "time": "11:20"
+              "time": "11:20",
+              "summary": "Güney Kore'de, yapım sürecinde yapay zekadan yararlanılan şarkılar insan katkısı ağırlıklı olduğu sürece telif hakkı kapsamında tescil edilebilecek. Uygulama 4 Ocak 2027'de başlıyor."
             },
             {
               "id": "o-du-kul46",

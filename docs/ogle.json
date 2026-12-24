@@ -4,8 +4,8 @@
     "id": "2026-12-24-ogle",
     "date": "2026-12-24",
     "slot": "ogle",
-    "generatedAt": "2026-12-24T14:05:00+03:00",
-    "publishedAt": "2026-12-24T14:05:00+03:00"
+    "generatedAt": "2026-12-24T17:15:00+03:00",
+    "publishedAt": "2026-12-24T17:15:00+03:00"
   },
   "regions": [
     {
@@ -16,6 +16,31 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "t17-1",
+              "text": "TBMM Başkanı Kurtulmuş, bazı dijital platformları milli güvenlik sorunu olarak nitelendirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-bazi-dijital-platformlarin-turkiye-icin-milli-guvenlik-sorunu-oldugunun-farkindayiz/4170087"
+                }
+              ],
+              "time": "16:44",
+              "summary": "Kurtulmuş, bazı dijital platformların Türkiye'deki reklam pastasının ana kısmını aldığını söyledi. Bunun milli güvenlik sorunu olduğunun farkında olduklarını belirtti."
+            },
+            {
+              "id": "t17-2",
+              "text": "Sağlık Bakanlığı: Solunum yolu enfeksiyonlarındaki artış mevsimsel, salgın yok",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/saglik-bakanligindan-grip-vakalarina-iliskin-aciklama/4169969"
+                }
+              ],
+              "time": "15:17"
+            },
             {
               "id": "d14-1",
               "text": "Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı Aliyev ile telefonda görüştü",
@@ -41,32 +66,6 @@
               ],
               "time": "13:23",
               "summary": "Heyelan Sinop'un Türkeli ilçesinde etkili oldu. Evlerin boşaltılması tedbir amacıyla yapıldı."
-            },
-            {
-              "id": "d14-3",
-              "text": "Aile ve Sosyal Hizmetler ile Kültür ve Turizm bakanlıkları işbirliği protokolleri imzaladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakanligi-ile-kultur-ve-turizm-bakanligi-arasinda-isbirligi-protokolleri-imzalandi/4169677"
-                }
-              ],
-              "time": "12:18",
-              "summary": "Protokoller Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında imzalandı. Haberi AA duyurdu."
-            },
-            {
-              "id": "o11-1",
-              "text": "Planlı Alanlar İmar Yönetmeliği'nde mimar ve mühendislere sigorta zorunluluğu getirildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/planli-alanlar-imar-yonetmeliginde-yeni-duzenlemeler-yapildi/4169379"
-                }
-              ],
-              "time": "10:07",
-              "summary": "Bakan Kurum, yönetmelikte değişiklik yaptıklarını bildirdi. Düzenlemeler arasında mimar ve mühendislere mesleki sorumluluk sigortası zorunluluğu da yer alıyor."
             }
           ]
         },
@@ -74,6 +73,66 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "t17-10",
+              "text": "Aktürkoğlu, Kahire'de Gazzeli çocuklarla futbol oynadı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066"
+                }
+              ],
+              "time": "16:24",
+              "summary": "Fenerbahçeli Kerem Aktürkoğlu, Mısır'ın başkenti Kahire'de Gazze'den gelen yaklaşık 100 Filistinli çocukla bir araya geldi."
+            },
+            {
+              "id": "t17-12",
+              "text": "Galatasaray'da Bağımsız Yönetim Kurulu Üyesi Emin İmanov istifa etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-yonetiminde-surpriz-istifa-kapa-bildirildi-43425621"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/galatasaray-da-emin-imanov-istifa-etti-3937570"
+                }
+              ],
+              "time": "15:38",
+              "summary": "İstifa, Galatasaray Kulübü tarafından KAP'a bildirildi."
+            },
+            {
+              "id": "t17-11",
+              "text": "Trabzonspor, Brezilyalı forvet Richarlison ile 2,5+1 yıllık sözleşme imzaladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/trabzonspor-brezilyali-forvet-richarlisonu-renklerine-bagladi/4169988"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-richarlisonu-resmen-acikladi-43425555"
+                }
+              ],
+              "time": "15:29",
+              "summary": "Trabzonspor Kulübü, Brezilyalı futbolcu Richarlison de Andrade ile anlaştı. Sözleşme 2,5 yıl artı 1 yıl opsiyonlu."
+            },
+            {
+              "id": "t17-13",
+              "text": "Fenerbahçe Kulübü, Türk futbolunda köklü reform çağrısı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865"
+                }
+              ],
+              "time": "14:02",
+              "summary": "Fenerbahçe Kulübü, Türk futbolunda temel sorunlar yaşandığını savunarak köklü bir reform çağrısında bulundu."
+            },
             {
               "id": "d14-7",
               "text": "91. Büyük Atatürk Koşusu 27 Aralık'ta yapılacak",
@@ -163,6 +222,97 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "t17-4",
+              "text": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu/4169965"
+                }
+              ],
+              "time": "15:14",
+              "summary": "Trans Anadolu Doğal Gaz Boru Hattı'nın tamamının dijital ikizi oluşturuldu. Haberi AA aktardı."
+            },
+            {
+              "id": "t17-3",
+              "text": "Rosatom: Akkuyu NGS'nin ilk ünitesinde birkaç gün içinde fiziksel başlatma aşamasına geçilecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek/4169958"
+                }
+              ],
+              "time": "15:09",
+              "summary": "Açıklamayı Rosatom Genel Müdürü Aleksey Likhachev yaptı. Fiziksel başlatma, Akkuyu Nükleer Güç Santrali'nin ilk ünitesinde birkaç gün içinde başlayacak."
+            },
+            {
+              "id": "t17-5",
+              "text": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931"
+                }
+              ],
+              "time": "14:46",
+              "summary": "TCMB'nin toplam rezervleri 18 Aralık haftasında bir önceki haftaya göre yaklaşık 1 milyar 41 milyon dolar azaldı."
+            },
+            {
+              "id": "t17-6",
+              "text": "Bankacılık sektörünün kredi hacmi 29 trilyon 841,1 milyar lira oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-841-1-milyar-lira-oldu/4169900"
+                }
+              ],
+              "time": "14:29",
+              "summary": "Toplam kredi hacmi 18 Aralık itibarıyla 29 trilyon 841 milyar 90 milyon liraya yükseldi."
+            },
+            {
+              "id": "t17-7",
+              "text": "Bakan Bayraktar: Osman Gazi platformunda ilk gaz yılbaşından önce yakılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/osman-gazide-ilk-gaz-yilbasindan-once-yakilacak/4169894"
+                }
+              ],
+              "time": "14:23",
+              "summary": "Enerji Bakanı Alparslan Bayraktar, Karadeniz doğal gaz üretiminin ikinci fazı için hazırlıkların son aşamaya geldiğini söyledi. Hedef, ilk gazı yılbaşından önce yakmak."
+            },
+            {
+              "id": "t17-8",
+              "text": "Türkiye ile Özbekistan arasında 9. Dönem KEK Protokolü imzalandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-ozbekistan-arasinda-9-donem-kek-protokolu-imzalandi/4169857"
+                }
+              ],
+              "time": "13:53",
+              "summary": "İki ülke arasında ekonomik ve ticari ilişkilerin geliştirilmesine yönelik 83 maddelik yeni eylem planı kabul edildi."
+            },
+            {
+              "id": "t17-9",
+              "text": "Dağlıoğlu: \"Made in EU\" düzenlemesinin Türkiye'nin lehine olacağı konusunda umutluyum",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/daglioglu-made-in-eu-duzenlemesinin-turkiyenin-lehine-olacagi-konusunda-umutluyum/4169844"
+                }
+              ],
+              "time": "13:45",
+              "summary": "Açıklamayı Cumhurbaşkanlığı Yatırım Ofisi Başkanı Ahmet Burak Dağlıoğlu yaptı. Dağlıoğlu düzenlemenin Türkiye açısından olumlu sonuç vereceğini umduğunu belirtti."
+            },
+            {
               "id": "d14-4",
               "text": "İmalat sektöründeki 5 puanlık prim indiriminin süresi uzatıldı",
               "unverified": false,
@@ -174,32 +324,6 @@
               ],
               "time": "13:29",
               "summary": "İndirim, imalat sektöründeki işverenlerin yararlandığı 5 puanlık SGK prim indirimi. Uygulama süresi 31 Aralık 2027'ye kadar uzatıldı."
-            },
-            {
-              "id": "o11-6",
-              "text": "Türkiye'de 2025'te maddi mallara 7,7 trilyon liralık yatırım yapıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-maddi-mallara-7-7-trilyon-liralik-yatirim-gerceklestirildi/4169432"
-                }
-              ],
-              "time": "10:40",
-              "summary": "AA'nın aktardığı veriye göre 2025'te maddi mallara 7 trilyon 745 milyar liralık gayrisafi yatırım harcaması yapıldı."
-            },
-            {
-              "id": "o11-5",
-              "text": "Kalkınma Yolu Projesi'nin inşaat ve finansman mutabakat zaptı imzalandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesinin-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi/4169401"
-                }
-              ],
-              "time": "10:18",
-              "summary": "Ulaştırma ve Altyapı Bakanı Uraloğlu, mutabakat zaptını Irak Ulaştırma Bakanı Veheb Selman Muhammed ile imzaladıklarını açıkladı. Metin projenin inşaat ve finansman ayrıntılarını içeriyor."
             }
           ]
         },
@@ -207,6 +331,19 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "t17-14",
+              "text": "Türkiye'nin ilk bilgisayarı \"IBM 650\" Samsun'da sergileniyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-ilk-bilgisayari-ibm-650-samsunda-sergileniyor/4170027"
+                }
+              ],
+              "time": "15:52",
+              "summary": "Bilgisayar, Samsun Büyükşehir Belediyesi ile TÜBİTAK işbirliğiyle kurulan Samsun Bilim Merkezi ve Planetaryum'da sergileniyor."
+            },
             {
               "id": "p-tu-9",
               "text": "ASELSAN, yarım asırlık birikimini uzay sistemlerine taşıyor",
@@ -252,6 +389,45 @@
           "id": "kultur-sanat",
           "title": "Kültür ve sanat",
           "items": [
+            {
+              "id": "t17-15",
+              "text": "\"Veha\" ve \"Zero\" filmleri Rotterdam Film Festivali'ne seçildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030"
+                }
+              ],
+              "time": "15:54",
+              "summary": "İki film \"Festivaller İstanbul'da\" projesinde yer alıyor. Seçilen filmler 56. Uluslararası Rotterdam Film Festivali'nde gösterilecek."
+            },
+            {
+              "id": "t17-16",
+              "text": "Luz Casal 28 Aralık'ta İzmir'de konser verecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/piensa-en-mi-ile-hafizalara-kazinan-luz-casal-28-aralikta-izmirde-konser-verecek/4169840"
+                }
+              ],
+              "time": "13:44",
+              "summary": "İspanyol sanatçı, 50 yılı aşkın müzik kariyerinin sevilen eserlerini İzmir'de seslendirecek."
+            },
+            {
+              "id": "t17-17",
+              "text": "Diyarbakır Ulu Cami'nin taşlarındaki kitabeler kentin geçmişine ışık tutuyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/diyarbakirdaki-ulu-caminin-taslarina-islenen-asirlik-kitabeler-tarihe-isik-tutuyor/4169648"
+                }
+              ],
+              "time": "12:05",
+              "summary": "Tarihî caminin duvarlarındaki kitabeler, kentin sosyal, siyasi, ekonomik ve mimari geçmişine dair belge niteliği taşıyor."
+            },
             {
               "id": "p-tu-10",
               "text": "16. yüzyıla ait 7 İznik çinisi ABD'den Türkiye'ye iade edildi",
@@ -412,6 +588,74 @@
           "title": "Gündem",
           "items": [
             {
+              "id": "t17-21",
+              "text": "Cape Town'da gayriresmî yerleşimdeki yangında yüzlerce ev yandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas"
+                }
+              ],
+              "time": "16:18",
+              "summary": "Yangında yüzlerce ev yıkıldı. Aileler Noel arifesinde evsiz kaldı, acil durum ekipleri hasar tespiti yapıyor."
+            },
+            {
+              "id": "t17-19",
+              "text": "Singapur'da sağlık kuruluşuna yönelik siber saldırıda 1,1 milyon kişinin verisine erişildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060"
+                }
+              ],
+              "time": "16:16",
+              "summary": "Saldırı NHG Health'in sistemine yapıldı. Saldırının yapay zeka araçlarıyla gerçekleştirilmiş olabileceği değerlendiriliyor."
+            },
+            {
+              "id": "t17-18",
+              "text": "Fransa İçişleri Bakanlığının bilişim sistemi siber saldırıya uğradı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006"
+                }
+              ],
+              "time": "15:37",
+              "summary": "Saldırı, bakanlık personelinin cep telefonlarından kurumsal e-postalarına erişimini sağlayan sisteme yönelik oldu."
+            },
+            {
+              "id": "t17-23",
+              "text": "Ukrayna, Rusya'dan 251 askerin cenazesinin teslim alındığını duyurdu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyadan-251-ukraynali-askerin-cenazesinin-teslim-alindigini-duyurdu/4169976"
+                }
+              ],
+              "time": "15:24"
+            },
+            {
+              "id": "t17-20",
+              "text": "İsviçre, siber saldırı riskine karşı halka nakit para bulundurmasını önerdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/isvicreden-siber-saldiri-riskine-karsi-halka-nakit-bulundurma-tavsiyesi/4169892"
+                }
+              ],
+              "time": "14:22",
+              "summary": "Tavsiyeyi Federal Ulusal Ekonomik Tedarik Ofisi yaptı. Gerekçe, finans kuruluşlarını hedef alan siber saldırıların artması."
+            },
+            {
               "id": "d14-8",
               "text": "Rusya, Ukrayna'nın Noel ateşkesini 346 kez ihlal ettiğini bildirdi",
               "unverified": false,
@@ -427,84 +671,6 @@
               ],
               "time": "13:34",
               "summary": "Açıklamayı Rusya Savunma Bakanlığı yaptı. İki günlük Noel ateşkesi, Rusya ile Ukrayna arasında Çarşamba gecesi yürürlüğe girmişti."
-            },
-            {
-              "id": "o11-12",
-              "text": "ABD'nin doğusunda kar ve yağmur tatil dönemi uçuşlarını aksattı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdnin-bazi-eyaletlerinde-siddetli-kar-ve-yagmur-etkili-oluyor/4169449"
-                }
-              ],
-              "time": "10:49",
-              "summary": "AA, New Jersey'de şiddetli yağış uyarısı üzerine acil durum ilan edildiğini bildirdi. Bazı eyaletlerde uçuşlar iptal edildi, yollar kapandı."
-            },
-            {
-              "id": "o11-11",
-              "text": "Rusya ile Ukrayna arasında iki günlük Noel ateşkesi yürürlüğe girdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-                }
-              ],
-              "time": "10:48",
-              "summary": "Ateşkes, iki ülkenin yoğun saldırılar gerçekleştirdiği bir günün ardından başladı. BBC ateşkesin iki gün süreceğini bildirdi."
-            },
-            {
-              "id": "o11-13",
-              "text": "Pakistan'ın kuzeybatısında cenaze töreninde saldırı: en az 10 kişi öldü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/pakistanda-cenaze-toreninde-duzenlenen-intihar-saldirisinda-13-kisi-yasamini-yitirdi/4169427"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
-                }
-              ],
-              "time": "10:41"
-            }
-          ]
-        },
-        {
-          "id": "politika",
-          "title": "Politika",
-          "items": [
-            {
-              "id": "o11-14",
-              "text": "ABD'de federal yargıç, Trump'ın UCM yaptırımlarının bir kısmını anayasaya aykırı buldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdde-federal-yargic-trumpin-ucmye-yonelik-yaptirimlarini-ifade-ozgurlugune-aykiri-buldu/4169421"
-                }
-              ],
-              "time": "10:32",
-              "summary": "Yargıç, Başkan Trump'ın Uluslararası Ceza Mahkemesi'ne yönelik yaptırım kararının bir kısmının Anayasa'nın birinci maddesindeki ifade özgürlüğünü ihlal ettiğine hükmetti."
-            },
-            {
-              "id": "o11-15",
-              "text": "Senatör Sanders, İsrail'e 2,8 milyar dolarlık silah satışına karşı oylama için çalışacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdli-senator-sanders-israile-2-8-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti/4169423"
-                }
-              ],
-              "time": "10:32",
-              "summary": "ABD'li Senatör Bernie Sanders, satışın engellenmesi amacıyla oylama yapılması için uğraşacağını bildirdi."
             }
           ]
         },
@@ -562,17 +728,17 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "o11-16",
-              "text": "Rusya'nın en büyük bankası Sber kripto para işlemlerine başladı",
+              "id": "t17-24",
+              "text": "Gazprom, Çin'e doğal gaz sevkiyatında bu yıl rekor bekliyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/rus-bankasi-sber-kripto-para-islemlerine-basladi/4169456"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/gazprom-cine-dogal-gaz-sevkiyatinda-bu-yil-rekor-bekliyor/4170101"
                 }
               ],
-              "time": "10:54",
-              "summary": "Sber, müşterilerinin mobil uygulama ve internet bankacılığı üzerinden kripto para alıp satabildiğini bildirdi."
+              "time": "16:53",
+              "summary": "Gazprom Başkanı Miller, Çin'e sevkiyatın bu yıl 39,5 milyar metreküpe ulaşacağını söyledi. İkinci sevkiyat güzergahının yaklaşık bir ay içinde devreye girmesi bekleniyor."
             }
           ]
         },
@@ -580,6 +746,36 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "t17-25",
+              "text": "Hollanda'da mahkeme Meta'nın akıllı gözlüğünün satışını yasakladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/hollandada-metanin-akilli-gozlugunun-satisi-yasaklandi/4170014"
+                },
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+                }
+              ],
+              "time": "15:44",
+              "summary": "Mahkeme, özel hayatın gizliliğinin ihlal edildiği gerekçesini gösterdi. Meta kararın yanlış bir değerlendirmeye dayandığını belirterek itiraz edeceğini açıkladı."
+            },
+            {
+              "id": "r23-6",
+              "text": "Axios: Yapay zekadaki gelişmeler kriptografi sistemlerinin ömrünü kısaltıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor/4168624"
+                }
+              ],
+              "time": "15:18",
+              "summary": "Axios'un haberine göre yapay zekadaki gelişmeler modern kriptografi sistemlerinin ömrünü kısaltıyor. Güvenlik şirketlerinin bu sistemleri yenilemek için 6 aydan kısa süresi olduğu öne sürüldü."
+            },
             {
               "id": "p-du-21",
               "text": "Almanya, TikTok'a Avrupa ortaklığı için görüşme çağrısı yaptı",
@@ -605,6 +801,19 @@
               ],
               "time": "13:44",
               "summary": "AA'nın aktardığına göre Çin'de yapay zeka kullanıcı sayısı geçen yılın sonuna kıyasla yüzde 18,1 arttı."
+            },
+            {
+              "id": "t17-26",
+              "text": "Araştırma: Bilimsel yayınlarda yapay zekâ kaynaklı hayali atıflar hızla artıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/arastirmaya-gore-bilimsel-yayinlarda-yapay-zeka-kaynakli-hayali-atiflar-hizla-artiyor/4169811"
+                }
+              ],
+              "time": "13:35",
+              "summary": "Araştırmaya göre 2025'te dört büyük akademik veri tabanında 128 binden fazla var olmayan kaynağa atıf tespit edildi."
             },
             {
               "id": "o-du-bil-av",
@@ -687,19 +896,6 @@
               ],
               "time": "23:43",
               "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın kitlesel işsizliğe yol açabileceğini ve hükümetlerin vergi tabanını kaybedebileceğini söyledi. Hinton'a göre hükümetler yapay zekayı vergilendirmenin yolunu bulmak zorunda kalacak."
-            },
-            {
-              "id": "r23-6",
-              "text": "Axios: Yapay zekadaki gelişmeler kriptografi sistemlerinin ömrünü kısaltıyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor/4168624"
-                }
-              ],
-              "time": "15:18",
-              "summary": "Axios'un haberine göre yapay zekadaki gelişmeler modern kriptografi sistemlerinin ömrünü kısaltıyor. Güvenlik şirketlerinin bu sistemleri yenilemek için 6 aydan kısa süresi olduğu öne sürüldü."
             }
           ]
         },
@@ -707,6 +903,32 @@
           "id": "kultur-sanat",
           "title": "Kültür ve sanat",
           "items": [
+            {
+              "id": "r17-20",
+              "text": "Kanye West, 2027'nin ilk konserini Abu Dabi'de verecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/kanye-west-2027nin-ilk-konserini-abu-dabide-verecek/4168770"
+                }
+              ],
+              "time": "16:40",
+              "summary": "Müzik dünyasında \"Ye\" adıyla tanınan ABD'li rapçi Kanye West, 2 Ocak 2027'de Birleşik Arap Emirlikleri'nin başkenti Abu Dabi'de konser verecek."
+            },
+            {
+              "id": "t17-27",
+              "text": "Suriye'nin İdlib ilinde enkaz kaldırma sırasında tarihi kiliseye ait mozaik bulundu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/suriyenin-idlib-ilinde-enkaz-kaldirma-calismalari-sirasinda-geometrik-motifli-mozaik-bulundu/4169907"
+                }
+              ],
+              "time": "14:35",
+              "summary": "Mozaik taban geometrik motiflere sahip. Savaş enkazının kaldırılması sırasında bulundu."
+            },
             {
               "id": "p-du-22",
               "text": "Güney Kore, insan katkısı ağırlıklı yapay zekâ şarkılarına telif hakkı tanıyacak",
@@ -735,19 +957,6 @@
                 }
               ],
               "time": "07:01"
-            },
-            {
-              "id": "r17-20",
-              "text": "Kanye West, 2027'nin ilk konserini Abu Dabi'de verecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/kanye-west-2027nin-ilk-konserini-abu-dabide-verecek/4168770"
-                }
-              ],
-              "time": "16:40",
-              "summary": "Müzik dünyasında \"Ye\" adıyla tanınan ABD'li rapçi Kanye West, 2 Ocak 2027'de Birleşik Arap Emirlikleri'nin başkenti Abu Dabi'de konser verecek."
             }
           ]
         },

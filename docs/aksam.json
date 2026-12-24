@@ -4,8 +4,8 @@
     "id": "2026-12-24-aksam",
     "date": "2026-12-24",
     "slot": "aksam",
-    "generatedAt": "2026-12-24T20:14:00+03:00",
-    "publishedAt": "2026-12-24T20:14:00+03:00"
+    "generatedAt": "2026-12-24T23:15:00+03:00",
+    "publishedAt": "2026-12-24T23:15:00+03:00"
   },
   "regions": [
     {
@@ -13,9 +13,67 @@
       "title": "Türkiye",
       "sections": [
         {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "g23-1",
+              "text": "Erdoğan: KAAN'ın seri üretime esas ilk prototipi ilk uçuşunu yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-milli-muharip-ucak-kaanin-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi/4170282"
+                }
+              ],
+              "time": "20:19",
+              "summary": "Cumhurbaşkanı Erdoğan, sosyal medya hesabından yaptığı paylaşımda milli muharip uçak KAAN'ın seri üretime esas teşkil edecek ilk prototipinin bugün ilk uçuşunu gerçekleştirdiğini bildirdi."
+            }
+          ]
+        },
+        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "g23-5",
+              "text": "AK Parti'li Yalçın, Mısır'da Gazzeli çocukların okulunu ziyaret etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-gazzeli-cocuklarla-bir-araya-geldi/4170401"
+                }
+              ],
+              "time": "22:24",
+              "summary": "AK Parti Genel Başkan Yardımcısı Hasan Basri Yalçın, Kalyubiye vilayetindeki Ubur bölgesinde Gazzeli çocukların eğitim gördüğü okulu ziyaret etti. Ziyaretin amacının Mısır'daki Gazzelilere destek olmak olduğunu söyledi."
+            },
+            {
+              "id": "g23-4",
+              "text": "Erdoğan, Anayasa Mahkemesi Başkanı İnce'yi kabul etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti/4170260"
+                }
+              ],
+              "time": "19:56",
+              "summary": "Kabul, Cumhurbaşkanlığı Külliyesi'nde gerçekleşti. Görüşme basına kapalı yapıldı."
+            },
+            {
+              "id": "g23-6",
+              "text": "Milli Eğitim Akademisi sözlü sınavı 4-14 Ocak 2027'de yapılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisi-sozlesmeli-egitim-personeli-sozlu-sinavina-katilacak-adaylar-aciklandi/4170261"
+                }
+              ],
+              "time": "19:56",
+              "summary": "Sözlü sınav Ankara Başkent Öğretmenevi'nde düzenlenecek. Sınava hak kazanan adaylar, giriş belgelerini 30 Aralık'ta e-Devlet şifresiyle alabilecek."
+            },
             {
               "id": "a20-2",
               "text": "Fidan, Irak ile su alanındaki işbirliği mekanizması toplantısına başkanlık etti",
@@ -74,6 +132,40 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "g23-10",
+              "text": "Beşiktaş, Türkiye Kupası'nda Eskişehirspor'u 5-0 yendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/besiktas-eskisehirspor-maci-ne-zaman-saat-kacta-hangi-kanalda-canli-yayinlanacak-ziraat-turkiye-kupasi-3937419"
+                }
+              ],
+              "time": "22:27",
+              "summary": "Ziraat Türkiye Kupası 5. turunda Nesine 3. Lig takımı Eskişehirspor'u konuk eden Beşiktaş, maçı 5-0 kazanarak son 16 turuna yükseldi."
+            },
+            {
+              "id": "g23-11",
+              "text": "Trabzonspor, Sebatspor'u 4-1 yenerek kupada son 16'ya yükseldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/trabzonspor-4-sebat-spor-1-mac-sonucu-iste-ts-sebat-spor-maci-ozeti-ve-golleri-turkiye-kupasi-3937633"
+                }
+              ],
+              "time": "21:05",
+              "summary": "Ziraat Türkiye Kupası 5. eleme turunda Nesine 2. Lig ekibi Sebatspor'u konuk eden Trabzonspor, maçı 4-1 kazandı ve son 16 turuna yükseldi."
+            },
             {
               "id": "t17-10",
               "text": "Aktürkoğlu, Kahire'de Gazzeli çocuklarla futbol oynadı",
@@ -223,6 +315,32 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "g23-7",
+              "text": "Bakan Şimşek: Eldeki imkânlar büyük oranda emekliler için seferber edilecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-eldeki-imkanlari-buyuk-oranda-emeklilerimiz-icin-seferber-edecegiz/4170392"
+                }
+              ],
+              "time": "22:11",
+              "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, CNN Türk'te katıldığı canlı yayında ilkesel kararın verildiğini söyledi. Şimşek'e göre düzenleme kapsayıcı olacak ve bütün emeklileri kapsayacak."
+            },
+            {
+              "id": "g23-8",
+              "text": "BDDK, kredi kartlarında kullanılmayan limitlerin azaltılmasına ilişkin hükümleri kaldırdı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374"
+                }
+              ],
+              "time": "21:55",
+              "summary": "BDDK'nin yazılı açıklamasına göre 1 Nisan 2027'de yürürlüğe girecek Basel III standartlarında, bireysel kart limitlerinin kullanılmayan kısmına yüzde 10 kredi dönüşüm oranı uygulanacak. Bu nedenle ocak ayı tarihli kararın ilgili hükümleri kaldırıldı."
+            },
+            {
               "id": "a20-6",
               "text": "Ticaret Bakanlığı: AB'deki \"Made in EU\" konusunda ortak çalışmalar sürüyor",
               "unverified": false,
@@ -249,6 +367,19 @@
               "summary": "Bakan Kacır, Kalkınma Yolu Projesi kapsamında mutabakat zaptı imzalanmasına ilişkin değerlendirmelerde bulundu."
             },
             {
+              "id": "g23-9",
+              "text": "Borsa İstanbul günü yüzde 1,32 yükselişle tamamladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212"
+                }
+              ],
+              "time": "18:23",
+              "summary": "BIST 100 endeksi günü 11.094,44 puandan kapattı. Toplam işlem hacmi 91,7 milyar lira oldu; bankacılık endeksi yüzde 2,96 değer kazandı."
+            },
+            {
               "id": "a20-4",
               "text": "Kimya sektörünün ihracatı ocak-kasımda 31,7 milyar dolara ulaştı",
               "unverified": false,
@@ -267,6 +398,32 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "o-tu-bil22",
+              "text": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858"
+                }
+              ],
+              "time": "00:00",
+              "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde, Türkiye Bilişim Derneği'nin düzenlediği ödül töreninde kazananlar belli oldu."
+            },
+            {
+              "id": "g23-2",
+              "text": "KAAN'ın ilk prototipi, ilk uçuşunda 10 bin feet irtifaya ulaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-seri-uretime-esas-ilk-prototipi-ilk-ucusunda-10-bin-feet-irtifaya-ve-230-knot-surate-ulasti/4170348"
+                }
+              ],
+              "time": "21:10",
+              "summary": "Savunma Sanayii Başkanı Haluk Görgün'e göre seri üretime esas prototipin ilk uçuşu 15 dakika sürdü. Uçak bu uçuşta 230 knot sürate de ulaştı."
+            },
             {
               "id": "t17-14",
               "text": "Türkiye'nin ilk bilgisayarı \"IBM 650\" Samsun'da sergileniyor",
@@ -294,6 +451,19 @@
               "summary": "ASELSAN'ın haberleşme alanındaki yarım asra yaklaşan birikimi, GÖKBAĞI Haberleşme Uydu Takımı'na yansıyor. AA'ya göre proje yurt içinde ve dışında stratejik kazanımlar sağlayacak."
             },
             {
+              "id": "g23-3",
+              "text": "HAVELSAN sistemleri MİLGEM İ Sınıfı fırkateynlerde kullanılıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-gemiler-milli-teknolojilerle-donatiliyor/4169634"
+                }
+              ],
+              "time": "12:03",
+              "summary": "HAVELSAN'ın açıklamasına göre MİLGEM 6-12 projesindeki gemilerin inşa ve test süreçleri Anadolu, Sedef ve Sefine tersanelerinde eş zamanlı sürüyor. Gemilerde ADVENT Savaş Yönetim Sistemi yer alıyor."
+            },
+            {
               "id": "o-tu-bil21",
               "text": "Van'da üç genç, görme engelliler için yapay zekâ destekli akıllı gözlük geliştirdi",
               "unverified": false,
@@ -305,19 +475,6 @@
               ],
               "time": "01:32",
               "summary": "Van'da girişimci üç genç, görme engellilerin yön bulma, engelleri fark etme, para tanıma ve metin okuma gibi ihtiyaçlarını kolaylaştıracak bir sistem geliştirdi. Sistem, akıllı gözlük ile sesli asistandan oluşuyor."
-            },
-            {
-              "id": "o-tu-bil22",
-              "text": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858"
-                }
-              ],
-              "time": "00:00",
-              "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde, Türkiye Bilişim Derneği'nin düzenlediği ödül töreninde kazananlar belli oldu."
             }
           ]
         },
@@ -325,6 +482,45 @@
           "id": "kultur-sanat",
           "title": "Kültür ve sanat",
           "items": [
+            {
+              "id": "g23-12",
+              "text": "Rafadan Tayfa: Gordion filminin galası Ankara'da yapıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373"
+                }
+              ],
+              "time": "21:53",
+              "summary": "TRT ve ISF Studios ortak yapımı animasyon, Rafadan Tayfa serisinin altıncı sinema filmi. Film, gala ile Ankara'daki çocuk izleyicilerle buluştu."
+            },
+            {
+              "id": "o-tu-kul26",
+              "text": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
+                }
+              ],
+              "time": "21:20",
+              "summary": "Geleneksel Türk tiyatrosunun anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek \"Sahne Senin - Bir Meddahın İzinde\" programıyla yaşatılacak."
+            },
+            {
+              "id": "v23-7",
+              "text": "1. Uluslararası Filistin Filmleri Festivali'nde \"Umutsuz Alkış\" izleyiciyle buluştu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/filistinli-yonetmen-omar-saleh-1-uluslararasi-filistin-filmleri-festivaline-konuk-oldu/4169084"
+                }
+              ],
+              "time": "21:20",
+              "summary": "Festival, Türkiye'de tamamı Filistin konulu filmlerden oluşan ilk kısa film festivali. Yönetmen Omar Saleh konuk oldu."
+            },
             {
               "id": "o-tu-kul27",
               "text": "Fotoğraf sanatçısı Süleyman Gündüz'ün eserleri Sakarya'da sanatseverlerle buluştu",
@@ -363,6 +559,19 @@
               ],
               "time": "15:54",
               "summary": "İki film \"Festivaller İstanbul'da\" projesinde yer alıyor. Seçilen filmler 56. Uluslararası Rotterdam Film Festivali'nde gösterilecek."
+            },
+            {
+              "id": "g23-13",
+              "text": "Yunus Emre Enstitüsü ve Maarif Vakfı Ankara'da Mehmet Akif Ersoy paneli düzenledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/dil-edebiyat-ve-dusunce-ekseninde-mehmet-akif-ersoy-paneli-ankarada-duzenlendi/4169914"
+                }
+              ],
+              "time": "14:37",
+              "summary": "Panelde Türkiye ve Kosova'dan 24 genç bir araya geldi. Kültür ve Turizm Bakanı Ersoy, gençlerin Mehmet Akif'in eserlerini okumasının önemine dikkat çekti."
             },
             {
               "id": "t17-16",
@@ -428,45 +637,6 @@
               ],
               "time": "09:02",
               "summary": "Dışişleri Bakanlığı'nın hazırladığı \"Söz ve Mühür\" Türk Diplomasi Tarihi Sergisi, Cumhurbaşkanlığı Millet Kütüphanesi'nde ziyarete açıldı."
-            },
-            {
-              "id": "o-tu-kul25",
-              "text": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850"
-                }
-              ],
-              "time": "23:51",
-              "summary": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası 22 Aralık gecesi İstanbul'da yapıldı."
-            },
-            {
-              "id": "o-tu-kul26",
-              "text": "Meddahlık geleneği Rami Kütüphanesi'nde yeni anlatıcılarla yaşatılacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727"
-                }
-              ],
-              "time": "21:20",
-              "summary": "Geleneksel Türk tiyatrosunun anlatı biçimlerinden meddahlık, Rami Kütüphanesi'nde düzenlenecek \"Sahne Senin - Bir Meddahın İzinde\" programıyla yaşatılacak."
-            },
-            {
-              "id": "v23-7",
-              "text": "1. Uluslararası Filistin Filmleri Festivali'nde \"Umutsuz Alkış\" izleyiciyle buluştu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/filistinli-yonetmen-omar-saleh-1-uluslararasi-filistin-filmleri-festivaline-konuk-oldu/4169084"
-                }
-              ],
-              "time": "21:20",
-              "summary": "Festival, Türkiye'de tamamı Filistin konulu filmlerden oluşan ilk kısa film festivali. Yönetmen Omar Saleh konuk oldu."
             }
           ]
         },
@@ -520,6 +690,46 @@
       "title": "Dünya",
       "sections": [
         {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "g23-15",
+              "text": "İran: Hürmüz Boğazı'nda mayına çarpan petrol tankerleri alev aldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+                }
+              ],
+              "time": "21:01",
+              "summary": "İran ordusu, Hürmüz Boğazı'nın doğusunda petrol tankerlerinin deniz mayınına çarparak alev aldığını duyurdu. Açıklamada gemilerin kurallara uymadığı belirtildi."
+            },
+            {
+              "id": "g23-14",
+              "text": "Zelenskiy: Noel ateşkesi ihlallere rağmen büyük oranda tutuyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+                },
+                {
+                  "title": "NPR",
+                  "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+                }
+              ],
+              "time": "17:40",
+              "summary": "Ukrayna Devlet Başkanı Zelenskiy ve Avrupalı liderler ateşkesin uzatılması çağrısında bulundu. Rusya ve Ukrayna birbirini ateşkesi ihlal etmekle suçladı."
+            }
+          ]
+        },
+        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
@@ -554,6 +764,38 @@
               "summary": "26 madenci, Bolivya'nın kuzeyinde sel basan bir altın madeninden kurtarıldı. Haber, The Guardian ve Al Jazeera tarafından aktarıldı."
             },
             {
+              "id": "g23-16",
+              "text": "Pakistan'ın kuzeybatısında cenazede intihar saldırısı düzenlendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
+                }
+              ],
+              "time": "18:31"
+            },
+            {
+              "id": "g23-17",
+              "text": "Şam'da taksideki patlamada 3 kişi hayatını kaybetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-3-kisi-hayatini-kaybetti/4170201"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion"
+                }
+              ],
+              "time": "18:15"
+            },
+            {
               "id": "t17-21",
               "text": "Cape Town'da gayriresmî yerleşimdeki yangında yüzlerce ev yandı",
               "unverified": false,
@@ -582,6 +824,23 @@
               ],
               "time": "16:16",
               "summary": "Saldırı NHG Health'in sistemine yapıldı. Saldırının yapay zeka araçlarıyla gerçekleştirilmiş olabileceği değerlendiriliyor."
+            },
+            {
+              "id": "g23-18",
+              "text": "Peru'nun güneyindeki toprak kaymasında 60 kişi kayıp",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61"
+                }
+              ],
+              "time": "16:07",
+              "summary": "Puno bölgesinde meydana gelen toprak kaymasında araçlar çamur altında kaldı. Kurtarma ekipleri ve yakınları enkaz ve çamur arasında kayıpları arıyor."
             }
           ]
         },
@@ -639,6 +898,19 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "g23-19",
+              "text": "Trump, beyaz yakalı işlerin yurt dışına kaydırılmasına karşı memorandum imzaladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375"
+                }
+              ],
+              "time": "21:56",
+              "summary": "Memorandum, ekonomik değerlendirme ve politika önerileri hazırlanmasını öngörüyor. Metinde şirketlerin muhasebe, finans ve mühendislik gibi işlevleri yurt dışındaki ofislere kaydırmasına dikkat çekiliyor."
+            },
+            {
               "id": "a20-9",
               "text": "ABD ile Çin, ticaret ateşkesini uzatmayı kabul etti",
               "unverified": false,
@@ -654,6 +926,19 @@
               ],
               "time": "17:39",
               "summary": "BBC ve Euronews'e göre iki ülke ticaret ateşkesini altı ay uzatmak üzere anlaştı. Uzatma, çip kısıtlamaları konusundaki gerilimin sürdüğü bir dönemde duyuruldu."
+            },
+            {
+              "id": "g23-20",
+              "text": "Yunanistan'da bankalar arası ödeme sistemi işletmecisi DIAS'a siber saldırı düzenlendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi/4170146"
+                }
+              ],
+              "time": "17:31",
+              "summary": "DIAS'ın açıklamasına göre saldırı 21 Aralık sabahı tespit edildi. Sınırlı sayıda kişinin ad, soyad ve IBAN gibi kişisel verilerinin ele geçirildiği bildirildi."
             },
             {
               "id": "t17-24",
@@ -674,6 +959,19 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "o-du-bil45",
+              "text": "Nobel ödüllü bilim insanı Hinton, yapay zekaya vergi getirilmesini önerdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
+                }
+              ],
+              "time": "23:43",
+              "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın kitlesel işsizliğe yol açabileceğini ve hükümetlerin vergi tabanını kaybedebileceğini söyledi. Hinton'a göre hükümetler yapay zekayı vergilendirmenin yolunu bulmak zorunda kalacak."
+            },
             {
               "id": "t17-25",
               "text": "Hollanda'da mahkeme Meta'nın akıllı gözlüğünün satışını yasakladı",
@@ -811,19 +1109,6 @@
               ],
               "time": "00:58",
               "summary": "ABD merkezli SpaceX, 16. Starship test uçuşunda uzay aracı ile itici roketini fırlatma kulesinin mekanik kollarıyla yakaladı."
-            },
-            {
-              "id": "o-du-bil45",
-              "text": "Nobel ödüllü bilim insanı Hinton, yapay zekaya vergi getirilmesini önerdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838"
-                }
-              ],
-              "time": "23:43",
-              "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın kitlesel işsizliğe yol açabileceğini ve hükümetlerin vergi tabanını kaybedebileceğini söyledi. Hinton'a göre hükümetler yapay zekayı vergilendirmenin yolunu bulmak zorunda kalacak."
             }
           ]
         },

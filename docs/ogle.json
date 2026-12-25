@@ -4,8 +4,8 @@
     "id": "2026-12-25-ogle",
     "date": "2026-12-25",
     "slot": "ogle",
-    "generatedAt": "2026-12-25T11:10:00+03:00",
-    "publishedAt": "2026-12-25T11:10:00+03:00"
+    "generatedAt": "2026-12-25T14:10:00+03:00",
+    "publishedAt": "2026-12-25T14:10:00+03:00"
   },
   "regions": [
     {
@@ -13,28 +13,35 @@
       "title": "Türkiye",
       "sections": [
         {
-          "id": "son-dakika",
-          "title": "Son dakika",
+          "id": "gundem",
+          "title": "Gündem",
           "items": [
             {
-              "id": "x1",
-              "text": "İçişleri Bakanlığı bazı iller için sarı kodlu meteorolojik uyarı yaptı",
+              "id": "z2",
+              "text": "MEB akran zorbalığı çalışmalarıyla bu yıl 6,2 milyon öğrenciye ulaştı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537"
+                  "url": "https://www.aa.com.tr/tr/gundem/mebin-akran-zorbaligiyla-mucadele-calismalarinda-bu-yil-6-2-milyondan-fazla-ogrenciye-ulasildi/4170721"
                 }
               ],
-              "time": "07:13",
-              "summary": "Bakanlık, bazı illerde beklenen kuvvetli yağış ve fırtına nedeniyle sarı kodlu uyarı yayımladı. Uyarı kapsamındaki illerde hava koşullarına dikkat edilmesi istendi."
-            }
-          ]
-        },
-        {
-          "id": "gundem",
-          "title": "Gündem",
-          "items": [
+              "time": "11:23",
+              "summary": "Milli Eğitim Bakanlığı verilerine göre 81 ilde rehberlik ve psikolojik danışma çalışmalarıyla 6 milyon 212 bin 962 öğrenciye ulaşıldı. Çalışmalar öğrenci, öğretmen ve aileleri kapsıyor."
+            },
+            {
+              "id": "z1",
+              "text": "TOKİ bu yıl 199 bin 623 konutu hak sahiplerine teslim etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/toki-bu-yil-yaklasik-200-bin-konutu-hak-sahiplerine-teslim-etti/4170683"
+                }
+              ],
+              "time": "11:08",
+              "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı verilerine göre TOKİ'nin bugüne kadar ürettiği konut sayısı 1 milyon 770 bine ulaştı. Toplam yatırım bedeli yaklaşık 923 milyar lira oldu."
+            },
             {
               "id": "y108",
               "text": "Erzurum, Kars, Ardahan ve Ağrı'da dondurucu soğuk sürüyor",
@@ -68,6 +75,36 @@
           "title": "Spor",
           "items": [
             {
+              "id": "z5",
+              "text": "PFDK, 4 Süper Lig kulübüne para cezası verdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/pfdkden-4-super-lig-kulubune-para-cezasi/4170824"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/pfdk-den-4-super-lig-kulubune-para-cezasi-3937789"
+                }
+              ],
+              "time": "12:46",
+              "summary": "TFF'nin açıklamasına göre Trabzonspor, Başakşehir ve Göztepe'ye 280'er bin, Arca Çorum FK'ye 275 bin lira ceza verildi. Kurul bazı taraftarların elektronik bilet kartlarını da bloke etti."
+            },
+            {
+              "id": "z6",
+              "text": "Milli sporcular 2026'da 6 bin 801 madalya kazandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/milli-sporcular-2026da-2-bin-91i-altin-olmak-uzere-6-bin-801-madalya-kazandi/4170681"
+                }
+              ],
+              "time": "11:08",
+              "summary": "Gençlik ve Spor Bakanlığı verilerine göre 1 Ocak-22 Aralık arasında 2 bin 91 altın, 2 bin 48 gümüş ve 2 bin 662 bronz madalya kazanıldı."
+            },
+            {
               "id": "x8",
               "text": "Trabzonspor, Brezilyalı forvet Richarlison'u renklerine bağladı",
               "unverified": false,
@@ -83,32 +120,6 @@
               ],
               "time": "10:11",
               "summary": "Trabzonspor Kulübü, Brezilyalı futbolcu Richarlison de Andrade ile 2,5+1 yıllık sözleşme imzaladığını duyurdu."
-            },
-            {
-              "id": "x4",
-              "text": "Trendyol 1. Lig'in ilk devresinde 13 takım teknik direktör değiştirdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/trendyol-1-ligde-ilk-devrede-13-takim-teknik-direktor-degistirdi/4170509"
-                }
-              ],
-              "time": "01:10",
-              "summary": "19 haftalık ilk devrede 13 takımda toplam 18 teknik direktör ayrılığı yaşandı."
-            },
-            {
-              "id": "x5",
-              "text": "Milli sporcu İnci Göger basketbolun ardından judoda da madalya kazandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/isitme-engelli-milli-sporcu-inci-goger-basketbolun-ardindan-judoda-da-madalya-kazandi/4170503"
-                }
-              ],
-              "time": "01:06",
-              "summary": "Samsun'da yaşayan 25 yaşındaki işitme engelli milli sporcu, basketbol ve judoda katıldığı uluslararası organizasyonlarda madalya kazandı."
             }
           ]
         },
@@ -116,6 +127,32 @@
           "id": "ekonomi",
           "title": "Ekonomi",
           "items": [
+            {
+              "id": "z3",
+              "text": "Tüketici kanunundaki idari para cezaları 2027 için artırıldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi/4170879"
+                }
+              ],
+              "time": "13:28",
+              "summary": "Ticaret Bakanlığının tebliğleri Resmi Gazete'de yayımlandı ve 1 Ocak 2027'den itibaren geçerli olacak. Genel esasların ihlalinde işlem başına uygulanacak ceza 5 bin 78 lira oldu."
+            },
+            {
+              "id": "z4",
+              "text": "İkinci el araçta satış kısıtlaması 6 aydan 4 aya indirildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ikinci-el-aracta-6-aylik-satis-kisitlamasi-4-aya-indirildi-6-bin-kilometre-sarti-kaldirildi/4170747"
+                }
+              ],
+              "time": "11:35",
+              "summary": "Ticaret Bakanlığının yönetmelik değişikliği Resmi Gazete'de yayımlanarak yürürlüğe girdi. Düzenlemeyle 6 bin kilometre şartı da tamamen kaldırıldı."
+            },
             {
               "id": "y110",
               "text": "Bitcoin yeniden 50 bin dolar sınırına yaklaştı",
@@ -167,58 +204,6 @@
               ],
               "time": "10:44",
               "summary": "Bitkisel üretim, bu yıl 2025'e göre tahıllar ve diğer bitkisel ürünlerde yüzde 17,1, meyve, içecek ve baharat bitkilerinde yüzde 62,9 arttı. Sebzelerde yüzde 0,3 düşüş oldu."
-            },
-            {
-              "id": "y114",
-              "text": "Borsa İstanbul güne yükselişle başladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4170589"
-                }
-              ],
-              "time": "10:00",
-              "summary": "BIST 100 endeksi güne yüzde 0,20 yükselişle 11.116,45 puandan başladı."
-            },
-            {
-              "id": "y115",
-              "text": "DHMİ 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/dhmi-genel-mudurlugu-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak/4170582"
-                }
-              ],
-              "time": "09:50",
-              "summary": "DHMİ, taşra teşkilatında görevlendirmek üzere 52 havalimanı kurtarma ve yangınla mücadele memuru ile 30 hava trafik kontrolörü istihdam edecek. Kontrolörlerin 11'i asistan, 19'u stajyer olacak."
-            },
-            {
-              "id": "y116",
-              "text": "EPDK, 2027'de uygulanacak idari para cezalarını yüzde 27,83 artırdı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577"
-                }
-              ],
-              "time": "09:46",
-              "summary": "Enerji Piyasası Düzenleme Kurumu, doğal gaz, petrol, LPG ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yeniden belirledi."
-            },
-            {
-              "id": "y117",
-              "text": "Tüketici hakem heyetlerine başvuru limiti 237 bin liraya yükseldi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi/4170558"
-                }
-              ],
-              "time": "09:13",
-              "summary": "Tüketici hakem heyetlerine 2027 yılında yapılacak başvurular için parasal limit 237 bin liraya çıkarıldı."
             }
           ]
         },
@@ -226,6 +211,19 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "z7",
+              "text": "Teknolojik Ürün Belgesi verilen AR-GE ürünü sayısı 600'ü aştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti/4170694"
+                }
+              ],
+              "time": "11:12",
+              "summary": "Sanayi ve Teknoloji Bakanlığı, AR-GE ürünlerinin teknolojik niteliğini bu belgeyle tescil ediyor. Belgenin kamu alımlarında bu ürünlerin daha çok tercih edilmesini sağlaması hedefleniyor."
+            },
             {
               "id": "y107",
               "text": "SSB, KAAN-1'in ilk uçuşuna ait yeni görüntüleri paylaştı",
@@ -272,6 +270,62 @@
           "title": "Kültür ve sanat",
           "items": [
             {
+              "id": "x17",
+              "text": "Mehmet Akif Ersoy'u anlatan panel Ankara'da düzenlendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/dil-edebiyat-ve-dusunce-ekseninde-mehmet-akif-ersoy-paneli-ankarada-duzenlendi/4169914"
+                }
+              ],
+              "time": "14:37",
+              "summary": "Panelde konuşan Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, gençlerin Mehmet Akif'in eserlerini okumasının önemine dikkat çekti."
+            },
+            {
+              "id": "z9",
+              "text": "İstanbul Photo Awards 2027'nin jüri üyeleri açıklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/istanbul-photo-awards-2027nin-juri-uyeleri-aciklandi/4170897"
+                }
+              ],
+              "time": "13:52",
+              "summary": "Anadolu Ajansının düzenlediği yarışmanın jürisinde Carol Guzy, Yuri Kozyrev, Ami Vitale ve Muhammed Muheisen gibi isimler yer alıyor. Jüride Pulitzer ve World Press Photo ödüllü fotoğrafçılar bulunuyor."
+            },
+            {
+              "id": "x18",
+              "text": "Luz Casal 28 Aralık'ta İzmir'de konser verecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/piensa-en-mi-ile-hafizalara-kazinan-luz-casal-28-aralikta-izmirde-konser-verecek/4169840"
+                }
+              ],
+              "time": "13:44",
+              "summary": "İspanyol şarkıcı, 50 yılı aşkın müzik kariyerinin sevilen eserlerini İzmir'de seslendirecek."
+            },
+            {
+              "id": "z8",
+              "text": "Reşat Nuri Güntekin'in eserleri 1 Ocak 2027'de kamu malı oluyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/resat-nuri-cahit-sitki-ercument-ekrem-ve-mithat-cemalin-eserleri-1-ocakta-kamu-mali-oluyor/4170768"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/kultur-sanat/resat-nuri-cahit-sitki-ercument-ekrem-ve-mithat-cemal-in-eserleri-1-ocak-ta-kamu-mali-oluyor-3937765"
+                }
+              ],
+              "time": "11:52",
+              "summary": "5846 sayılı Fikir ve Sanat Eserleri Kanunu uyarınca Cahit Sıtkı Tarancı, Ercüment Ekrem Talu, Mithat Cemal Kuntay ve Hakkı Tarık Us'un eserleri de aynı tarihte kamu malı olacak. Mali hak koruması 70 yıl sürüyordu."
+            },
+            {
               "id": "x14",
               "text": "TRT ortak yapımı 'Rafadan Tayfa: Gordion' filminin galası Ankara'da yapıldı",
               "unverified": false,
@@ -309,32 +363,6 @@
               ],
               "time": "15:32",
               "summary": "Albayrak Medya'nın seyahat yayıncılığı markası Skyroad'ın bu yıl yedincisini düzenlediği yarışmada 'Dünyanın Seyahat Rotalarını Keşfet' temasıyla ödüller verildi."
-            },
-            {
-              "id": "x17",
-              "text": "Mehmet Akif Ersoy'u anlatan panel Ankara'da düzenlendi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/dil-edebiyat-ve-dusunce-ekseninde-mehmet-akif-ersoy-paneli-ankarada-duzenlendi/4169914"
-                }
-              ],
-              "time": "14:37",
-              "summary": "Panelde konuşan Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, gençlerin Mehmet Akif'in eserlerini okumasının önemine dikkat çekti."
-            },
-            {
-              "id": "x18",
-              "text": "Luz Casal 28 Aralık'ta İzmir'de konser verecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/piensa-en-mi-ile-hafizalara-kazinan-luz-casal-28-aralikta-izmirde-konser-verecek/4169840"
-                }
-              ],
-              "time": "13:44",
-              "summary": "İspanyol şarkıcı, 50 yılı aşkın müzik kariyerinin sevilen eserlerini İzmir'de seslendirecek."
             }
           ]
         },
@@ -392,6 +420,22 @@
           "title": "Son dakika",
           "items": [
             {
+              "id": "z10",
+              "text": "İsrail ordusu: Esir asker büyük olasılıkla kendi hava saldırısında öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-gazzeye-duzenledigi-hava-saldirilarinda-esir-askerini-oldurdugunu-itiraf-etti/4170791"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza"
+                }
+              ],
+              "time": "12:20"
+            },
+            {
               "id": "y101",
               "text": "Arap Koalisyonu, Husilerin Riyad bölgesine gönderdiği İHA'nın engellendiğini açıkladı",
               "unverified": false,
@@ -410,6 +454,23 @@
           "id": "gundem",
           "title": "Gündem",
           "items": [
+            {
+              "id": "z11",
+              "text": "Papa XIV. Leo Noel'de dünyaya barış çağrısı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass"
+                }
+              ],
+              "time": "12:57",
+              "summary": "Papa, Vatikan'daki Noel ayininde 'Noel barışının' dünyaya yayılması için dua etti ve belirli bir çatışmayı anmadı. Ukrayna ile Rusya arasındaki Noel ateşkesi büyük ölçüde sürüyor."
+            },
             {
               "id": "y102",
               "text": "Irak: İHA saldırıları petrol tankerlerinde 700 milyon dolardan fazla zarara yol açtı",
@@ -439,19 +500,6 @@
               ],
               "time": "10:28",
               "summary": "Fırtınalar ABD'de tatil seyahatlerinde uçuş gecikmelerine ve iptallere yol açtı. BBC'ye göre ABD ve Kanada'nın kıyı bölgeleri için sel uyarıları yürürlükte."
-            },
-            {
-              "id": "y103",
-              "text": "Trump, ABD'nin Grönland'da \"tam kontrol\" sağladığını söyledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-gronlandda-tam-kontrol-sagladiklarini-savundu/4170595"
-                }
-              ],
-              "time": "10:09",
-              "summary": "ABD Başkanı Donald Trump, ülkesinin Grönland'daki askeri varlığının genişletilmesinin önünü açan güvenlik anlaşmasının \"kalıcı\" olduğunu söyledi. Trump, adada \"tam kontrol\" sağladıklarını savundu."
             }
           ]
         },
@@ -478,6 +526,32 @@
           "id": "bilim-teknoloji",
           "title": "Bilim ve teknoloji",
           "items": [
+            {
+              "id": "x32",
+              "text": "Amazon, Avustralya'da yapay zekâ destekli bazı oyuncakların satışını kaldırmaya başladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi/4169394"
+                }
+              ],
+              "time": "13:15",
+              "summary": "AA'ya göre kaldırılan ürünler, çocukların sesli komutlarla yapay zekâ sohbet botlarıyla iletişim kurmasını sağlayan oyuncaklar."
+            },
+            {
+              "id": "x33",
+              "text": "Texas'ta mahkeme, TikTok'un eyaletin ebeveyn kontrolü yasasını ihlal ettiğine hükmetti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-mahkeme-tiktokun-texasin-ebeveyn-kontrolu-yasasi-scopeu-ihlal-ettigine-karar-verdi/4169344"
+                }
+              ],
+              "time": "12:29",
+              "summary": "Karar, ABD'nin Texas eyaletindeki mahkemeden çıktı ve eyaletin ebeveyn kontrolü yasasına ilişkin."
+            },
             {
               "id": "y106",
               "text": "Trump, çip ihracatını sınırlayan yasayı imzalayacağını söyledi",
@@ -511,32 +585,6 @@
               ],
               "time": "19:40",
               "summary": "Mahkeme, cihazların gizlilik açısından kabul edilemez risk oluşturduğunu belirtti. Meta, kararın hatalı bir değerlendirmeye dayandığını söyleyerek itiraz edeceğini duyurdu."
-            },
-            {
-              "id": "x32",
-              "text": "Amazon, Avustralya'da yapay zekâ destekli bazı oyuncakların satışını kaldırmaya başladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi/4169394"
-                }
-              ],
-              "time": "13:15",
-              "summary": "AA'ya göre kaldırılan ürünler, çocukların sesli komutlarla yapay zekâ sohbet botlarıyla iletişim kurmasını sağlayan oyuncaklar."
-            },
-            {
-              "id": "x33",
-              "text": "Texas'ta mahkeme, TikTok'un eyaletin ebeveyn kontrolü yasasını ihlal ettiğine hükmetti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-mahkeme-tiktokun-texasin-ebeveyn-kontrolu-yasasi-scopeu-ihlal-ettigine-karar-verdi/4169344"
-                }
-              ],
-              "time": "12:29",
-              "summary": "Karar, ABD'nin Texas eyaletindeki mahkemeden çıktı ve eyaletin ebeveyn kontrolü yasasına ilişkin."
             }
           ]
         },
@@ -544,6 +592,21 @@
           "id": "tarihte-bugun",
           "title": "Tarihte bugün",
           "items": [
+            {
+              "id": "z12",
+              "text": "1776: George Washington, Delaware Nehri'ni geçerek Trenton baskınını başlattı.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/December_25"
+                },
+                {
+                  "title": "History",
+                  "url": "https://www.history.com/this-day-in-history/december-25/washington-crosses-the-delaware"
+                }
+              ]
+            },
             {
               "id": "x34",
               "text": "1991: Mihail Gorbaçov, Sovyetler Birliği Devlet Başkanlığı'ndan istifa etti.",

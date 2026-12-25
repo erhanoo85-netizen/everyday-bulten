@@ -56,10 +56,12 @@ OZEL_HAYAT = re.compile(r"(ilişki|aşk|sevgili|boşan|hamile|evlen|nişan|aldat
 # Hassas haberin özeti bu ibarelerden biriyle biter (dayanılan açıklama ya da kesin karar olmadığı).
 HASSAS_IBARE = re.compile(r"(açıklamasına dayan|kesinleşmiş (bir )?(yargı )?karar (yok|bulunmu))", re.I)
 # Ölüm, suç isnadı ve sağlık: iki ayrı kaynak ya da cümlede açıklamayı yapan belli olmalı.
-HASSAS = re.compile(r"(\böldü\b|hayatını kaybet|yaşamını yitir|vefat|intihar|gözaltı|tutuklan|tutuklu|soruşturma|"
-                    r"iddianame|suçlan|operasyonda yakalan|hastaneye|ameliyat|yoğun bakım|hastalığı)", re.I)
+HASSAS = re.compile(r"(\böldü\b|öldürül|öldürd|öldüren|cinayet|katled|\bkatil\b|bıçakla|bıçaklı|silahla vur|"
+                    r"vurularak|kurşunla|cesed|ceset|hayatını kaybet|yaşamını yitir|can verdi|vefat|intihar|"
+                    r"gözaltı|tutuklan|tutuklu|soruşturma|iddianame|suçlan|şüpheli|yakalandı|operasyonda yakalan|"
+                    r"taciz|tecavüz|istismar|darp|yaraladı|hastaneye|ameliyat|yoğun bakım|hastalığı)", re.I)
 ACIKLAYAN = re.compile(r"(bakan|başsavcı|savcılı|mahkeme|valili|kaymakam|emniyet|jandarma|afad|başkanlığı|"
-                       r"sözcüsü|ailesi|hastane(si)?:|kulüb|federasyon|tff|açıkladı|duyurdu|:)", re.I)
+                       r"sözcüsü|ailesi|hastane(si)?:|kulüb|federasyon|tff|açıkladı|duyurdu|bildirdi)", re.I)
 BELIRSIZ = re.compile(r"(iddia edil|öne sürül|söylenti|kulis|olduğu konuşuluyor)", re.I)
 
 

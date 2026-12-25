@@ -2,8 +2,14 @@
 
 Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her biri öncekinin üzerine yazar); 20:00 ve 23:00 (aksam; 23:00 20:00'ninkinin üzerine yazar). Kullanıcılar kategori seçebildiği için, doğrulanmış haber varsa her bölgede her kategoriye (spor ve ekonomi dahil) madde koy; doğrulanamayanla doldurma. Bu depoda yalnızca `docs/<slot>.json` değişir.
 
+## Zorunlu: her koşu sıfırdan, yalnızca taze haber
+- Bülteni her koşuda **bu koşunun taramasından sıfırdan** kur. Mevcut `docs/*.json` dosyalarındaki maddeleri kopyalama, "keep" listesiyle taşıma. Önceki dosyaları yalnızca aynı olayı tekrar yazmamak için oku.
+- İstisna: Günün köşesi ve Tarihte bugün gün boyu aynı kalır (aşağıdaki bölümleri gör).
+- Denetim betiği, bir önceki yayında (öğle için sabah, akşam için öğle, sabah için dünkü akşam) kaynak linki geçen maddeyi "önceki sürümde yayınlandı (tekrar)" diye siler. O haberi seçme; yerine taramadaki daha yeni başlıkları al.
+- Bir kategoride taze haber yoksa kategoriyi boş bırak; eski haberle doldurma. Kısa bülten, tekrar eden bültenden iyidir.
+
 ## Zorunlu: her haber maddesine özet
-- Her haber maddesine `summary` alanı yaz (kurallar aşağıda "Özet" maddesinde). Önceki bültenden taşıdığın maddeler dahil: özeti olmayan maddeye ekle. İstisnalar: hassas haber (ölüm, tutuklama/soruşturma/suç, sağlık), söylenti, Tarihte bugün, Günün köşesi.
+- Her haber maddesine `summary` alanı yaz (kurallar aşağıda "Özet" maddesinde). İstisnalar: hassas haber (ölüm, tutuklama/soruşturma/suç, sağlık), söylenti, Tarihte bugün, Günün köşesi.
 - Denetim betiği özetsiz haber maddesi için "UYARI ... özet yok" yazar; bu uyarıları özet ekleyerek gider. Raporda özetli madde sayısını yaz.
 
 ## Her koşu tam taramadır
@@ -21,8 +27,8 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 
 ## Tarama bütçesi (hizmet ücretsiz; kullanım israf edilmez)
 - Tek tur tara: her beslemeyi bir kez çek, bir betikle yalnızca başlık, saat ve linki yazdır. Ham HTML veya XML'i ekrana dökme.
-- Kategori ve bölge başına en yeni 15 başlığa bakman yeter. Yalnızca seçtiğin haberin sayfasını aç ve sayfadan ilk 1500 karakteri oku.
-- Önceki sürümde duran maddeleri yeniden araştırma; denetim betiği linklerini kontrol eder.
+- Her beslemede en yeni **30 başlığa** bak (yalnızca son 12 saattekiler). Yalnızca seçtiğin haberin sayfasını aç ve sayfadan ilk 1500 karakteri oku.
+- Zaman aşımına uğrayan beslemeyi bir kez, daha uzun süreyle (60 sn) yeniden dene; yine açılmazsa raporda yaz.
 - Web araması yapma; beslemeler ve kaynak sayfaları yeter.
 
 ## Bilim-teknoloji ve kültür-sanat beslemeleri (her koşuda bir kez çek)
@@ -38,6 +44,13 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 
 ## Ajans ve yabancı basın beslemeleri (her koşuda bir kez çek; son-dakika ve gündemin ana kaynağı)
 - AA (Türkiye ve Dünya son dakika/gündem için ilk bakılacak): https://www.aa.com.tr/tr/rss/default?cat=guncel · https://www.aa.com.tr/tr/rss/default?cat=gundem · https://www.aa.com.tr/tr/rss/default?cat=dunya · https://www.aa.com.tr/tr/rss/default?cat=politika · https://www.aa.com.tr/tr/rss/default?cat=ekonomi
+- Türk haber siteleri (gündem, ekonomi, dünya; her koşuda bir kez çek):
+  - Hürriyet: https://www.hurriyet.com.tr/rss/gundem · https://www.hurriyet.com.tr/rss/ekonomi · https://www.hurriyet.com.tr/rss/dunya
+  - NTV (Atom biçimi, `<entry>`): https://www.ntv.com.tr/gundem.rss · https://www.ntv.com.tr/ekonomi.rss · https://www.ntv.com.tr/dunya.rss
+  - Habertürk: https://www.haberturk.com/rss/gundem.xml · https://www.haberturk.com/rss/ekonomi.xml · https://www.haberturk.com/rss/dunya.xml
+  - Sözcü: https://www.sozcu.com.tr/feeds-rss-category-gundem · https://www.sozcu.com.tr/feeds-rss-category-ekonomi
+  - Cumhuriyet: https://www.cumhuriyet.com.tr/rss/turkiye · https://www.cumhuriyet.com.tr/rss/ekonomi
+  - AA'da tek kaynakla gördüğün olay bu sitelerden birinde de varsa iki kaynak olur; ikisini de maddeye koy.
 - DHA'nın RSS'i yok; sayfasından başlık, saat ve link al: https://www.dha.com.tr/gundem (ve /ekonomi, /spor, /dunya benzeri bölümler; açılmayanı atla).
 - Yabancı basın (yalnızca Dünya bölümü, İngilizce akış): https://feeds.bbci.co.uk/news/world/rss.xml · https://rss.dw.com/xml/rss-en-world · https://www.theguardian.com/world/rss · https://feeds.npr.org/1004/rss.xml · ayrıca Al Jazeera https://www.aljazeera.com/xml/rss/all.xml, France 24 https://www.france24.com/en/rss, Euronews https://www.euronews.com/rss?level=theme&name=news
 - Yabancı haberi çevirirken metni kopyalama ve satır satır çevirme: olayı kendi kısa Türkçe cümlenle yaz (kural: tek cümle, ~80 karakter). Kaynak adı basının kendi adıdır (ör. "BBC", "DW", "The Guardian", "NPR"); link haberin kendi sayfasına gider. Sayfası okunamayan (ücretli duvar vb.) haber kaynak gösterilmez; New York Times ve Reuters kullanılmaz.
@@ -87,7 +100,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 ## Kapsam (yayından önce kontrol et)
 - Önce depodaki mevcut docs/sabah.json, docs/ogle.json ve docs/aksam.json dosyalarını (olanları) oku. Yalnızca yeni haber yayınlanır: önceki sürümden eski maddeyi taşıma; denetim betiği saati belli maddeyi pencere dışındaysa kendisi siler (aşağıdaki "Haber yaşı" bölümü). Önceki sürümü yalnızca tekrarı önlemek için oku.
 - Seçmeden önce kaynakların son dakika ve manşet sayfalarını tara; yalnızca RSS akışıyla yetinme.
-- Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi hedefle. Gündem, politika, spor ve ekonomide her bölgede **kategori başına en az 6 madde** hedefle (haber ve doğrulama varsa); pencere dar olduğu için her beslemeyi eksiksiz tara ve en yeni başlıklardan seç. Bilim-teknoloji ve kültür-sanatta 3-6 madde.
+- Türkiye ve Dünya bölümlerinin her birinde en az 1 son-dakika maddesi hedefle. Gündem, politika, spor ve ekonomide her bölgede **kategori başına en az 6 madde** hedefle (haber ve doğrulama varsa); pencere dar olduğu için her beslemeyi eksiksiz tara ve en yeni başlıklardan seç. Sayıyı eski veya önceki yayında çıkmış haberle doldurma. Bilim-teknoloji ve kültür-sanatta 3-6 madde.
 - Hedefe ulaşmak için doğrulama kuralları gevşetilmez. Ulaşamazsan eksik yayınla ve raporda nedenini yaz.
 
 ## Spor (her yayında ayrıca tara)

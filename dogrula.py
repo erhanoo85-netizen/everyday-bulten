@@ -171,7 +171,42 @@ def sayfa_hatasi(url, simdi=None):
     return None
 
 
-def sorunlu_maddeler(b, ag=True):
+def _link(url):
+    return url.split("#")[0].rstrip("/").lower()
+
+
+def onceki_linkler(yol, b):
+    """Bu bültenden hemen önce yayınlanan başka sürümün (en çok 20 saat önce) kaynak linkleri.
+
+    Öğle sabahla, akşam öğleyle, sabah dünkü akşamla karşılaştırılır. Aynı sürümün
+    gün içindeki güncellemeleri (11-14-17, 20-23) birbirinin üzerine yazdığı için sayılmaz.
+    """
+    import os
+    try:
+        ben = datetime.fromisoformat(b["edition"]["publishedAt"])
+    except (KeyError, ValueError):
+        return set()
+    klasor = os.path.dirname(os.path.abspath(yol))
+    aday = None
+    for slot in SLOTLAR:
+        p = os.path.join(klasor, f"{slot}.json")
+        if not os.path.exists(p) or os.path.abspath(p) == os.path.abspath(yol):
+            continue
+        try:
+            with open(p, encoding="utf-8") as f:
+                o = json.load(f)
+            an = datetime.fromisoformat(o["edition"]["publishedAt"])
+        except (OSError, ValueError, KeyError):
+            continue
+        if an < ben and ben - an <= timedelta(hours=20) and (aday is None or an > aday[0]):
+            aday = (an, o)
+    if not aday:
+        return set()
+    return {_link(k.get("url", "")) for r in aday[1].get("regions", []) for s in r.get("sections", [])
+            if s.get("id") not in OZETSIZ for m in s.get("items", []) for k in m.get("sources", [])}
+
+
+def sorunlu_maddeler(b, ag=True, onceki=frozenset()):
     """{madde id: [nedenler]}"""
     maddeler = [(m, s.get("id")) for r in b.get("regions", []) for s in r.get("sections", []) for m in s.get("items", [])]
     sayfalar = {}
@@ -195,6 +230,8 @@ def sorunlu_maddeler(b, ag=True):
             nedenler.append(f"metin boş veya {EN_UZUN} karakterden uzun")
         if m.get("unverified"):
             nedenler.append("doğrulanmamış haber yayınlanmaz")
+        if kategori not in OZETSIZ and any(_link(k.get("url", "")) in onceki for k in m.get("sources", [])):
+            nedenler.append("önceki sürümde yayınlandı (tekrar)")
         if nedenler:
             sorunlu[m.get("id")] = nedenler
         else:
@@ -287,7 +324,7 @@ if __name__ == "__main__":
     yol = sys.argv[-1]
     with open(yol, encoding="utf-8") as dosya:
         bulten = json.load(dosya)
-    sorunlu = sorunlu_maddeler(bulten, ag="--baglantisiz" not in sys.argv)
+    sorunlu = sorunlu_maddeler(bulten, ag="--baglantisiz" not in sys.argv, onceki=onceki_linkler(yol, bulten))
     for ad, nedenler in sorunlu.items():
         print("SİLİNDİ" if "--temizle" in sys.argv else "HATA", ad, "-", "; ".join(nedenler))
     if "--temizle" in sys.argv:

@@ -4,8 +4,8 @@
     "id": "2026-12-25-ogle",
     "date": "2026-12-25",
     "slot": "ogle",
-    "generatedAt": "2026-12-25T14:10:00+03:00",
-    "publishedAt": "2026-12-25T14:10:00+03:00"
+    "generatedAt": "2026-12-25T17:10:00+03:00",
+    "publishedAt": "2026-12-25T17:10:00+03:00"
   },
   "regions": [
     {
@@ -13,60 +13,85 @@
       "title": "Türkiye",
       "sections": [
         {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "w1",
+              "text": "Saldırıya uğrayan yük gemisi nedeniyle İstanbul Boğazı'nda trafik askıya alındı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi/4171007"
+                }
+              ],
+              "time": "15:53",
+              "summary": "Karadeniz açıklarında saldırıya uğrayan \"BARRA\" isimli yük gemisinin geçişi nedeniyle İstanbul Boğazı'nda gemi trafiği çift yönlü ve geçici olarak durduruldu."
+            }
+          ]
+        },
+        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
             {
-              "id": "z2",
-              "text": "MEB akran zorbalığı çalışmalarıyla bu yıl 6,2 milyon öğrenciye ulaştı",
+              "id": "w2",
+              "text": "Galata Köprüsü'ndeki 1 Ocak Gazze yürüyüşüne katılım çağrısı yapıldı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/mebin-akran-zorbaligiyla-mucadele-calismalarinda-bu-yil-6-2-milyondan-fazla-ogrenciye-ulasildi/4170721"
+                  "url": "https://www.aa.com.tr/tr/gundem/sivil-toplum-kuruluslarindan-galata-koprusunde-duzenlenecek-gazze-yuruyusune-katilim-cagrisi/4171074"
                 }
               ],
-              "time": "11:23",
-              "summary": "Milli Eğitim Bakanlığı verilerine göre 81 ilde rehberlik ve psikolojik danışma çalışmalarıyla 6 milyon 212 bin 962 öğrenciye ulaşıldı. Çalışmalar öğrenci, öğretmen ve aileleri kapsıyor."
+              "time": "16:46",
+              "summary": "TÜGVA, Milli İrade Platformu ve İnsanlık İttifakı üyeleri, Gazze'ye destek için 1 Ocak'ta Galata Köprüsü'nde düzenlenecek yürüyüşe katılım çağrısı yaptı."
             },
             {
-              "id": "z1",
-              "text": "TOKİ bu yıl 199 bin 623 konutu hak sahiplerine teslim etti",
+              "id": "w3",
+              "text": "MEB, ortak yazılı sınavların usul ve esaslarını içeren kılavuzu yayımladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/toki-bu-yil-yaklasik-200-bin-konutu-hak-sahiplerine-teslim-etti/4170683"
+                  "url": "https://www.aa.com.tr/tr/gundem/ulke-geneli-1-donem-2-ortak-yazili-sinavlar-kilavuzu-yayimlandi/4171058"
                 }
               ],
-              "time": "11:08",
-              "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı verilerine göre TOKİ'nin bugüne kadar ürettiği konut sayısı 1 milyon 770 bine ulaştı. Toplam yatırım bedeli yaklaşık 923 milyar lira oldu."
+              "time": "16:27",
+              "summary": "Milli Eğitim Bakanlığı, 2026-2027 eğitim öğretim yılı ülke geneli 1. dönem 2. ortak yazılı sınavlarına ilişkin kılavuzu erişime açtı."
             },
             {
-              "id": "y108",
-              "text": "Erzurum, Kars, Ardahan ve Ağrı'da dondurucu soğuk sürüyor",
+              "id": "w4",
+              "text": "Milli İstihbarat Akademisi ilk mezunlarını verdi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/erzurum-kars-ardahan-ve-agrida-dondurucu-soguklar-etkili-oluyor/4170607"
+                  "url": "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910"
                 }
               ],
-              "time": "10:19",
-              "summary": "Erzurum, Kars, Ardahan ve Ağrı'da dondurucu soğuk hava etkisini sürdürüyor."
-            },
+              "time": "14:11",
+              "summary": "Milli İstihbarat Akademisi, bugün düzenlenen törenle ilk mezunlarını verdi."
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
             {
-              "id": "y109",
-              "text": "SGK geri ödeme listesine 66 ilaç daha eklendi",
+              "id": "w5",
+              "text": "İletişim Başkanı Duran: ABD ile ilişkilerde S-400, F-35 ve CAATSA önemli aşamada",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/sgknin-geri-odeme-listesine-66-ilac-daha-eklendi/4170604"
+                  "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi/4171056"
                 }
               ],
-              "time": "10:15",
-              "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, SGK aracılığıyla 66 ilacı daha geri ödeme listesine aldıklarını bildirdi. İlaçların 63'ü yerli üretim."
+              "time": "16:24",
+              "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, İstanbul'da medya temsilcileriyle bir araya geldi. Duran, ABD ile ilişkilerde yoğun bir gündem olduğunu söyledi."
             }
           ]
         },
@@ -74,6 +99,36 @@
           "id": "spor",
           "title": "Spor",
           "items": [
+            {
+              "id": "w11",
+              "text": "Ziraat Türkiye Kupası'nda son 16 turu eşleşmeleri belli oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/ziraat-turkiye-kupasi-nda-son-16-turu-eslesmeleri-belli-oldu-3937829"
+                }
+              ],
+              "time": "15:23",
+              "summary": "Kura çekimi sonrası son 16 turu maçları 12, 13 ve 14 Ocak 2027'de tek maç eleme usulüne göre oynanacak."
+            },
+            {
+              "id": "w12",
+              "text": "Dünya Hızlı ve Yıldırım Satranç Şampiyonası 26-30 Aralık'ta İstanbul'da",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/usta-satranc-oyunculari-istanbuldaki-dunya-hizli-ve-yildirim-sampiyonasinda-hamle-yapacak/4170920"
+                }
+              ],
+              "time": "14:28",
+              "summary": "Usta satranç oyuncularının katılacağı Dünya Hızlı ve Yıldırım Satranç Şampiyonası 26-30 Aralık tarihlerinde İstanbul'da düzenlenecek."
+            },
             {
               "id": "z5",
               "text": "PFDK, 4 Süper Lig kulübüne para cezası verdi",
@@ -92,6 +147,36 @@
               "summary": "TFF'nin açıklamasına göre Trabzonspor, Başakşehir ve Göztepe'ye 280'er bin, Arca Çorum FK'ye 275 bin lira ceza verildi. Kurul bazı taraftarların elektronik bilet kartlarını da bloke etti."
             },
             {
+              "id": "w13",
+              "text": "Türk satrancı yeni antrenörü Ramesh ile yeni döneme giriyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/turk-satranci-yeni-antrenoru-ramesh-ile-buyuk-hamle-yapacak/4170786"
+                }
+              ],
+              "time": "12:08",
+              "summary": "Türkiye Satranç Federasyonu Başkanı Enes Efendioğlu, A Milli Satranç Takımı'nın antrenörlüğüne getirilen Hindistanlı GM Ramesh ile yeni bir dönemin başlayacağını söyledi."
+            },
+            {
+              "id": "w14",
+              "text": "Beşiktaş'ta ilk bölümde en çok süre alan futbolcu Nübel oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/besiktas-ta-ilk-yarinin-en-istikrarlisi-alexander-nubel-oldu-3937767"
+                }
+              ],
+              "time": "11:17",
+              "summary": "Trendyol Süper Lig'in ilk bölümünde Beşiktaş'ta en çok süre alan isim Alman kaleci Alexander Nübel oldu. Nübel 16 karşılaşmanın tamamında süre aldı."
+            },
+            {
               "id": "z6",
               "text": "Milli sporcular 2026'da 6 bin 801 madalya kazandı",
               "unverified": false,
@@ -103,6 +188,23 @@
               ],
               "time": "11:08",
               "summary": "Gençlik ve Spor Bakanlığı verilerine göre 1 Ocak-22 Aralık arasında 2 bin 91 altın, 2 bin 48 gümüş ve 2 bin 662 bronz madalya kazanıldı."
+            },
+            {
+              "id": "w15",
+              "text": "Süper Lig'in ilk bölümünde 42 futbolcu 16 maçın tamamında forma giydi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/super-ligin-ilk-bolumunde-42-futbolcu-16-macin-tamaminda-forma-giydi/4170667"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/super-lig-in-ilk-bolumunde-42-futbolcu-16-macin-tamaminda-forma-giydi-3937745"
+                }
+              ],
+              "time": "11:02",
+              "summary": "Trendyol Süper Lig'in 2026-2027 sezonunun ilk 16 haftasında 42 futbolcu tüm maçlarda forma giydi."
             },
             {
               "id": "x8",
@@ -128,6 +230,58 @@
           "title": "Ekonomi",
           "items": [
             {
+              "id": "w6",
+              "text": "Bakan Kacır: Türkiye Yüzyılı'nı tam bağımsızlığın yüzyılı yapacağız",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992"
+                }
+              ],
+              "time": "15:43",
+              "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, bilimde, teknolojide ve sanayide tam bağımsızlık hedefini vurguladı. Kacır, büyük keşiflerin TEKNOFEST kuşağının imzasını taşıyacağını söyledi."
+            },
+            {
+              "id": "w7",
+              "text": "Tüketici Birliği: İkinci el otomobilde kısıtlamanın kalkması satışları artırır",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/ikinci-el-otomobil-satislarinda-yeni-duzenlemeyle-piyasada-hareketliligin-artmasi-bekleniyor/4170974"
+                }
+              ],
+              "time": "15:22",
+              "summary": "Tüketici Birliği Federasyonu Genel Başkanı Mehmet Bülent Deniz, ikinci el piyasasındaki kısıtlamanın kaldırılmasının alım satım hareketlerinde artışa yol açacağını söyledi."
+            },
+            {
+              "id": "w8",
+              "text": "Türkiye bu yıl da Rus turistlerin en çok tercih ettiği ülke oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-rus-turistlerin-seyahat-tercihlerinde-2026da-da-liderligini-korudu/4170958"
+                }
+              ],
+              "time": "15:06",
+              "summary": "Rus Tur Operatörleri Birliği İcra Direktörü Maya Lomidze'ye göre Türkiye, yaklaşık 7 milyon seyahatle bu yıl da Rus turistlerin en çok tercih ettiği ülke oldu."
+            },
+            {
+              "id": "w9",
+              "text": "MAKFED Başkanı: AB'nin büyük tedarikçileri \"Made in Europe\"da yanlış strateji izler",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/makfed-baskani-karavelioglu-made-in-europeu-yalnizca-ticari-bir-adim-olarak-gorenler-dogru-stratejiler-gelistiremez/4170914"
+                }
+              ],
+              "time": "14:16",
+              "summary": "Türkiye Makina Federasyonu Başkanı Kutlu Karavelioğlu, \"Made in Europe\" konusunda AB'nin büyük tedarikçilerinin doğru strateji geliştiremeyeceğini ve Sanayi Hızlandırma Yasası'nın ruhunu kaçıracağını söyledi."
+            },
+            {
               "id": "z3",
               "text": "Tüketici kanunundaki idari para cezaları 2027 için artırıldı",
               "unverified": false,
@@ -141,69 +295,17 @@
               "summary": "Ticaret Bakanlığının tebliğleri Resmi Gazete'de yayımlandı ve 1 Ocak 2027'den itibaren geçerli olacak. Genel esasların ihlalinde işlem başına uygulanacak ceza 5 bin 78 lira oldu."
             },
             {
-              "id": "z4",
-              "text": "İkinci el araçta satış kısıtlaması 6 aydan 4 aya indirildi",
+              "id": "w10",
+              "text": "Sabiha Gökçen'in ikinci pisti 3. yılını doldurdu",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/ikinci-el-aracta-6-aylik-satis-kisitlamasi-4-aya-indirildi-6-bin-kilometre-sarti-kaldirildi/4170747"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yilini-doldurdu/4170862"
                 }
               ],
-              "time": "11:35",
-              "summary": "Ticaret Bakanlığının yönetmelik değişikliği Resmi Gazete'de yayımlanarak yürürlüğe girdi. Düzenlemeyle 6 bin kilometre şartı da tamamen kaldırıldı."
-            },
-            {
-              "id": "y110",
-              "text": "Bitcoin yeniden 50 bin dolar sınırına yaklaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti/4170651"
-                }
-              ],
-              "time": "10:55",
-              "summary": "Bitcoin; düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine ilişkin endişelerin kısmen azalmasıyla 50 bin dolar sınırına yaklaştı."
-            },
-            {
-              "id": "y111",
-              "text": "Gümrüksüz satış mağazaları ile depolar arasındaki sevkiyatta refakat zorunluluğu kalktı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/gumruksuz-satis-magazalari-ile-depolar-arasindaki-esya-sevkiyatinda-refakat-zorunlulugu-kaldirildi/4170639"
-                }
-              ],
-              "time": "10:47",
-              "summary": "Gümrüksüz satış mağazası işleten firmalar, aynı gümrük müdürlüğünün denetimindeki mağazalar ve depolar arasında gümrük memuru refakati olmadan eşya sevk edebilecek."
-            },
-            {
-              "id": "y112",
-              "text": "İTO, 2027 iş programında \"yapay zekaya hazır bir iş dünyası\" hedefliyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/ito-2027-is-programinda-yapay-zekaya-hazir-bir-is-dunyasi-hedefliyor/4170634"
-                }
-              ],
-              "time": "10:45",
-              "summary": "İTO Başkanı Şekib Avdagiç, 2027 iş programının dört temelini sıraladı: iş ortamını iyileştirmek, iş dünyasını dijital çağa ve yapay zekaya hazırlamak, üretimi yeşil dönüşüme hazırlamak ve KOBİ'lerin gücünü artırmak."
-            },
-            {
-              "id": "y113",
-              "text": "Bitkisel üretim bu yıl tahıllarda yüzde 17,1 arttı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-bu-yil-tahillar-ve-diger-bitkisel-urunlerde-yuzde-17-1-artti/4170633"
-                }
-              ],
-              "time": "10:44",
-              "summary": "Bitkisel üretim, bu yıl 2025'e göre tahıllar ve diğer bitkisel ürünlerde yüzde 17,1, meyve, içecek ve baharat bitkilerinde yüzde 62,9 arttı. Sebzelerde yüzde 0,3 düşüş oldu."
+              "time": "13:13",
+              "summary": "Ulaştırma ve Altyapı Bakanı Uraloğlu'na göre havalimanında bu yılın 11 ayında hizmet verilen yolcu sayısı, 2023'ün aynı dönemine göre yüzde 39,3 artarak yaklaşık 47 milyona ulaştı."
             }
           ]
         },
@@ -249,19 +351,6 @@
               ],
               "time": "21:10",
               "summary": "Savunma Sanayii Başkanı Haluk Görgün'e göre seri üretime esas ilk prototip, 15 dakika süren ilk uçuşunda 10 bin feet irtifaya ve 230 knot sürate ulaştı."
-            },
-            {
-              "id": "x13",
-              "text": "Türkiye'nin ilk bilgisayarı IBM 650 Samsun Bilim Merkezi'nde sergileniyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-ilk-bilgisayari-ibm-650-samsunda-sergileniyor/4170027"
-                }
-              ],
-              "time": "15:52",
-              "summary": "Samsun Büyükşehir Belediyesi ve TÜBİTAK işbirliğiyle kurulan Samsun Bilim Merkezi ve Planetaryum'da Türkiye'nin ilk bilgisayarı olan IBM 650 sergileniyor."
             }
           ]
         },
@@ -270,17 +359,17 @@
           "title": "Kültür ve sanat",
           "items": [
             {
-              "id": "x17",
-              "text": "Mehmet Akif Ersoy'u anlatan panel Ankara'da düzenlendi",
+              "id": "w16",
+              "text": "YÖK Başkanı Özvar: Mehmet Akif Ersoy müstesna şahsiyetlerden biri",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/dil-edebiyat-ve-dusunce-ekseninde-mehmet-akif-ersoy-paneli-ankarada-duzenlendi/4169914"
+                  "url": "https://www.aa.com.tr/tr/gundem/-yok-baskani-ozvar-mehmet-akif-ersoy-hic-suphesiz-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir/4171054"
                 }
               ],
-              "time": "14:37",
-              "summary": "Panelde konuşan Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, gençlerin Mehmet Akif'in eserlerini okumasının önemine dikkat çekti."
+              "time": "16:23",
+              "summary": "YÖK Başkanı Prof. Dr. Erol Özvar, Mehmet Akif Ersoy'un fikirleri ve eserleriyle sonraki nesilleri etkilediğini söyledi."
             },
             {
               "id": "z9",
@@ -337,32 +426,6 @@
               ],
               "time": "21:53",
               "summary": "TRT ve ISF Studios ortak yapımı animasyon film, Ankara'da çocuk izleyicilerle buluştu."
-            },
-            {
-              "id": "x15",
-              "text": "Türk yapımı 'Veha' ve 'Zero' filmleri Rotterdam Film Festivali'ne seçildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030"
-                }
-              ],
-              "time": "15:54",
-              "summary": "'Festivaller İstanbul'da' projesinde yer alan iki film, 56. Uluslararası Rotterdam Film Festivali'nin seçkisinde yer aldı."
-            },
-            {
-              "id": "x16",
-              "text": "Skyroad ile Keşfet Fotoğraf Yarışması'nda ödüller sahiplerini buldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/7-skyroad-ile-kesfet-fotograf-yarismasinda-oduller-sahiplerini-buldu/4169993"
-                }
-              ],
-              "time": "15:32",
-              "summary": "Albayrak Medya'nın seyahat yayıncılığı markası Skyroad'ın bu yıl yedincisini düzenlediği yarışmada 'Dünyanın Seyahat Rotalarını Keşfet' temasıyla ödüller verildi."
             }
           ]
         },
@@ -420,33 +483,25 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "z10",
-              "text": "İsrail ordusu: Esir asker büyük olasılıkla kendi hava saldırısında öldü",
+              "id": "w17",
+              "text": "Rusya ve Ukrayna Noel ateşkesinde birbirini ihlalle suçladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-gazzeye-duzenledigi-hava-saldirilarinda-esir-askerini-oldurdugunu-itiraf-etti/4170791"
+                  "url": "https://www.aa.com.tr/tr/dunya/rusya-ve-ukraynadan-ateskes-ihlali-aciklamalari/4170901"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza"
-                }
-              ],
-              "time": "12:20"
-            },
-            {
-              "id": "y101",
-              "text": "Arap Koalisyonu, Husilerin Riyad bölgesine gönderdiği İHA'nın engellendiğini açıkladı",
-              "unverified": false,
-              "sources": [
+                  "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+                },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi/4170659"
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
                 }
               ],
-              "time": "10:59",
-              "summary": "Yemen hükümetini destekleyen, Suudi Arabistan öncülüğündeki Arap Koalisyonu açıklama yaptı. Koalisyona göre İran destekli Husilerin Riyad bölgesine gönderdiği insansız hava aracı hava savunma sistemlerince imha edildi."
+              "time": "13:53",
+              "summary": "Rusya Savunma Bakanlığı, Ukrayna ordusunun Noel için ilan edilen geçici ateşkesi son 24 saatte 3 bin 210 kez ihlal ettiğini bildirdi. Ukrayna da Rusya'yı ihlalle suçladı."
             }
           ]
         },
@@ -455,51 +510,139 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "z11",
-              "text": "Papa XIV. Leo Noel'de dünyaya barış çağrısı yaptı",
+              "id": "w19",
+              "text": "Devrik lider Hasina'nın olası dönüşü Bangladeş'te gerginlik yarattı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
+                  "title": "DW",
+                  "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass"
+                  "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
                 }
               ],
-              "time": "12:57",
-              "summary": "Papa, Vatikan'daki Noel ayininde 'Noel barışının' dünyaya yayılması için dua etti ve belirli bir çatışmayı anmadı. Ukrayna ile Rusya arasındaki Noel ateşkesi büyük ölçüde sürüyor."
+              "time": "16:34",
+              "summary": "Hindistan'daki devrik Başbakan Şeyh Hasina'nın olası dönüşü Bangladeş'te gerginliğe yol açtı. Yetkililerin sınır güvenliğini artırdığı, ülkede protestolar yaşandığı bildirildi."
             },
             {
-              "id": "y102",
-              "text": "Irak: İHA saldırıları petrol tankerlerinde 700 milyon dolardan fazla zarara yol açtı",
+              "id": "w20",
+              "text": "İsrailli polislerin yaşlı Filistinli kadınla çektiği fotoğraf tepki çekti",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/irak-petrol-tankerlerine-yonelik-saldirilar-700-milyon-dolardan-fazla-zarara-neden-oldu/4170631"
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-polisinin-baygin-halde-fotografini-cekip-alay-ettigi-filistinli-yasli-kadin-yasadiklarini-aaya-anlatti/4170987"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian"
                 }
               ],
-              "time": "10:42",
-              "summary": "Irak Hükümet Sözcüsü Haydar Abbudi, ülkenin kara sularında petrol tankerlerini hedef alan insansız hava aracı saldırılarının son birkaç günde 700 milyon dolardan fazla ekonomik zarara neden olduğunu bildirdi."
+              "time": "15:39",
+              "summary": "Yarı baygın görünen yaşlı bir Filistinli kadınla İsrailli polislerin çektiği fotoğraf sosyal medyada yayılarak tepki topladı."
             },
             {
-              "id": "y105",
-              "text": "ABD'de kış fırtınası Noel seyahatlerini aksatıyor, uçuşlar iptal edildi",
+              "id": "w18",
+              "text": "ABD'de kış fırtınası Noel seyahatlerini aksatıyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
                 },
                 {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
                 }
               ],
-              "time": "10:28",
-              "summary": "Fırtınalar ABD'de tatil seyahatlerinde uçuş gecikmelerine ve iptallere yol açtı. BBC'ye göre ABD ve Kanada'nın kıyı bölgeleri için sel uyarıları yürürlükte."
+              "time": "15:38",
+              "summary": "ABD'de kar, yağmur ve fırtına bayram yolculuklarında uçuş aksamalarına yol açtı. Güçlü kar, yağmur ve sel tehlikesinin Büyük Göller ve doğu bölgelerinde süreceği bildirildi."
+            },
+            {
+              "id": "w21",
+              "text": "NATO ve AB'den Finlandiya'ya hava sahası ihlali nedeniyle dayanışma",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/nato-ve-abden-hava-sahasi-ihlali-nedeniyle-finlandiyaya-dayanisma-mesaji/4170966"
+                }
+              ],
+              "time": "15:12",
+              "summary": "NATO ve Avrupa Birliği, Finlandiya hava sahasını ihlal eden cismin büyük olasılıkla Rusya'ya ait bir seyir füzesi olduğunun açıklanmasının ardından ülkeyle dayanışma mesajı paylaştı."
+            },
+            {
+              "id": "w22",
+              "text": "İsrail'in Doğu Kudüs ve Batı Şeria'da 1047 yeni konut planladığı bildirildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/israil-filistin-topraklarini-gasbetmeyi-1047-yasa-disi-konut-planiyla-genisletiyor/4170959"
+                }
+              ],
+              "time": "15:06",
+              "summary": "AA'nın aktardığına göre plan, işgal altındaki Doğu Kudüs ve Batı Şeria'da 1047 yeni konut inşasını ve 30 mobil ev yerleştirilmesini öngörüyor."
+            },
+            {
+              "id": "w23",
+              "text": "Papa 14. Leo, Noel mesajında yapay zekânın risklerine karşı uyardı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/papa-noel-mesajinda-yapay-zekanin-riskleri-karsisinda-uyanis-gerektigini-soyledi/4170957"
+                }
+              ],
+              "time": "15:05",
+              "summary": "Papa 14. Leo, Noel Yortusu vesilesiyle yapay zekânın risklerine karşı \"uyanış\" çağrısı yaptı. Papa ayrıca Ukrayna, Gazze ve Sudan'daki insanların acı çekmeye devam ettiğini belirtti."
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "w26",
+              "text": "İran'dan ABD'ye: Saldırı olursa bölgedeki yapay zekâ yatırımlarını hedef alırız",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/irandan-abdye-bolgedeki-yapay-zeka-yatirimlarinizi-hedef-aliriz-tehdidi-/4170989"
+                }
+              ],
+              "time": "15:39",
+              "summary": "İran Devrim Muhafızları Sözcüsü Muhibbi, ABD'nin yeni bir askeri saldırı düzenlemesi halinde bölgedeki yapay zekâ yatırımlarının hedef alınabileceğini söyledi."
+            },
+            {
+              "id": "w24",
+              "text": "Rusya: Ermenistan AB'ye katılırsa ekonomik ilişkileri farklı kurarız",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/rusya-ermenistanin-abye-katilmasi-halinde-ekonomik-iliskileri-farkli-sekilde-kuracagiz/4170947"
+                }
+              ],
+              "time": "14:53",
+              "summary": "Rusya Başbakan Yardımcısı Aleksey Overçuk, Ermenistan'ın Avrasya Ekonomik Birliği'nden ayrılıp AB'ye katılması halinde ilişkileri farklı kuracaklarını söyledi."
+            },
+            {
+              "id": "w25",
+              "text": "İran Meclis Başkanı Kalibaf: Çin, İran-ABD sürecinde rol oynayabilir",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/iran-meclis-baskani-kalibaf-cin-iran-ile-abd-arasindaki-diplomatik-surecte-rol-oynayabilir/4170928"
+                }
+              ],
+              "time": "14:36",
+              "summary": "Muhammed Bakır Kalibaf, Pekin ile işbirliğinin geliştirilmesi ve ABD'nin tek taraflı politikalarına karşı ortak hareket edilmesi gerektiğini söyledi."
             }
           ]
         },
@@ -508,17 +651,21 @@
           "title": "Spor",
           "items": [
             {
-              "id": "x29",
-              "text": "Cristiano Ronaldo, Al-Nassr'ın Suudi Süper Kupası'nı kazandığı finalde gol attı",
+              "id": "w27",
+              "text": "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078"
+                  "url": "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/aston-villa-emiliano-buendianin-sozlesmesini-uzatti-43427071"
                 }
               ],
-              "time": "09:29",
-              "summary": "France 24'e göre Ronaldo bu golle kariyerinde 1000 gol sınırına sekiz gol kaldığını gösterdi."
+              "time": "14:48",
+              "summary": "İngiltere Premier Lig ekibi Aston Villa, Arjantinli futbolcu Emiliano Buendia ile sözleşme yeniledi."
             }
           ]
         },

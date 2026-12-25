@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 BOLGELER = ["turkiye", "dunya"]
-KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat", "tarihte-bugun", "gunun-kosesi"]
+KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat", "yabanci-basin", "tarihte-bugun", "gunun-kosesi"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
 OZET_EN_UZUN = 400
@@ -25,7 +25,7 @@ KATEGORI_TAVANI = 12     # bölge başına kategori başına en fazla madde (gö
 # Yalnızca yeni haber: bu kadar saatten eski (saati belli) madde yayından düşer.
 # Sabah (10:00'dan önce) ve gece (22:00'den sonra) yayınları haber az olduğu için pencereyi iki katına çıkarır (en çok 24 saat).
 PENCERE_SAAT = {"son-dakika": 4, "gundem": 4, "politika": 4, "ekonomi": 4, "spor": 12,
-                "bilim-teknoloji": 24, "kultur-sanat": 24}
+                "bilim-teknoloji": 24, "kultur-sanat": 24, "yabanci-basin": 12}
 
 KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",
              "cumhuriyet.com.tr", "aljazeera.com", "euronews.com",  # France 24 sayfaları 403 verdiği için çıkarıldı
@@ -41,7 +41,9 @@ TARIH_KAYNAKLARI = {"wikipedia.org", "history.com", "nasa.gov", "tbmm.gov.tr", "
                     "wikiquote.org", "tuik.gov.tr", "esa.int", "sozluk.gov.tr"}
 # Günün köşesinde resmî kurum tek başına yeter (TDK sözlüğü, TÜİK, NASA, ESA, BM).
 TEK_YETER_KOSE = {"sozluk.gov.tr", "tuik.gov.tr", "nasa.gov", "esa.int", "un.org"}
-TAVAN = {"tarihte-bugun": 3, "gunun-kosesi": 3}
+TAVAN = {"tarihte-bugun": 3, "gunun-kosesi": 3, "yabanci-basin": 8}
+# "Yabancı basından" köşesi (yalnızca Türkiye bölgesi): kaynakların hepsi yabancı basın.
+YABANCI_BASIN = {"bbc.com", "bbc.co.uk", "dw.com", "theguardian.com", "npr.org", "aljazeera.com", "euronews.com"}
 TARIH_TAVANI = 3          # tarihte-bugun bölge başına en fazla bu kadar madde
 AJANSLAR = {"aa.com.tr", "dha.com.tr"}
 AA_PAYI_EN_COK = 0.40   # yalnızca AA'ya dayanan haberin bültendeki en yüksek payı (uyarı)
@@ -92,6 +94,8 @@ def kural_hatalari(m, kategori):
             hata.append(f"sabit kaynak listesinde olmayan adres: {k.get('url')}")
         else:
             alanlar.add(a)
+    if kategori == "yabanci-basin" and (not alanlar or not alanlar <= YABANCI_BASIN):
+        hata.append("yabancı basın köşesinde yalnızca yabancı basın kaynağı olur")
     soylenti = metin.startswith("Söylenti:")
     if soylenti:
         if kategori not in SOYLENTI_KATEGORI:
@@ -309,6 +313,8 @@ def denetle(b):
         for s in r.get("sections", []):
             if s.get("id") not in KATEGORILER or not s.get("title"):
                 hata.append(f"kategori geçersiz: {s.get('id')}")
+            if s.get("id") == "yabanci-basin" and r.get("id") != "turkiye":
+                hata.append("yabancı basın köşesi yalnızca Türkiye bölgesinde olur")
             for m in s.get("items", []):
                 ad = m.get("id")
                 if not ad or ad in idler:

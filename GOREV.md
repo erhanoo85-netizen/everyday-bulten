@@ -76,6 +76,12 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - İki kaynak kuralı: aynı olayı iki bağımsız yayın (örn. AA + BBC) veriyorsa doğrulanmıştır. Başka bir ajansın haberini aynen alan yayın bağımsız sayılmaz. Hassas haber kuralları yabancı basında da aynen geçerlidir.
 - Türkiye son dakika için AA `guncel` ve DHA gündem sayfalarını önce tara: oradaki yeni, doğrulanan haberleri son-dakikaya al (ajans haberi tek başına yeter).
 
+## Yabancı basından (kategori id: `yabanci-basin`, başlık "Yabancı basından")
+- Yalnızca **Türkiye** bölgesine, her yayında 4-8 madde. Kaynakların hepsi yabancı basın: BBC, DW, The Guardian, NPR, Al Jazeera, Euronews (betik başka kaynağı siler).
+- Önce yabancı basının **Türkiye hakkında** yazdıkları (Türkiye, Türk, Ankara, İstanbul, Erdoğan, Türk kulüp/sporcu geçen başlıklar; beslemelerde ve BBC/Guardian/DW/Al Jazeera'nın Türkiye sayfalarında ara). Yer kalırsa o saatin en çok konuşulan dünya haberleri.
+- Cümle kimin yazdığını söyler: "BBC: …", "The Guardian'a göre …". Yorum ve köşe yazısı haber değildir; yalnızca haber metni alınır. Kendi kısa Türkçe cümlenle yaz, çevirme, kopyalama. Özet yazılır.
+- Haber yaşı en çok 12 saat. Aynı olay Dünya bölümünde de varsa burada tekrar etme. Hassas haber kuralları aynen geçerlidir.
+
 ## Tarihte bugün (kategori id: `tarihte-bugun`, başlık "Tarihte bugün")
 - Her yayında Türkiye bölgesine 2-3 madde (Türkiye ve Osmanlı tarihi, Türk bilim insanı/sporcu/sanatçı), Dünya bölgesine 2-3 madde (dünya tarihi, bilim, keşif, uzay, spor, sanat). Bölge başına en fazla 3; denetim betiği fazlasını keser. Bugünün gün ve ayında gerçekleşmiş olay seç (ör. 22 Aralık için 22 Aralık). Gün boyu aynı olaylar kalır; saat pencere kuralı yoktur (`time` yazma).
 - Cümle tek, kısa ve yıl ile başlar: "1989: Romanya'da Çavuşesku rejimi devrildi." Kendi cümlenle yaz; Vikipedi veya başka kaynaktan cümle kopyalama (Vikipedi metni atıf ve aynı lisans şartlıdır, bu yüzden metin alınmaz, yalnızca olgu alınır).

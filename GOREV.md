@@ -8,6 +8,13 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Denetim betiği, bir önceki yayında (öğle için sabah, akşam için öğle, sabah için dünkü akşam) kaynak linki geçen maddeyi "önceki sürümde yayınlandı (tekrar)" diye siler. O haberi seçme; yerine taramadaki daha yeni başlıkları al.
 - Bir kategoride taze haber yoksa kategoriyi boş bırak; eski haberle doldurma. Kısa bülten, tekrar eden bültenden iyidir.
 
+## Zorunlu: kaynak çeşitliliği (AA en çok %40)
+- Bir bültende **yalnızca AA'ya dayanan** haber, haberlerin %40'ını geçmez. Betik payı "KAYNAK yalnızca AA" satırında yazar, aşarsa uyarır; uyarıyı gider.
+- AA'da gördüğün olayı başlık listelerinde Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet, DHA (Dünya için BBC, DW, The Guardian, Al Jazeera, Euronews, NPR) içinde ara; bulursan o linki de ekle. Kullanıcı AA'yı engellerse haber diğer kaynakla görünür.
+- Diğer sitelerin kendi haberlerini de seç (yalnızca AA'nın verdiklerini değil). Her kategoride mümkünse en az bir AA dışı kaynaklı haber olsun.
+- Uygulama ilk kaynağı gösterir; betik AA dışı kaynağı kendiliğinden öne alır.
+- Raporda kaynak dağılımını yaz (kaynak başına madde sayısı).
+
 ## Popülerlik: önemli haber önce (kullanıcı değil, haberin kendisi)
 - Seçimde ve sıralamada haberin popülerliğine bak. İşaretler, önem sırasıyla:
   1. Aynı olayı kaç farklı sabit kaynak vermiş (başlık listelerini eşleştir; 3 ve üzeri çok popüler).
@@ -46,7 +53,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - Habertürk teknoloji ve kültür-sanat: https://www.haberturk.com/rss/teknoloji.xml · https://www.haberturk.com/rss/kultur-sanat.xml
 - Sözcü bilim-teknoloji: https://www.sozcu.com.tr/feeds-rss-category-bilim-teknoloji
 - Cumhuriyet: https://www.cumhuriyet.com.tr/rss/bilim-teknoloji · https://www.cumhuriyet.com.tr/rss/kultur-sanat
-- Dünya: https://www.france24.com/en/tech/rss · https://www.france24.com/en/culture/rss; AA ve Al Jazeera'dan yabancı bilim, teknoloji ve kültür haberleri de uygun.
+- Dünya: AA, Al Jazeera, BBC, DW, The Guardian ve Euronews'tan yabancı bilim, teknoloji ve kültür haberleri de uygun.
 - Hedef: her bölgede mümkünse 3-6 madde; haber yoksa kategoriyi koyma. Ürün tanıtımı, reklam ve sponsorlu içerik haber değildir. Bilim haberinde "keşfedildi", "kanıtlandı" gibi iddiayı yalnızca kaynak (kurum, dergi, ajans) belirtilerek yaz; tek kaynaklı iddia yayınlanmaz.
 - Kültür-sanatta ölüm, hastalık, suç isnadı ve özel hayat haberi için yukarıdaki hassas haber kuralları aynen geçerlidir; ünlünün özel hayatı yayınlanmaz.
 - Magazin söylentisi (yalnızca kültür-sanat, bölge başına en fazla 3): yalnızca mesleki konular (yeni dizi/film/albüm/konser, kanal veya rol değişikliği, proje anlaşması). Cümle "Söylenti:" ile başlar ve kimin yazdığını söyler (ör. "Söylenti: Hürriyet'e göre X yeni bir diziyle anlaştı"). İlişki, ayrılık, evlilik, hamilelik, sağlık, suç ve çocuk konusu olmaz; betik siler. Özet yok.
@@ -61,10 +68,10 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
   - Cumhuriyet: https://www.cumhuriyet.com.tr/rss/turkiye · https://www.cumhuriyet.com.tr/rss/ekonomi
   - AA'da tek kaynakla gördüğün olay bu sitelerden birinde de varsa iki kaynak olur; ikisini de maddeye koy.
 - DHA'nın RSS'i yok; sayfasından başlık, saat ve link al: https://www.dha.com.tr/gundem (ve /ekonomi, /spor, /dunya benzeri bölümler; açılmayanı atla).
-- Yabancı basın (yalnızca Dünya bölümü, İngilizce akış): https://feeds.bbci.co.uk/news/world/rss.xml · https://rss.dw.com/xml/rss-en-world · https://www.theguardian.com/world/rss · https://feeds.npr.org/1004/rss.xml · ayrıca Al Jazeera https://www.aljazeera.com/xml/rss/all.xml, France 24 https://www.france24.com/en/rss, Euronews https://www.euronews.com/rss?level=theme&name=news
+- Yabancı basın (yalnızca Dünya bölümü, İngilizce akış): https://feeds.bbci.co.uk/news/world/rss.xml · https://rss.dw.com/xml/rss-en-world · https://www.theguardian.com/world/rss · https://feeds.npr.org/1004/rss.xml · ayrıca Al Jazeera https://www.aljazeera.com/xml/rss/all.xml, Euronews https://www.euronews.com/rss?level=theme&name=news
 - Yabancı haberi çevirirken metni kopyalama ve satır satır çevirme: olayı kendi kısa Türkçe cümlenle yaz (kural: tek cümle, ~80 karakter). Kaynak adı basının kendi adıdır (ör. "BBC", "DW", "The Guardian", "NPR"); link haberin kendi sayfasına gider. Sayfası okunamayan (ücretli duvar vb.) haber kaynak gösterilmez; New York Times ve Reuters kullanılmaz.
-- **Zorunlu:** her koşuda Dünya bölümüne (gündem, politika, spor, ekonomi, bilim-teknoloji, kültür-sanat arasında dağıtarak) yabancı basından (BBC, DW, The Guardian, NPR, Al Jazeera, France 24, Euronews) en az 3-4 madde ekle; doğrulanan haber varsa AA dışı kaynaklar da görünsün. Bu beslemeleri bir kez çek, başlık ve saat listesi çıkar, kendi Türkçe cümlenle yaz. Hiç ekleyemezsen raporda nedenini yaz (besleme açılmadı, doğrulanamadı vb.).
-- **Yabancı haberi eşleştir:** Yabancı basında tek kaynakta gördüğün bir olayı hemen eleme. Tüm yabancı beslemelerin (BBC, DW, The Guardian, NPR, Al Jazeera, France 24, Euronews) ve AA dünya beslemesinin başlıklarını tek listede topla; aynı olayı anlatan başlıkları (kişi, yer, sayı ve olay türü aynı) eşleştir. İki farklı alan adında geçen olay iki kaynak sayılır (ör. BBC + The Guardian, DW + Al Jazeera); maddeye iki linki de koy. Başlıkta eşleşme yoksa ikinci kaynağın sitesinde olayın adıyla bir kez ara (WebSearch, yalnızca bu listedeki alan adları). İkinci kaynak bulunamazsa haber, listedeki büyük yayından tek kaynakla yine konabilir (kesinleşmiş olaysa).
+- **Zorunlu:** her koşuda Dünya bölümüne (gündem, politika, spor, ekonomi, bilim-teknoloji, kültür-sanat arasında dağıtarak) yabancı basından (BBC, DW, The Guardian, NPR, Al Jazeera, Euronews) en az 3-4 madde ekle; doğrulanan haber varsa AA dışı kaynaklar da görünsün. Bu beslemeleri bir kez çek, başlık ve saat listesi çıkar, kendi Türkçe cümlenle yaz. Hiç ekleyemezsen raporda nedenini yaz (besleme açılmadı, doğrulanamadı vb.).
+- **Yabancı haberi eşleştir:** Yabancı basında tek kaynakta gördüğün bir olayı hemen eleme. Tüm yabancı beslemelerin (BBC, DW, The Guardian, NPR, Al Jazeera, Euronews) ve AA dünya beslemesinin başlıklarını tek listede topla; aynı olayı anlatan başlıkları (kişi, yer, sayı ve olay türü aynı) eşleştir. İki farklı alan adında geçen olay iki kaynak sayılır (ör. BBC + The Guardian, DW + Al Jazeera); maddeye iki linki de koy. Başlıkta eşleşme yoksa ikinci kaynağın sitesinde olayın adıyla bir kez ara (WebSearch, yalnızca bu listedeki alan adları). İkinci kaynak bulunamazsa haber, listedeki büyük yayından tek kaynakla yine konabilir (kesinleşmiş olaysa).
 - Bülten metni her zaman Türkçedir. İngilizce cümle yazma; denetim betiği İngilizce görünen maddeyi siler. Özel adlar (kişi, kulüp, yer) olduğu gibi kalır.
 - İki kaynak kuralı: aynı olayı iki bağımsız yayın (örn. AA + BBC) veriyorsa doğrulanmıştır. Başka bir ajansın haberini aynen alan yayın bağımsız sayılmaz. Hassas haber kuralları yabancı basında da aynen geçerlidir.
 - Türkiye son dakika için AA `guncel` ve DHA gündem sayfalarını önce tara: oradaki yeni, doğrulanan haberleri son-dakikaya al (ajans haberi tek başına yeter).
@@ -92,14 +99,14 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 - https://www.aa.com.tr/tr/rss/default?cat=spor
 - https://www.hurriyet.com.tr/rss/spor
 - https://www.haberturk.com/rss/spor.xml
-- https://www.france24.com/en/sport/rss (Dünya sporu için temel kaynak)
+- https://feeds.bbci.co.uk/sport/rss.xml · https://www.theguardian.com/sport/rss (Dünya sporu)
 - Dünya sporu için AA beslemesindeki yabancı lig ve turnuva haberleri de kullanılır. Biri açılmazsa bir kez daha dene, ötekilerle devam et.
 
 ## Adımlar
 1. Yalnızca sabit kaynaklara bak; tüm web'i tarama.
    - Ajanslar: AA, DHA
    - Türkiye: Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet
-   - Dünya: AA, Al Jazeera, France 24, Euronews
+   - Dünya: AA, BBC, DW, The Guardian, NPR, Al Jazeera, Euronews
 2. Türkiye ve Dünya için son-dakika, gundem, politika, spor, ekonomi, bilim-teknoloji (başlık "Bilim ve teknoloji"; bilim, teknoloji, bilişim, uzay) ve kultur-sanat (başlık "Kültür ve sanat"; sinema, müzik, edebiyat, sergi, festival, ödül) kategorilerinde (ayrıca her bölgeye "Tarihte bugün" ve Türkiye'ye "Günün köşesi", aşağıdaki bölümlere bak) doğrulanan ve gerçekten haber değeri olanları seç. Her kategoride en fazla 12 madde kalır (denetim betiği en yenileri tutar); önemsiz haberle sayı doldurma. Haber yoksa kategoriyi koyma.
 3. Her maddeyi kurallara göre doğrula ve yaz.
 4. `docs/aksam.json` biçimini örnek alarak `docs/<slot>.json` dosyasını yaz.
@@ -114,7 +121,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 
 ## Spor (her yayında ayrıca tara)
 - Spor neredeyse her gün vardır; spor bölümü boşsa yayınlamadan önce spor sayfalarını yeniden tara: aa.com.tr/tr/spor, dha.com.tr/spor, hurriyet.com.tr/sporarena, ntv.com.tr/sporskor, haberturk.com/spor, sozcu.com.tr/spor.
-- Dünya sporu için ayrıca tara: aa.com.tr/tr/spor, aljazeera.com/sports, france24.com/en/sport, tr.euronews.com (spor haberleri). Avrupa ligleri ve kupaları, NBA, tenis, Formula 1, büyük uluslararası turnuvalar. Dünya bölümünde spor boş bırakılmaz; boşsa yeniden tara.
+- Dünya sporu için ayrıca tara: aa.com.tr/tr/spor, aljazeera.com/sports, bbc.com/sport, theguardian.com/sport, tr.euronews.com (spor haberleri). Avrupa ligleri ve kupaları, NBA, tenis, Formula 1, büyük uluslararası turnuvalar. Dünya bölümünde spor boş bırakılmaz; boşsa yeniden tara.
 - Hedef: Türkiye'de en az 5, Dünya'da en az 4 spor maddesi (üst sınır yok). Son 12 saatte oynanan maçlar yeni sayılır. Futbol (Süper Lig, millî takımlar, Avrupa kupaları) yanında basketbol, voleybol ve millî sporcuların sonuçları.
 - Oynanmış maçın sonucu ve resmî fikstür/kura resmî veridir: AA veya DHA haberi tek başına yeterlidir.
 - Kulüp ya da federasyonun resmî açıklaması (KAP bildirimi dahil), AA/DHA aktarıyorsa yeterlidir.
@@ -129,7 +136,7 @@ Günde 6 yayın, Türkiye saati: 08:00 (sabah); 11:00, 14:00 ve 17:00 (ogle; her
 ## Yayın kuralları
 - Her maddeye `time` alanı ekle ("SS:DD", Türkiye saati): kaynak sayfasında görünen yayın saati. Sayfada saat yoksa alanı hiç koyma; saat tahmin etme.
 - Her haberi doğru kategoriye koy; widget ve uygulama başlıkları kategoriye göre gruplar. Kategori içinde en popüler haber üstte.
-- Kaynak kuralı: sabit listedeki büyük yayınlardan biri (AA, DHA, Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet, BBC, DW, The Guardian, NPR, Al Jazeera, France 24, Euronews) **tek başına yeter**, olay kesinleşmişse (olmuş olay, açıklama, karar, maç sonucu, resmî veri). Bulduğun ikinci kaynağı yine ekle; popülerliği gösterir.
+- Kaynak kuralı: sabit listedeki büyük yayınlardan biri (AA, DHA, Hürriyet, NTV, Habertürk, Sözcü, Cumhuriyet, BBC, DW, The Guardian, NPR, Al Jazeera, Euronews) **tek başına yeter**, olay kesinleşmişse (olmuş olay, açıklama, karar, maç sonucu, resmî veri). Bulduğun ikinci kaynağı yine ekle; popülerliği gösterir.
 - İki kaynak ya da açıklayan şartı sürer: hassas haber (aşağıda) ve "iddia", "öne sürüldü", "kulislere göre" gibi kesinleşmemiş bilgi. Kesinleşmemiş bilgi söylenti değilse yayınlanmaz.
 - Madde tek, kısa, başlık gibi bir cümledir (yaklaşık 80 karakter). Ayrıntı, sıfat, yorum, tık avcılığı yok.
 - Çelişen sayı veya tek kaynaklı ayrıntı yazılmaz; yalnızca doğrulanan olay verilir.

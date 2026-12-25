@@ -28,7 +28,7 @@ PENCERE_SAAT = {"son-dakika": 4, "gundem": 4, "politika": 4, "ekonomi": 4, "spor
                 "bilim-teknoloji": 24, "kultur-sanat": 24}
 
 KAYNAKLAR = ["aa.com.tr", "dha.com.tr", "hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr",
-             "cumhuriyet.com.tr", "aljazeera.com", "france24.com", "euronews.com",
+             "cumhuriyet.com.tr", "aljazeera.com", "euronews.com",  # France 24 sayfaları 403 verdiği için çıkarıldı
              # Yabancı basın (Dünya bölümü; haber kendi cümlemizle Türkçe özetlenir)
              "bbc.com", "bbc.co.uk", "dw.com", "theguardian.com", "npr.org",
              # Tarihte bugün kaynakları (eski olay; sayfa tarihi aranmaz)
@@ -44,9 +44,10 @@ TEK_YETER_KOSE = {"sozluk.gov.tr", "tuik.gov.tr", "nasa.gov", "esa.int", "un.org
 TAVAN = {"tarihte-bugun": 3, "gunun-kosesi": 3}
 TARIH_TAVANI = 3          # tarihte-bugun bölge başına en fazla bu kadar madde
 AJANSLAR = {"aa.com.tr", "dha.com.tr"}
+AA_PAYI_EN_COK = 0.40   # yalnızca AA'ya dayanan haberin bültendeki en yüksek payı (uyarı)
 # Sabit listedeki büyük yayınlar: hassas olmayan, kesinleşmiş olayda tek başına yeter.
 BUYUK_YAYIN = AJANSLAR | {"hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr", "cumhuriyet.com.tr",
-                          "aljazeera.com", "france24.com", "euronews.com", "bbc.com", "bbc.co.uk", "dw.com",
+                          "aljazeera.com", "euronews.com", "bbc.com", "bbc.co.uk", "dw.com",
                           "theguardian.com", "npr.org"}
 SOYLENTI_KATEGORI = {"spor", "kultur-sanat"}  # spor transferi; kültür-sanatta magazin (yalnızca mesleki)
 OZEL_HAYAT = re.compile(r"(ilişki|aşk|sevgili|boşan|hamile|evlen|nişan|aldat|bebek bekle)", re.I)
@@ -270,6 +271,9 @@ def temizle(b, sorunlu):
         bolumler = {s.get("id"): s for s in r.get("sections", [])}
         for s in list(bolumler.values()):
             s["items"] = [m for m in s.get("items", []) if m.get("id") not in sorunlu]
+            for m in s["items"]:
+                # Uygulama ilk kaynağı gösterir: AA dışı kaynak varsa öne alınır (çeşitlilik).
+                m["sources"] = sorted(m.get("sources", []), key=lambda k: alan(k.get("url", "")) == "aa.com.tr")
         if yayin and "son-dakika" in bolumler:
             # Eskiyen son dakika haberi silinmez, Gündem'e taşınır.
             sd = bolumler["son-dakika"]
@@ -291,9 +295,9 @@ def denetle(b):
     if b.get("schemaVersion") != 1:
         hata.append("schemaVersion 1 olmalı")
     e = b.get("edition", {})
-    for alan in ["id", "date", "slot", "generatedAt", "publishedAt"]:
-        if not e.get(alan):
-            hata.append(f"edition.{alan} eksik")
+    for ad_ in ["id", "date", "slot", "generatedAt", "publishedAt"]:
+        if not e.get(ad_):
+            hata.append(f"edition.{ad_} eksik")
     if e.get("slot") not in SLOTLAR:
         hata.append("slot geçersiz")
     if [r.get("id") for r in b.get("regions", [])] != BOLGELER:
@@ -324,6 +328,15 @@ def denetle(b):
                 if (s.get("id") not in OZETSIZ and not m.get("summary") and not HASSAS.search(m.get("text", ""))
                         and not m.get("text", "").lower().startswith("söylenti")):
                     uyari.append(f"{ad}: özet yok")
+    haberler = [m for r in b.get("regions", []) for s in r.get("sections", []) if s.get("id") not in OZETSIZ
+                for m in s.get("items", [])]
+    yalniz_aa = [m for m in haberler if {alan(k.get("url", "")) for k in m.get("sources", [])} == {"aa.com.tr"}]
+    if haberler:
+        pay = len(yalniz_aa) / len(haberler)
+        print(f"KAYNAK yalnızca AA: {len(yalniz_aa)}/{len(haberler)} (%{pay * 100:.0f})")
+        if pay > AA_PAYI_EN_COK:
+            uyari.append(f"yalnızca AA'ya dayanan haber %{pay * 100:.0f}; en çok %{AA_PAYI_EN_COK * 100:.0f} olmalı. "
+                         "Bu haberlere başka sitelerden ikinci kaynak ekle ya da diğer sitelerin haberlerini seç")
     if not idler:
         hata.append("bülten boş")
     return hata, uyari

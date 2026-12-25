@@ -21,7 +21,7 @@ OZET_EN_UZUN = 400
 OZETSIZ = {"tarihte-bugun", "gunun-kosesi"}
 EN_ESKI = timedelta(hours=72)
 SON_DAKIKA_SAAT = 6      # "son-dakika" yalnızca bu kadar saat içindeki haberi taşır
-KATEGORI_TAVANI = 12     # bölge başına kategori başına en fazla madde (en yeniler kalır)
+KATEGORI_TAVANI = 12     # bölge başına kategori başına en fazla madde (görevin önem sırasıyla ilk sıradakiler kalır)
 # Yalnızca yeni haber: bu kadar saatten eski (saati belli) madde yayından düşer.
 # Sabah (10:00'dan önce) ve gece (22:00'den sonra) yayınları haber az olduğu için pencereyi iki katına çıkarır (en çok 24 saat).
 PENCERE_SAAT = {"son-dakika": 4, "gundem": 4, "politika": 4, "ekonomi": 4, "spor": 12,
@@ -44,6 +44,14 @@ TEK_YETER_KOSE = {"sozluk.gov.tr", "tuik.gov.tr", "nasa.gov", "esa.int", "un.org
 TAVAN = {"tarihte-bugun": 3, "gunun-kosesi": 3}
 TARIH_TAVANI = 3          # tarihte-bugun bölge başına en fazla bu kadar madde
 AJANSLAR = {"aa.com.tr", "dha.com.tr"}
+# Sabit listedeki büyük yayınlar: hassas olmayan, kesinleşmiş olayda tek başına yeter.
+BUYUK_YAYIN = AJANSLAR | {"hurriyet.com.tr", "ntv.com.tr", "haberturk.com", "sozcu.com.tr", "cumhuriyet.com.tr",
+                          "aljazeera.com", "france24.com", "euronews.com", "bbc.com", "bbc.co.uk", "dw.com",
+                          "theguardian.com", "npr.org"}
+SOYLENTI_KATEGORI = {"spor", "kultur-sanat"}  # spor transferi; kültür-sanatta magazin (yalnızca mesleki)
+OZEL_HAYAT = re.compile(r"(ilişki|aşk|sevgili|boşan|hamile|evlen|nişan|aldat|bebek bekle)", re.I)
+# Hassas haberin özeti bu ibarelerden biriyle biter (dayanılan açıklama ya da kesin karar olmadığı).
+HASSAS_IBARE = re.compile(r"(açıklamasına dayan|kesinleşmiş (bir )?(yargı )?karar (yok|bulunmu))", re.I)
 # Ölüm, suç isnadı ve sağlık: iki ayrı kaynak ya da cümlede açıklamayı yapan belli olmalı.
 HASSAS = re.compile(r"(\böldü\b|hayatını kaybet|yaşamını yitir|vefat|intihar|gözaltı|tutuklan|tutuklu|soruşturma|"
                     r"iddianame|suçlan|operasyonda yakalan|hastaneye|ameliyat|yoğun bakım|hastalığı)", re.I)
@@ -85,16 +93,18 @@ def kural_hatalari(m, kategori):
             alanlar.add(a)
     soylenti = metin.startswith("Söylenti:")
     if soylenti:
-        if kategori != "spor":
-            hata.append("söylenti yalnızca spor bölümünde olabilir")
+        if kategori not in SOYLENTI_KATEGORI:
+            hata.append("söylenti yalnızca spor ve kültür-sanat (magazin) bölümünde olabilir")
         if HASSAS.search(metin):
             hata.append("söylentide sağlık ve suç konusu olmaz")
+        if OZEL_HAYAT.search(metin):
+            hata.append("söylentide özel hayat olmaz")
     else:
         if BELIRSIZ.search(metin):
             hata.append("kesinleşmemiş ifade (iddia, öne sürülen, söylenti)")
-        resmi = AJANSLAR | (TEK_YETER_KOSE if kategori == "gunun-kosesi" else set())
+        resmi = BUYUK_YAYIN | (TEK_YETER_KOSE if kategori == "gunun-kosesi" else set())
         if len(alanlar) < 2 and not alanlar & resmi:
-            hata.append("tek kaynak ajans değil; ikinci bir kaynak gerekli")
+            hata.append("tek kaynak büyük yayın listesinde değil; ikinci bir kaynak gerekli")
         if HASSAS.search(metin) and len(alanlar) < 2 and not ACIKLAYAN.search(metin):
             hata.append("hassas haber: iki kaynak ya da açıklamayı yapan gerekli")
     return hata
@@ -112,8 +122,8 @@ def ozet_temizle(m, kategori):
         neden = f"{OZET_EN_UZUN} karakterden uzun"
     elif kategori in OZETSIZ:
         neden = "bu kategoride özet yok"
-    elif HASSAS.search(m.get("text", "")) or HASSAS.search(ozet):
-        neden = "hassas haberde özet yok"
+    elif (HASSAS.search(m.get("text", "")) or HASSAS.search(ozet)) and not HASSAS_IBARE.search(ozet):
+        neden = "hassas haberin özeti dayanılan açıklamayı ya da kesin karar olmadığını söylemeli"
     elif m.get("text", "").lower().startswith("söylenti"):
         neden = "söylentide özet yok"
     elif ingilizce_mi(ozet):
@@ -271,8 +281,7 @@ def temizle(b, sorunlu):
             if yayin:  # eski haberi at
                 pencere = PENCERE_SAAT.get(k, 24) * (2 if yayin.hour < 10 or yayin.hour >= 22 else 1)
                 s["items"] = [m for m in s["items"] if (yas_dakika(m, yayin) or 0) <= min(pencere, 24) * 60]
-            if yayin:  # en yeni üstte; saatsiz maddeler sonda, kendi sırasıyla
-                s["items"].sort(key=lambda m: (yas_dakika(m, yayin) is None, yas_dakika(m, yayin) or 0))
+            # Sıra görevin verdiği önem sırasıdır (en popüler üstte); betik sıralamaz.
             s["items"] = s["items"][:TAVAN.get(k, KATEGORI_TAVANI)]
         r["sections"] = [bolumler[k] for k in KATEGORILER if k in bolumler and bolumler[k]["items"]]
 

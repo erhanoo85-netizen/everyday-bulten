@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-25-sabah",
-    "date": "2026-12-25",
+    "id": "2026-12-26-sabah",
+    "date": "2026-12-26",
     "slot": "sabah",
-    "generatedAt": "2026-12-25T08:07:00+03:00",
-    "publishedAt": "2026-12-25T08:07:00+03:00"
+    "generatedAt": "2026-12-26T08:30:00+03:00",
+    "publishedAt": "2026-12-26T08:30:00+03:00"
   },
   "regions": [
     {
@@ -17,17 +17,21 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "x1",
-              "text": "İçişleri Bakanlığı bazı iller için sarı kodlu meteorolojik uyarı yaptı",
+              "id": "n1",
+              "text": "Avcılar'da 5 katlı iş hanının çatısında çıkan yangın söndürüldü",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/avcilarda-5-katli-is-haninin-catisinda-yangin-43427471"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/avcilar-da-5-katli-is-haninin-yangin-p393754"
                 }
               ],
-              "time": "07:13",
-              "summary": "Bakanlık, bazı illerde beklenen kuvvetli yağış ve fırtına nedeniyle sarı kodlu uyarı yayımladı. Uyarı kapsamındaki illerde hava koşullarına dikkat edilmesi istendi."
+              "time": "05:18",
+              "summary": "Yangın iş hanının çatısında çıktı ve rüzgârın etkisiyle bitişikteki binanın çatısına sıçradı. İtfaiye ekipleri yangını söndürdü. Sözcü'ye göre iş hanında maddi hasar oluştu."
             }
           ]
         },
@@ -36,30 +40,111 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "x2",
-              "text": "Mülki idare amirlikleri, İçişleri ve AFAD'a ilişkin atama kararları Resmi Gazete'de",
+              "id": "n3",
+              "text": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
               "unverified": false,
               "sources": [
                 {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-43427408"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-1757263"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-3937917"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-sivil-havacilik-genel-muduru-gorevden-alindi-2568154"
+                },
+                {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede/4170518"
+                  "url": "https://www.aa.com.tr/tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi/4171448"
                 }
               ],
-              "time": "01:57",
-              "summary": "Resmi Gazete'de yayımlanan kararlar mülki idare amirlikleri, İçişleri Bakanlığı merkez birimleri ve AFAD'daki atama ile görevden almaları kapsıyor."
+              "time": "00:37",
+              "summary": "Atama kararı Resmî Gazete'de yayımlandı. Cumhuriyet'e göre aynı kararla önceki Sivil Havacılık Genel Müdürü görevden alındı."
             },
             {
-              "id": "x3",
-              "text": "Erzurum'da sonbahar yağışı uzun yıllar ortalamasının yaklaşık 1,8 katına çıktı",
+              "id": "n4",
+              "text": "Meteoroloji: Balkanlar'dan gelen soğuk hava birçok ilde sağanak getiriyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/erzurumda-bu-sene-sonbahar-yagislari-18-yillik-ortalamanin-yaklasik-1-8-katina-cikti/4170510"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/balkanlardan-gelen-soguk-hava-vuracak-istanbul-dahil-bircok-ilde-saganak-ve-firtina-bekleniyor-sel-dolu-heyelan-ve-hortum-43427475"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/hava-durumu-istanbul-meteoroloji-saat-verdi-termometre-dusuyor-7-bolgede-saganak-3937927"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-26-aralik-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2568166"
                 }
               ],
-              "time": "01:10",
-              "summary": "Erzurum'da bu yıl sonbahar mevsiminde ölçülen toplam yağış miktarı, 2003-2020 dönemi ortalamasının yaklaşık 1,8 katı oldu."
+              "time": "07:02",
+              "summary": "Meteoroloji Genel Müdürlüğüne göre bugün yurdun birçok bölgesinde yağmur ve sağanak bekleniyor. Muğla ve Antalya için kuvvetli yağış uyarısı yapıldı. Kuzeybatıda sıcaklıkların 4 ila 6 derece düşmesi tahmin ediliyor."
+            },
+            {
+              "id": "n5",
+              "text": "Sakarya'da 15 yıl önce kaybolan kadının dosyasında 4 şüpheli tutuklandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/15-yil-once-kaybolan-sevda-ayhan-sorusturmasinda-4-supheli-tutuklandi-43427409"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/sakarya-da-15-yildir-kayip-olan-kadin-dosyasinda-4-kisi-tutuklandi-2568093"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/15-yillik-kayip-dosyasinda-4-tutuklama-p393744"
+                }
+              ],
+              "time": "00:40",
+              "summary": "Taraklı'da 2011'den beri kayıp olan kadının bulunmasına yönelik soruşturmada gözaltına alınan 6 şüpheliden 4'ü tutuklandı. Cumhuriyet'e göre 2 şüpheli hakkında ev hapsi kararı verildi. Kesinleşmiş bir karar yoktur."
+            },
+            {
+              "id": "n6",
+              "text": "Diyarbakır'da 7 katlı apartmanda çıkan yangında 40 kişi tahliye edildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/diyarbakir-da-bina-yangini-7-kisi-dumandan-etkilendi-3937920"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/diyarbakir-da-7-katli-binada-yangin-cikti-7-kisi-hastaneye-kaldirildi-p393733"
+                }
+              ],
+              "time": "01:43",
+              "summary": "Bağlar ilçesindeki apartmanın 5. katındaki dairede çıkan yangın itfaiye tarafından söndürüldü. DHA'nın haberine göre dumandan etkilenen 7 kişi hastaneye kaldırıldı. Bilgiler DHA'nın haberine ve Habertürk açıklamasına dayanır."
+            }
+          ]
+        },
+        {
+          "id": "politika",
+          "title": "Politika",
+          "items": [
+            {
+              "id": "n8",
+              "text": "Bakan Gürlek: 13. Yargı Paketi'ni Meclis'e sunuyoruz",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-13-yargi-paketimizi-meclise-sunuyoruz-43427415"
+                }
+              ],
+              "time": "00:44",
+              "summary": "Adalet Bakanı Akın Gürlek, yeni yargı paketinin Meclis'e sunulacağını söyledi. Hürriyet'e göre pakette yargılamaların hızlandırılmasına yönelik adımlar yer alıyor."
             }
           ]
         },
@@ -68,114 +153,51 @@
           "title": "Spor",
           "items": [
             {
-              "id": "x4",
-              "text": "Trendyol 1. Lig'in ilk devresinde 13 takım teknik direktör değiştirdi",
+              "id": "n9",
+              "text": "Ziraat Türkiye Kupası son 16 turu eşleşmeleri belli oldu",
               "unverified": false,
               "sources": [
                 {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/ziraat-turkiye-kupasi-nda-son-16-turu-eslesmeleri-belli-oldu-3937829"
+                },
+                {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/trendyol-1-ligde-ilk-devrede-13-takim-teknik-direktor-degistirdi/4170509"
+                  "url": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978"
                 }
               ],
-              "time": "01:10",
-              "summary": "19 haftalık ilk devrede 13 takımda toplam 18 teknik direktör ayrılığı yaşandı."
+              "time": "15:23",
+              "summary": "Kura çekimi yapıldı. AA'ya göre müsabakalar 12, 13 ve 14 Ocak 2027 tarihlerinde tek maç eleme usulüne göre oynanacak."
             },
             {
-              "id": "x5",
-              "text": "Milli sporcu İnci Göger basketbolun ardından judoda da madalya kazandı",
+              "id": "n10",
+              "text": "PFDK Süper Lig'den 4 kulübe para cezası verdi",
               "unverified": false,
               "sources": [
                 {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/pfdk-den-4-super-lig-kulubune-para-cezasi-3937789"
+                },
+                {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/isitme-engelli-milli-sporcu-inci-goger-basketbolun-ardindan-judoda-da-madalya-kazandi/4170503"
+                  "url": "https://www.aa.com.tr/tr/spor/pfdkden-4-super-lig-kulubune-para-cezasi/4170824"
                 }
               ],
-              "time": "01:06",
-              "summary": "Samsun'da yaşayan 25 yaşındaki işitme engelli milli sporcu, basketbol ve judoda katıldığı uluslararası organizasyonlarda madalya kazandı."
+              "time": "12:46",
+              "summary": "Profesyonel Futbol Disiplin Kurulu, Trendyol Süper Lig'den 4 kulübe para cezası verdi."
             },
             {
-              "id": "x6",
-              "text": "Beşiktaş, Eskişehirspor'u 5-0 yenip Türkiye Kupası'nda son 16'ya yükseldi",
+              "id": "n11",
+              "text": "Milli sporcular 2026'da 6 bin 801 madalya kazandı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404"
+                  "url": "https://www.aa.com.tr/tr/spor/milli-sporcular-2026da-2-bin-91i-altin-olmak-uzere-6-bin-801-madalya-kazandi/4170681"
                 }
               ],
-              "time": "22:27",
-              "summary": "Ziraat Türkiye Kupası 5. turunda Nesine 3. Lig takımı Eskişehirspor'u konuk eden Beşiktaş, maçı 5-0 kazanarak son 16 turuna çıktı."
-            },
-            {
-              "id": "x7",
-              "text": "Trabzonspor, Sebatspor'u 4-1 yenip Türkiye Kupası'nda son 16'ya kaldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343"
-                }
-              ],
-              "time": "21:05",
-              "summary": "Trabzonspor, Ziraat Türkiye Kupası 5. eleme turunda Sebatspor'u 4-1 yenerek son 16 turuna yükseldi."
-            },
-            {
-              "id": "x8",
-              "text": "Trabzonspor, Brezilyalı forvet Richarlison'u renklerine bağladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/trabzonspor-brezilyali-forvet-richarlisonu-renklerine-bagladi/4169988"
-                }
-              ],
-              "time": "15:29",
-              "summary": "Trabzonspor Kulübü, Brezilyalı futbolcu Richarlison de Andrade ile 2,5+1 yıllık sözleşme imzaladığını duyurdu."
-            },
-            {
-              "id": "x9",
-              "text": "91. Büyük Atatürk Koşusu 27 Aralık'ta Ankara'da düzenlenecek",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-27-aralikta-gerceklestirilecek/4169795"
-                }
-              ],
-              "time": "13:29",
-              "summary": "Başkentte 27 Aralık Pazar günü yapılacak 91. Büyük Atatürk Koşusu için basın toplantısı düzenlendi."
-            },
-            {
-              "id": "x10",
-              "text": "Gençlerbirliği, santrfor Umut Nayir'in transferinde Trabzonspor ile anlaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/genclerbirligi-umut-nayir-ile-anlasti/4169738"
-                }
-              ],
-              "time": "12:50",
-              "summary": "Gençlerbirliği Kulübü Başkanı Ali Osman Avşar, santrfor Umut Nayir'in transferi konusunda Trabzonspor ile anlaştıklarını söyledi."
-            }
-          ]
-        },
-        {
-          "id": "ekonomi",
-          "title": "Ekonomi",
-          "items": [
-            {
-              "id": "x11",
-              "text": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de yayımlandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-kararina-iliskin-teblig-resmi-gazetede/4170524"
-                }
-              ],
-              "time": "04:21",
-              "summary": "Asgari Ücret Tespit Komisyonu Kararına ilişkin tebliğ Resmi Gazete'de yayımlanarak yürürlüğe ilişkin metin kamuoyuna duyuruldu."
+              "time": "11:08",
+              "summary": "AA'nın aktardığı verilere göre milli sporcuların yıl içindeki madalyalarının 2 bin 91'i altın."
             }
           ]
         },
@@ -184,30 +206,21 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
-              "id": "x12",
-              "text": "KAAN'ın ilk prototipi ilk uçuşunda 10 bin feet irtifaya ulaştı",
+              "id": "n12",
+              "text": "DENEYAP Kış Okulu'na başvurular 4 Ocak 2027'de sona erecek",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-seri-uretime-esas-ilk-prototipi-ilk-ucusunda-10-bin-feet-irtifaya-ve-230-knot-surate-ulasti/4170348"
-                }
-              ],
-              "time": "21:10",
-              "summary": "Savunma Sanayii Başkanı Haluk Görgün'e göre seri üretime esas ilk prototip, 15 dakika süren ilk uçuşunda 10 bin feet irtifaya ve 230 knot sürate ulaştı."
-            },
-            {
-              "id": "x13",
-              "text": "Türkiye'nin ilk bilgisayarı IBM 650 Samsun Bilim Merkezi'nde sergileniyor",
-              "unverified": false,
-              "sources": [
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/deneyap-kis-okuluna-basvurular-4-ocak-2027de-sona-erecek-43427335"
+                },
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-ilk-bilgisayari-ibm-650-samsunda-sergileniyor/4170027"
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-kis-okuluna-basvurular-4-ocak-2027ye-kadar-yapilabilecek/4171336"
                 }
               ],
-              "time": "15:52",
-              "summary": "Samsun Büyükşehir Belediyesi ve TÜBİTAK işbirliğiyle kurulan Samsun Bilim Merkezi ve Planetaryum'da Türkiye'nin ilk bilgisayarı olan IBM 650 sergileniyor."
+              "time": "21:47",
+              "summary": "Sanayi ve Teknoloji Bakanlığı, DENEYAP Kış Okulu başvuruları için son tarihin 4 Ocak 2027 olduğunu bildirdi."
             }
           ]
         },
@@ -216,69 +229,117 @@
           "title": "Kültür ve sanat",
           "items": [
             {
-              "id": "x14",
-              "text": "TRT ortak yapımı 'Rafadan Tayfa: Gordion' filminin galası Ankara'da yapıldı",
+              "id": "n13",
+              "text": "Sakaryalı 5 çocuk uluslararası piyano yarışmasında başarı kazandı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373"
+                  "url": "https://www.aa.com.tr/tr/kultur/piyanonun-cocuk-yetenekleri-ilk-kez-katildiklari-uluslararasi-yarismada-basariya-ulasti/4171436"
                 }
               ],
-              "time": "21:53",
-              "summary": "TRT ve ISF Studios ortak yapımı animasyon film, Ankara'da çocuk izleyicilerle buluştu."
+              "time": "00:08",
+              "summary": "AA'ya göre çocuklar Golden Time Talent Uluslararası Piyano Yarışması'ndaki başarılarıyla Londra'daki gala konserinde sahne alacak."
             },
             {
-              "id": "x15",
-              "text": "Türk yapımı 'Veha' ve 'Zero' filmleri Rotterdam Film Festivali'ne seçildi",
+              "id": "n14",
+              "text": "TGC'nin sergisi 22 Ocak'a kadar Basın Müzesi'nde görülebilecek",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/kultur-sanat/tgc-nin-duzenledigi-sergi-22-ocak-a-kadar-basin-muzesi-nde-ey-ozgurluk-2568162"
                 }
               ],
-              "time": "15:54",
-              "summary": "'Festivaller İstanbul'da' projesinde yer alan iki film, 56. Uluslararası Rotterdam Film Festivali'nin seçkisinde yer aldı."
+              "summary": "Cumhuriyet'e göre Türkiye Gazeteciler Cemiyeti'nin düzenlediği sergi 22 Ocak'a kadar ziyaret edilebilecek."
             },
             {
-              "id": "x16",
-              "text": "Skyroad ile Keşfet Fotoğraf Yarışması'nda ödüller sahiplerini buldu",
+              "id": "n15",
+              "text": "Hollanda'nın Zaandam kentinde İpek Yolu Festivali başladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/7-skyroad-ile-kesfet-fotograf-yarismasinda-oduller-sahiplerini-buldu/4169993"
+                  "url": "https://www.aa.com.tr/tr/kultur/hollandada-turk-dunyasini-bulusturan-ipek-yolu-festivali-basladi/4171286"
                 }
               ],
-              "time": "15:32",
-              "summary": "Albayrak Medya'nın seyahat yayıncılığı markası Skyroad'ın bu yıl yedincisini düzenlediği yarışmada 'Dünyanın Seyahat Rotalarını Keşfet' temasıyla ödüller verildi."
+              "time": "20:50",
+              "summary": "AA'ya göre festival farklı coğrafya ve kültürleri ortak tarih ve medeniyet mirası çevresinde buluşturmayı hedefliyor."
+            }
+          ]
+        },
+        {
+          "id": "yabanci-basin",
+          "title": "Yabancı basından",
+          "items": [
+            {
+              "id": "n16",
+              "text": "Al Jazeera: Kuzey Kıbrıs'ta birleşme yanlısı partiler hükümet kurmak için anlaştı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+                }
+              ],
+              "time": "02:50",
+              "summary": "Al Jazeera'ya göre bu, 2019'dan bu yana Kuzey Kıbrıs'ın cumhurbaşkanı ile başbakanının birleşme konusunda aynı çizgide olduğu ilk dönem."
             },
             {
-              "id": "x17",
-              "text": "Mehmet Akif Ersoy'u anlatan panel Ankara'da düzenlendi",
+              "id": "n17",
+              "text": "BBC: ABD'deki fırtınalar nedeniyle binlerce kişi elektriksiz kaldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/dil-edebiyat-ve-dusunce-ekseninde-mehmet-akif-ersoy-paneli-ankarada-duzenlendi/4169914"
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
                 }
               ],
-              "time": "14:37",
-              "summary": "Panelde konuşan Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, gençlerin Mehmet Akif'in eserlerini okumasının önemine dikkat çekti."
+              "time": "00:15",
+              "summary": "BBC'ye göre kuzeydoğu en çok etkilenen bölge oldu. 2 bin 700'den fazla uçuş gecikti, 400 uçuş iptal edildi."
             },
             {
-              "id": "x18",
-              "text": "Luz Casal 28 Aralık'ta İzmir'de konser verecek",
+              "id": "n18",
+              "text": "Al Jazeera: Yeni Zelanda'daki orman yangınında 16 ev yıkıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/piensa-en-mi-ile-hafizalara-kazinan-luz-casal-28-aralikta-izmirde-konser-verecek/4169840"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
                 }
               ],
-              "time": "13:44",
-              "summary": "İspanyol şarkıcı, 50 yılı aşkın müzik kariyerinin sevilen eserlerini İzmir'de seslendirecek."
+              "time": "07:19",
+              "summary": "Al Jazeera'ya göre Noel gününde 600'den fazla kişi bölgeden tahliye edildi. Yangınla mücadelede yaklaşık 100 itfaiyeci görev yapıyor."
+            },
+            {
+              "id": "n19",
+              "text": "BBC ve Al Jazeera: Ekvador'da heyelanlarda en az 17 kişi öldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+                }
+              ],
+              "time": "06:31",
+              "summary": "BBC'ye göre Esmeraldas eyaletinde şiddetli yağmurun yol açtığı heyelanlar yaşandı. Bilgiler Ekvador hükûmetinin açıklamasına dayanır."
+            },
+            {
+              "id": "n20",
+              "text": "The Guardian: NATO, Finlandiya'daki ihlalin ardından doğu kanadını güçlendirecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+                }
+              ],
+              "time": "01:54",
+              "summary": "The Guardian'a göre NATO Genel Sekreteri, ittifakın doğu kanadındaki güvenliği güçlendirmeyi sürdüreceğini söyledi."
             }
           ]
         },
@@ -287,39 +348,39 @@
           "title": "Günün köşesi",
           "items": [
             {
-              "id": "x20",
-              "text": "Günün sözü: Sevmek ya da sevmiş olmak yeter; ötesini isteme. — Victor Hugo",
+              "id": "n21",
+              "text": "Günün sözü: Sevelim sevilelim, dünya kimseye kalmaz. — Yunus Emre",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikisöz",
-                  "url": "https://en.wikiquote.org/wiki/Victor_Hugo"
+                  "url": "https://tr.wikiquote.org/wiki/Yunus_Emre"
                 },
                 {
                   "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/Victor_Hugo"
+                  "url": "https://tr.wikipedia.org/wiki/Yunus_Emre"
                 }
               ]
             },
             {
-              "id": "x21",
-              "text": "Bugünün rakamı: NASA verisine göre Ay, Dünya'dan ortalama yaklaşık 384 bin km uzaklıkta.",
+              "id": "n22",
+              "text": "Bugünün rakamı: NASA verisine göre Mars, Güneş'ten ortalama yaklaşık 228 milyon km uzaklıkta.",
               "unverified": false,
               "sources": [
                 {
                   "title": "NASA",
-                  "url": "https://science.nasa.gov/moon/facts/"
+                  "url": "https://science.nasa.gov/mars/facts/"
                 }
               ]
             },
             {
-              "id": "x22",
-              "text": "Bugünün kelimesi: dingin — durgun, sakin.",
+              "id": "n23",
+              "text": "Bugünün kelimesi: yakamoz — deniz suyunun geceleyin ışıldaması.",
               "unverified": false,
               "sources": [
                 {
                   "title": "TDK",
-                  "url": "https://sozluk.gov.tr/kelime/dingin"
+                  "url": "https://sozluk.gov.tr/kelime/yakamoz"
                 }
               ]
             }
@@ -332,51 +393,82 @@
       "title": "Dünya",
       "sections": [
         {
+          "id": "son-dakika",
+          "title": "Son dakika",
+          "items": [
+            {
+              "id": "n25",
+              "text": "Noel ateşkesi bitti, Rusya Kiev'e füze saldırısı düzenledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/noel-ateskesi-bitti-rusya-kievi-fuzelerle-vurdu-1757269"
+                },
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-sona-erdi/4171442"
+                }
+              ],
+              "time": "06:20",
+              "summary": "BBC'ye göre saldırılarda en az 11 kişi yaralandı ve kentin doğu kesiminde su kesildi. Al Jazeera'ya göre saldırı, 48 saatlik Noel ateşkesinin bitiminden kısa süre sonra yaşandı."
+            },
+            {
+              "id": "n26",
+              "text": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/endonezya-da-5-5-buyuklugunde-deprem-3937925"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/endonezyada-5-5-buyuklugunde-deprem/4171461"
+                }
+              ],
+              "time": "03:10",
+              "summary": "Depremin büyüklüğü AA ve Habertürk haberlerinde 5,5 olarak verildi."
+            }
+          ]
+        },
+        {
           "id": "gundem",
           "title": "Gündem",
           "items": [
             {
-              "id": "x25",
-              "text": "ABD'de fırtınalar tatil seyahatlerini aksattı, uçuşlar iptal ve gecikti",
+              "id": "n28",
+              "text": "İsrail, Batı Şeria'daki 59 yerleşim yerinin adını 2023'ten bu yana değiştirdi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
-                },
-                {
-                  "title": "DW",
-                  "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/israil-2023ten-bu-yana-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-43427467"
                 }
               ],
-              "time": "04:21",
-              "summary": "Yılın en yoğun seyahat dönemlerinden birinde binlerce uçuş ertelendi ya da iptal edildi. ABD ve Kanada'nın bazı kıyı bölgeleri için sel uyarısı verildi."
+              "time": "02:56",
+              "summary": "Hürriyet'e göre değişiklikler İsrail'in Batı Şeria'daki varlığını kalıcı hale getirme girişimlerinin bir parçası olarak sunuluyor."
             },
             {
-              "id": "x26",
-              "text": "Batı Şeria'da Nablus'ta Filistinli bir ailenin aracı ateşe verildi",
+              "id": "n29",
+              "text": "Lübnan'da Noel arasının ardından Hükümet Sarayı çevresinde yeniden olaylar çıktı",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/bati-seriada-filistin-topraklarini-gasbeden-israilliler-filistinli-bir-ailenin-aracini-kundakladi/4170519"
+                  "url": "https://www.aa.com.tr/tr/dunya/lubnanda-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-olaylar-cikti/4171460"
                 }
               ],
-              "time": "01:59",
-              "summary": "AA'nın haberine göre olay işgal altındaki Batı Şeria'nın Nablus kentinde yaşandı."
-            },
-            {
-              "id": "x27",
-              "text": "Beytüllahim'de Noel barış mesajlarıyla kutlandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/beytullahimde-noel-israil-saldirilarinin-golgesinde-baris-mesajlariyla-kutlaniyor/4170512"
-                }
-              ],
-              "time": "01:11",
-              "summary": "Hazreti İsa'nın doğduğuna inanılan, işgal altındaki Batı Şeria'nın güneyindeki Beytüllahim'de Noel kutlamaları barış mesajlarıyla yapıldı."
+              "time": "02:34",
+              "summary": "AA haberine göre olaylar Noel arasından sonra Beyrut'taki Hükümet Sarayı çevresinde yaşandı."
             }
           ]
         },
@@ -385,17 +477,38 @@
           "title": "Politika",
           "items": [
             {
-              "id": "x28",
-              "text": "Trump: ABD'nin Küba'ya yönelik adımlarına önümüzdeki haftalarda karar verilecek",
+              "id": "n30",
+              "text": "Çin'den ABD'ye Küba çıkışı: Baskıdan vazgeçmezseniz karşı önlem alırız",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz/4170520"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/cin-kuba-icin-devreye-girdi-karsi-onlemler-aliriz-1757265"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
                 }
               ],
-              "time": "02:41",
-              "summary": "Trump, Küba'nın ABD için tehdit oluşturacak bir orduya veya silahlara sahip olmasını istemediklerini söyledi. France 24'e göre askeri operasyonun gerekip gerekmediğine önümüzdeki birkaç hafta içinde karar verecek."
+              "time": "04:12",
+              "summary": "NTV'ye göre Çin, ABD'ye Küba'ya yönelik baskıdan vazgeçme çağrısı yaptı. Al Jazeera, ABD'ye ait bir savaş gemisinin Küba kıyıları açığında görüldüğünü bildirdi."
+            },
+            {
+              "id": "n31",
+              "text": "İran: Savaş yeniden başlarsa ABD bağlantılı yapay zekâ altyapısı hedef olabilir",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/irandan-abdye-bolgedeki-yapay-zeka-yatirimlarinizi-hedef-aliriz-tehdidi-/4170989"
+                }
+              ],
+              "time": "01:13",
+              "summary": "İran sözcüsü, savaşın yeniden başlaması halinde Körfez'deki ABD bağlantılı yapay zekâ altyapısını hedef alabileceklerini söyledi."
             }
           ]
         },
@@ -404,66 +517,77 @@
           "title": "Spor",
           "items": [
             {
-              "id": "x29",
-              "text": "Cristiano Ronaldo, Al-Nassr'ın Suudi Süper Kupası'nı kazandığı finalde gol attı",
+              "id": "n32",
+              "text": "Wembanyama 41 sayı attı: NBA Noel maçlarında Spurs, Celtics, Sixers ve Thunder kazandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078"
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup"
                 }
               ],
-              "time": "09:29",
-              "summary": "France 24'e göre Ronaldo bu golle kariyerinde 1000 gol sınırına sekiz gol kaldığını gösterdi."
-            }
-          ]
-        },
-        {
-          "id": "bilim-teknoloji",
-          "title": "Bilim ve teknoloji",
-          "items": [
+              "time": "23:12",
+              "summary": "The Guardian'a göre San Antonio Spurs, son şampiyonu yendi. LeBron James eski takımına karşı kazandı."
+            },
             {
-              "id": "x31",
-              "text": "Hollanda mahkemesi Meta akıllı gözlüklerinin satışını durdurdu",
+              "id": "n33",
+              "text": "LeBron ile Bronny James NBA tarihinde karşı karşıya gelen ilk baba-oğul oldu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers"
+                }
+              ],
+              "time": "04:58",
+              "summary": "The Guardian'a göre Noel günü yapılan maçta LeBron eski takımına karşı kazandı, Bronny ise bireysel düelloyu kazandı."
+            },
+            {
+              "id": "n34",
+              "text": "NFL Noel maçlarında Bills, Denver'ı yendi; Bears ve Lions playoff'u garantiledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup"
+                }
+              ],
+              "time": "00:34",
+              "summary": "The Guardian'a göre Josh Allen, maçın bitmesine 70 saniye kala DJ Moore'a 46 yarda touchdown pası attı."
+            },
+            {
+              "id": "n35",
+              "text": "Jake Paul, Dubai'deki nakavt yenilgisinin ardından boksa devam edeceğini söyledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing"
+                }
+              ],
+              "time": "07:34",
+              "summary": "The Guardian'a göre Cédric Doumbé'ye 6. rauntta nakavtla yenilen Jake Paul, emeklilik sözünden döndü."
+            },
+            {
+              "id": "n36",
+              "text": "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/aston-villa-emiliano-buendianin-sozlesmesini-uzatti-43427071"
                 },
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/hollanda-dan-akilli-gozluk-karari-satisi-durduruldu-3937560"
-                }
-              ],
-              "time": "19:40",
-              "summary": "Mahkeme, cihazların gizlilik açısından kabul edilemez risk oluşturduğunu belirtti. Meta, kararın hatalı bir değerlendirmeye dayandığını söyleyerek itiraz edeceğini duyurdu."
-            },
-            {
-              "id": "x32",
-              "text": "Amazon, Avustralya'da yapay zekâ destekli bazı oyuncakların satışını kaldırmaya başladı",
-              "unverified": false,
-              "sources": [
+                  "url": "https://www.haberturk.com/spor/aston-villa-emiliano-buendia-nin-sozlesmesini-uzatti-3937821"
+                },
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi/4169394"
+                  "url": "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941"
                 }
               ],
-              "time": "13:15",
-              "summary": "AA'ya göre kaldırılan ürünler, çocukların sesli komutlarla yapay zekâ sohbet botlarıyla iletişim kurmasını sağlayan oyuncaklar."
-            },
-            {
-              "id": "x33",
-              "text": "Texas'ta mahkeme, TikTok'un eyaletin ebeveyn kontrolü yasasını ihlal ettiğine hükmetti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-mahkeme-tiktokun-texasin-ebeveyn-kontrolu-yasasi-scopeu-ihlal-ettigine-karar-verdi/4169344"
-                }
-              ],
-              "time": "12:29",
-              "summary": "Karar, ABD'nin Texas eyaletindeki mahkemeden çıktı ve eyaletin ebeveyn kontrolü yasasına ilişkin."
+              "time": "14:48",
+              "summary": "Hürriyet'e göre Arjantinli futbolcu Fenerbahçe'nin transfer listesinde yer alıyordu."
             }
           ]
         },
@@ -472,32 +596,32 @@
           "title": "Tarihte bugün",
           "items": [
             {
-              "id": "x34",
-              "text": "1991: Mihail Gorbaçov, Sovyetler Birliği Devlet Başkanlığı'ndan istifa etti.",
+              "id": "n37",
+              "text": "2004: Hint Okyanusu'ndaki 9,1 büyüklüğündeki deprem tsunamiye yol açtı.",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/December_25"
+                  "title": "Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/December_26"
                 },
                 {
                   "title": "History",
-                  "url": "https://www.history.com/this-day-in-history/december-25/gorbachev-resigns-as-president-of-the-ussr"
+                  "url": "https://www.history.com/this-day-in-history/december-26"
                 }
               ]
             },
             {
-              "id": "x35",
-              "text": "2021: James Webb Uzay Teleskobu uzaya fırlatıldı.",
+              "id": "n38",
+              "text": "1898: Marie ve Pierre Curie radyumu keşfettiklerini duyurdu.",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/December_25"
+                  "title": "Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/December_26"
                 },
                 {
-                  "title": "NASA",
-                  "url": "https://science.nasa.gov/mission/webb/"
+                  "title": "History",
+                  "url": "https://www.history.com/this-day-in-history/december-26"
                 }
               ]
             }

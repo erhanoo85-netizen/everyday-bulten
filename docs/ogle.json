@@ -4,8 +4,8 @@
     "id": "2026-12-26-ogle",
     "date": "2026-12-26",
     "slot": "ogle",
-    "generatedAt": "2026-12-26T11:20:00+03:00",
-    "publishedAt": "2026-12-26T11:20:00+03:00"
+    "generatedAt": "2026-12-26T14:20:00+03:00",
+    "publishedAt": "2026-12-26T14:20:00+03:00"
   },
   "regions": [
     {
@@ -17,29 +17,33 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "o1",
-              "text": "Bartın'daki maden ocağı parlamasında ölenlerin sayısı 5'e yükseldi",
+              "id": "r1",
+              "text": "Uludağ'da telesiyej arızası nedeniyle çok sayıda kişi mahsur kaldı",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/amasrada-maden-ocagindaki-parlamada-can-kaybi-5e-yukseldi-43427550"
+                  "url": "https://www.hurriyet.com.tr/gundem/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-tahliye-calismasi-baslatildi-43427787"
                 },
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/bartindaki-maden-ocagi-patlamasindan-bir-aci-haber-daha-1757305"
+                  "url": "https://www.ntv.com.tr/turkiye/galeri-uludagda-telesiyej-arizasi-cok-sayida-kisi-mahsur-kaldi-1757333"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/son-dakika-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-p393834"
                 },
                 {
                   "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/bartin-da-maden-ocagindaki-parlamada-olu-sayisi-5-e-cikti-2568191"
+                  "url": "https://www.sozcu.com.tr/son-dakika-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-p393834"
                 },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/bartinda-maden-ocagindaki-gocukte-yaralanan-1-kisi-daha-hayatini-kaybetti/4171505"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-haberi-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-3937988"
                 }
               ],
-              "time": "10:31",
-              "summary": "Amasra'da 7 Aralık'ta bir özel maden ocağında meydana gelen parlamada yaralanan 29 yaşındaki bir işçi tedavi gördüğü hastanede yaşamını yitirdi. Cumhuriyet'e göre 11 işçinin tedavisi sürüyor. Bilgiler hastane ve yerel kurum açıklamasına dayanır."
+              "time": "12:44",
+              "summary": "Bursa Uludağ'da telesiyejde yaşanan arıza sonrası mahsur kalanlar için kurtarma ve tahliye çalışması başlatıldı. Habertürk'e göre mahsur kalanların bir bölümü kurtarıldı."
             }
           ]
         },
@@ -48,38 +52,72 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "o2",
-              "text": "Terörle mücadele kapsamında 9 kişi ve 11 kuruluşun mal varlığı donduruldu",
+              "id": "r2",
+              "text": "Beylikdüzü'nde çok katlı binada çıkan yangında ekipler müdahale etti",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-donduruldu-43427489"
+                  "url": "https://www.hurriyet.com.tr/gundem/beylikduzunde-14-katli-binada-yangin-bolgeye-ekipler-sevk-edildi-43427695"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-donduruldu-1757297"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/beylikduzu-nde-14-katli-binada-yangin-6-kisi-kurtarildi-3937982"
                 },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-dondurulurken-bazilarina-yonelik-karar-kaldirildi/4171469"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/beylikduzu-nde-15-katli-binada-yangin-2-kisi-asansorde-mahsur-kaldi-2568232"
                 }
               ],
-              "time": "08:50",
-              "summary": "AA'ya göre 11 kişinin mal varlığına ilişkin dondurma kararı ise terör örgütlerine finansman sağladıklarına dair makul sebepler ortadan kalktığı için kaldırıldı. NTV'ye göre kararı Hazine ve Maliye Bakanlığı aldı."
+              "time": "11:32",
+              "summary": "İstanbul Beylikdüzü'nde çok katlı bir binada yangın çıktı, olay yerine ekipler sevk edildi. Hürriyet ve Habertürk'e göre 6 kişi kurtarıldı."
             },
             {
-              "id": "o3",
-              "text": "Ardahan ve Kars'ta dondurucu soğuk etkisini sürdürüyor",
+              "id": "r3",
+              "text": "Van'da depremden etkilenenler için konteyner kurulumu sürüyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/gundem/ardahan-ve-karsta-dondurucu-soguklar-etkisini-surduruyor/4171501"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/van-da-depremden-etkilenenler-icin-konteyner-kurulumu-devam-ediyor-3937993"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/muradiye-de-depremzedelerden-yetkililere-cagri-bir-konteyner-istiyoruz-soguktan-olecegiz-2568192"
                 }
               ],
-              "time": "10:06",
-              "summary": "Soğuklar nedeniyle yol ve kaldırımlarda buzlanma oldu, sulak alanlar dondu. Binaların çatılarında buz sarkıtları oluştu."
+              "time": "13:45",
+              "summary": "Habertürk'e göre Van'da depremden etkilenenler için konteyner kurulumu devam ediyor. Cumhuriyet'e göre Muradiye'de depremzedeler yetkililerden konteyner talep ediyor."
+            },
+            {
+              "id": "r4",
+              "text": "Kars'ta sıcaklık eksi 15 dereceye düştü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/kars-ta-sicaklik-eksi-15-dereceye-dustu-suruculer-araclarini-battaniyelerle-orttu-2568214"
+                }
+              ],
+              "time": "12:09",
+              "summary": "Cumhuriyet'e göre Kars'ta hava sıcaklığı eksi 15 dereceye geriledi. Sürücüler araçlarını battaniyelerle örttü."
+            },
+            {
+              "id": "r5",
+              "text": "Rusya'nın aradığı bir kişi Antalya'da yakalandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligi-duyurdu-sergey-magin-antalyada-yakalandi-43427623"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/antalya-da-interpol-europol-destekli-operasyon-rusya-nin-aradigi-sergey-magin-yakalandi-2568213"
+                }
+              ],
+              "time": "11:06",
+              "summary": "Hürriyet'e göre İçişleri Bakanlığı, Rusya'nın aradığı bir kişinin Antalya'da yakalandığını duyurdu. Cumhuriyet operasyonun Interpol ve Europol desteğiyle yapıldığını yazdı. Bilgiler İçişleri Bakanlığı açıklamasına dayanır."
             }
           ]
         },
@@ -88,21 +126,38 @@
           "title": "Politika",
           "items": [
             {
-              "id": "o4",
-              "text": "Cumhurbaşkanı Erdoğan bugün İzmir'de toplu açılış töreninde konuşacak",
+              "id": "r6",
+              "text": "Cumhurbaşkanı Erdoğan İzmir'de konuştu: İzmir'i kalbimizden çıkarmadık",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-izmir-de-konusacak-izmir-e-yeni-yatirimlari-duyuracak-3937938"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmiri-kalbimizden-hicbir-zaman-cikarmadik-1757349"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmirde-konusacak-gundeminde-hangi-projeler-var-1757298"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/canli-cumhurbaskani-erdogan-izmir-de-konusuyor-3938005"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43427692"
                 }
               ],
-              "time": "09:33",
-              "summary": "Erdoğan'ın Konak Meydanı'nda vatandaşlara hitap etmesi bekleniyor. Habertürk'e göre İzmir'e yapılacak yatırımları duyuracak ve ardından iş insanlarıyla bir araya gelecek."
+              "time": "13:55",
+              "summary": "Cumhurbaşkanı Erdoğan İzmir'de bir programda konuştu. NTV'ye göre konuşmasında İzmir'i kalplerinden hiçbir zaman çıkarmadıklarını söyledi."
+            },
+            {
+              "id": "r7",
+              "text": "AK Parti 81 ilde seçim çalışmaları için takvim belirledi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/ak-parti-de-secim-mesaisi-basliyor-81-ilde-dugmeye-basiliyor-takvim-belli-oldu-p393849"
+                }
+              ],
+              "time": "13:56",
+              "summary": "Sözcü'ye göre AK Parti 81 ilde seçim hazırlıklarına başlıyor ve çalışma takvimi belli oldu."
             }
           ]
         },
@@ -111,43 +166,38 @@
           "title": "Spor",
           "items": [
             {
-              "id": "o7",
-              "text": "Galatasaray Başkanı Özbek: Osimhen'in takımdan ayrılması söz konusu değil",
+              "id": "r8",
+              "text": "Beşiktaş, Profesyonel Futbol Disiplin Kurulu'na sevk edildi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/osimhen-galatasaray-dan-ayrilacak-mi-dursun-ozbek-acikladi-3937937"
-                }
-              ],
-              "time": "09:33",
-              "summary": "Dursun Özbek, Victor Osimhen'in ayrılacağı yönündeki iddialara yanıt verdi. Habertürk'e göre Özbek, Nijeryalı golcünün Galatasaray'a aidiyetini vurguladı."
-            },
-            {
-              "id": "o8",
-              "text": "Beşiktaş, taraftar tezahüratı nedeniyle PFDK'ya sevk edildi",
-              "unverified": false,
-              "sources": [
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/besiktas-pfdkya-sevk-edildi-43427671"
+                },
                 {
                   "title": "Habertürk",
                   "url": "https://www.haberturk.com/spor/besiktas-pfdk-ya-sevk-edildi-3937957"
                 }
               ],
-              "time": "10:45",
-              "summary": "Habertürk'e göre sevk, Eskişehirspor ile oynanan Türkiye Kupası maçında taraftarın tezahüratı nedeniyle yapıldı."
+              "time": "11:20",
+              "summary": "Hürriyet ve Habertürk'e göre Beşiktaş, Profesyonel Futbol Disiplin Kurulu'na sevk edildi."
             },
             {
-              "id": "o9",
-              "text": "Acun Ilıcalı: Hull City ile Premier Lig'de rüyamızı yaşıyoruz",
+              "id": "r9",
+              "text": "Kadınlar Basketbol Türkiye Kupası'nda şampiyon bugün belli oluyor",
               "unverified": false,
               "sources": [
                 {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/basketbolda-kadinlar-turkiye-kupasi-sahibini-buluyor-galatasaray-mi-fenerbahce-mi-3937966"
+                },
+                {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-hull-city-sozleri-ruyamizi-yasiyoruz-43427574"
+                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-finalde-galatasarayin-rakibi-oldu-43427350"
                 }
               ],
-              "time": "10:57",
-              "summary": "Hull City'nin sahibi Acun Ilıcalı, kulübün Premier Lig'deki mevcut konumunu bir rüya olarak nitelendirdi. Hull City bu akşam sahasında Liverpool'u konuk edecek."
+              "time": "11:18",
+              "summary": "Habertürk'e göre kupanın sahibi bugün belli olacak. Hürriyet, finalde Galatasaray'ın rakibinin Fenerbahçe Tarfin olduğunu yazdı."
             }
           ]
         },
@@ -156,34 +206,141 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "o5",
-              "text": "Kamulaştırılmadan ağaçlandırılan özel araziler 2/B veya Hazine taşınmazlarıyla değiştirilebilecek",
+              "id": "r10",
+              "text": "Rekabet Kurulu yiyecek ve içecek sektöründe 27 teşebbüs hakkında soruşturma başlattı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/sartlari-tasiyan-tapu-sahiplerinin-arazisini-alip-yerine-hazine-arazisi-verecekler-p393802"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-yiyecek-ve-icecek-sektorunde-faaliyet-gosteren-27-tesebbus-hakkinda-sorusturma-baslatti/4171612"
                 },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/kamulastirilmadan-agaclandirilan-ozel-araziler-2-b-ve-hazine-tasinmazlariyla-degistirilebilecek/4171510"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/rekabet-kurumu-ndan-27-sirkete-sorusturma-aralarinda-starbucks-burger-king-ve-tavuk-dunyasi-da-var-3937977"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/rekabet-kurumu-ndan-27-dev-restoran-hakkinda-sorusturma-aralarinda-starbucks-burger-king-ve-tavuk-dunyasi-da-var-2568208"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/restoran-ve-kahve-devlerine-rekabet-kurumu-ndan-sorusturma-p393813"
                 }
               ],
-              "time": "10:23",
-              "summary": "Sözcü'ye göre orman idaresince ağaçlandırılan ve orman olarak kullanılmasına karar verilen özel taşınmazların sahiplerine, karşılığında 2/B kapsamındaki ya da Hazine taşınmazlarından eş değer taşınmaz verilebilecek."
+              "time": "12:27",
+              "summary": "Rekabet Kurulu yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında soruşturma başlattı. Habertürk ve Cumhuriyet'e göre aralarında Starbucks, Burger King ve Tavuk Dünyası da var. Bilgiler Rekabet Kurumu açıklamasına dayanır."
             },
             {
-              "id": "o6",
-              "text": "Ford Otosan'da üst yönetimde görev değişikliği yapıldı",
+              "id": "r11",
+              "text": "Milli hızlı tren tüm testleri başarıyla tamamladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/milli-hizli-tren-tum-testleri-basariyla-tamamladi/4171574"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/galeri-milli-hizli-tren-36-bin-200-kilometre-yol-katetti-tum-testleri-basariyla-tamamladi-1757336"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/saatte-225-kilometre-hiz-yapacak-milli-hizli-tren-testleri-gecti-3937985"
+                }
+              ],
+              "time": "11:32",
+              "summary": "Milli hızlı tren testleri başarıyla geçti. NTV'ye göre tren testlerde 36 bin 200 kilometre yol katetti."
+            },
+            {
+              "id": "r12",
+              "text": "Tarım sayımı sonuçlarının 29 Aralık'ta açıklanması bekleniyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclarinin-29-aralikta-aciklanmasi-bekleniyor/4171576"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclarinin-29-aralikta-aciklanmasi-bekleniyor/4171576"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-tamamlandi-tarim-sayimi-nedir-sonuclar-ne-zaman-p393847"
+                }
+              ],
+              "time": "11:35",
+              "summary": "Cumhuriyet tarihinin en kapsamlı tarım sayımının sonuçlarının 29 Aralık'ta açıklanması bekleniyor."
+            },
+            {
+              "id": "r13",
+              "text": "Türkiye'de enerji depolama yatırımlarının yeni yılda artması bekleniyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/ford-otosan-da-ust-yonetim-degisti-3937939"
+                  "url": "https://www.haberturk.com/ekonomi/turkiye-de-enerji-depolama-yatirimlarinin-yeni-yilda-artmasi-bekleniyor-3937979"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-enerji-depolama-yatirimlarinin-yeni-yilda-artmasi-bekleniyor/4171564"
                 }
               ],
-              "time": "09:38",
-              "summary": "Habertürk'e göre Ford Türkiye İş Alanı Lideri Özgür Yücetürk 1 Ocak 2027 itibarıyla Otokoç Otomotiv'e geçecek. Yerine Soner Arıcı getirilecek."
+              "time": "11:21",
+              "summary": "Habertürk ve AA'ya göre enerji depolama yatırımlarının yeni yılda artması bekleniyor."
+            },
+            {
+              "id": "r14",
+              "text": "TÜGİAD, AB'ye \"Made in Europe\" yerine \"Made with Europe\" çağrısı yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/tugiad-dan-ab-ye-made-in-europe-yerine-made-with-europe-cagrisi-3938004"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/tugiaddan-abye-made-in-europe-yerine-made-with-europe-cagrisi/4171645"
+                }
+              ],
+              "time": "13:16",
+              "summary": "TÜGİAD, Avrupa Birliği'ne \"Made in Europe\" yerine \"Made with Europe\" yaklaşımını benimsemesi çağrısında bulundu."
+            },
+            {
+              "id": "r15",
+              "text": "Yeni çiğ süt sözleşmelerinden üretici birlikleri memnun",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/cig-sut-piyasasinda-yeni-donem-aracilar-devre-disi-kaliyor-3937992"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun/4171559"
+                }
+              ],
+              "time": "11:18",
+              "summary": "AA'ya göre üretici birlikleri yeni çiğ süt sözleşmelerinden memnun. Habertürk'e göre yeni dönemde aracılar devre dışı kalıyor."
+            }
+          ]
+        },
+        {
+          "id": "bilim-teknoloji",
+          "title": "Bilim ve teknoloji",
+          "items": [
+            {
+              "id": "r16",
+              "text": "Türk teknolojileri Antarktika'da test edilecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/turk-teknolojileri-antarktikada-test-edilecek-1757285"
+                }
+              ],
+              "time": "12:28",
+              "summary": "NTV'ye göre Türk teknolojileri Antarktika'da test edilecek."
             }
           ]
         },
@@ -192,30 +349,43 @@
           "title": "Kültür ve sanat",
           "items": [
             {
-              "id": "o10",
-              "text": "Türkiye, Selçuklu ve İlhanlı dönemine ait 18 eseri İran'a iade etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/turkiye-den-iran-a-tarihi-iade-18-eser-evine-dondu-p393772"
-                }
-              ],
-              "time": "08:58",
-              "summary": "Eserler Anadolu Medeniyetleri Müzesi'nde düzenlenen törenle Kültür ve Turizm Bakanlığı tarafından İran'ın Ankara Büyükelçiliği'ne teslim edildi."
-            },
-            {
-              "id": "o11",
-              "text": "Reşat Nuri Güntekin ve Mithat Cemal Kuntay'ın eserleri 1 Ocak'ta kamu malı oluyor",
+              "id": "r17",
+              "text": "Çalıkuşu ve Yaprak Dökümü'nün de aralarında olduğu eserler 1 Ocak'ta kamu malı oluyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/kultur-sanat/resat-nuri-cahit-sitki-ercument-ekrem-ve-mithat-cemal-in-eserleri-1-ocak-ta-kamu-mali-oluyor-3937765"
+                  "url": "https://www.aa.com.tr/tr/kultur/resat-nuri-cahit-sitki-ercument-ekrem-ve-mithat-cemalin-eserleri-1-ocakta-kamu-mali-oluyor/4170768"
                 }
               ],
               "time": "12:21",
-              "summary": "Habertürk'e göre Cahit Sıtkı Tarancı ve Ercüment Ekrem Talu'nun eserlerinin mali hak koruması da 5846 sayılı kanun kapsamında 1 Ocak 2027'de sona erecek."
+              "summary": "Habertürk'e göre Reşat Nuri, Cahit Sıtkı, Ercüment Ekrem ve Mithat Cemal'in eserleri 1 Ocak'ta kamu malı oluyor."
+            },
+            {
+              "id": "r18",
+              "text": "1. Uluslararası Filistin Filmleri Festivali'nde ödüller sahiplerini buldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivalinde-oduller-sahiplerini-buldu/4171561"
+                }
+              ],
+              "time": "11:20",
+              "summary": "AA'ya göre 1. Uluslararası Filistin Filmleri Festivali'nde ödüller sahiplerini buldu."
+            },
+            {
+              "id": "r19",
+              "text": "Şanlıurfa Ulu Cami deprem sonrası restorasyonla yeniden ibadete hazırlanıyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/sanliurfa-ulu-cami-deprem-sonrasi-restorasyonla-yeniden-ibadete-hazirlaniyor/4171563"
+                }
+              ],
+              "time": "11:20",
+              "summary": "AA'ya göre Şanlıurfa Ulu Cami, deprem sonrası yapılan restorasyonla yeniden ibadete hazırlanıyor."
             }
           ]
         },
@@ -224,43 +394,68 @@
           "title": "Yabancı basından",
           "items": [
             {
-              "id": "o12",
-              "text": "BBC: Pakistan, Al Jazeera'nın ülkede yayın yapmasını yasakladı",
+              "id": "r33",
+              "text": "BBC: Bangladeş'te devrik lider Hasina'nın dönüş planı gerginliğe yol açtı",
               "unverified": false,
               "sources": [
                 {
                   "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
+                  "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+                },
+                {
+                  "title": "DW",
+                  "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss"
+                }
+              ],
+              "time": "13:25",
+              "summary": "Al Jazeera'ya göre binlerce kişi, devrik lider Hasina'nın pazartesi dönmeyi planlamasını protesto etti. BBC halkın şiddetten çekindiğini yazdı."
+            },
+            {
+              "id": "r34",
+              "text": "BBC: ABD'de fırtınalar Noel gününde seyahati aksattı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+                },
+                {
+                  "title": "DW",
+                  "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss"
+                }
+              ],
+              "time": "00:15",
+              "summary": "BBC'ye göre ABD'deki fırtınalar binlerce kişiyi elektriksiz bıraktı ve seyahatleri aksattı. DW tatil yolculuklarındaki karmaşayı aktardı."
+            },
+            {
+              "id": "r35",
+              "text": "BBC: Pakistan, Al Jazeera ağının faaliyetlerini yasakladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
                 }
               ],
               "time": "10:05",
-              "summary": "BBC'ye göre Al Jazeera, kararın kısmen bir silahlı saldırıya ilişkin haberciliği nedeniyle alındığını söyledi. Kanal, kararın basın özgürlüğünü zedelediğini bildirdi."
+              "summary": "BBC'ye göre Pakistan, Al Jazeera ağının ülkede faaliyet göstermesini yasakladı."
             },
             {
-              "id": "o13",
-              "text": "BBC: Birleşik Krallık lisanssız bahis şirketlerinin spor sponsorluğunu yasaklıyor",
+              "id": "r36",
+              "text": "DW: İran'da protestoların birinci yılında mağdurlar adalet bekliyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo"
+                  "title": "DW",
+                  "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-xml-mrss"
                 }
               ],
-              "time": "09:07",
-              "summary": "BBC'ye göre Birleşik Krallık'ta lisansı olmayan bahis şirketleri Premier Lig kulüpleri dahil spor takımlarına sponsor olamayacak. Yasak Ağustos 2027'de yürürlüğe girecek ve mevcut sözleşmeler için istisna olmayacak."
-            },
-            {
-              "id": "o14",
-              "text": "Al Jazeera: Kim Jong Un kızıyla birlikte bir kayak merkezinin açılışına katıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow"
-                }
-              ],
-              "time": "08:32",
-              "summary": "Al Jazeera'ya göre Kim Jong Un'un kızı Kim Ju Ae son dönemde babasının yanında giderek daha sık görülüyor."
+              "time": "10:40",
+              "summary": "DW'ye göre İran'daki protestoların üzerinden bir yıl geçti ve mağdurlar adalet bulamadı."
             }
           ]
         },
@@ -318,44 +513,142 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "o15",
-              "text": "Brezilya'da huzurevi yangınında en az 14 kişi öldü",
+              "id": "r20",
+              "text": "Rusya, ateşkesin bitmesinin ardından Ukrayna genelinde saldırıları yeniden başlattı",
               "unverified": false,
               "sources": [
                 {
                   "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+                  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/ateskes-bitti-rusya-fuze-yagdirdi-43427600"
+                }
+              ],
+              "time": "12:35",
+              "summary": "BBC'ye göre ateşkesin sona ermesinin ardından Rusya Ukrayna genelinde saldırılara yeniden başladı."
+            },
+            {
+              "id": "r21",
+              "text": "Çad ordusu, Boko Haram saldırısında 56 askerin öldüğünü açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
                 },
                 {
                   "title": "The Guardian",
-                  "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+                  "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
                 },
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
+                  "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/afrika-ulkesinde-teror-saldirisi-56-asker-oldu-145-asker-yaralandi-43427783"
                 }
               ],
-              "time": "08:23",
-              "summary": "Yangın Cuma akşamı Brezilya'nın güneyinde Santa Catarina eyaletindeki Porto Belo'da bir huzurevinde çıktı. BBC'ye göre itfaiye yangının kontrol altına alındığını açıkladı; çıkış nedeni henüz belli değil. Bilgiler yerel yetkililerin açıklamasına dayanır."
+              "time": "11:34",
+              "summary": "Çad ordusuna göre Nijer sınırı yakınındaki Boko Haram saldırısında 56 asker öldü. Hürriyet'e göre 145 asker yaralandı. Bilgiler Çad ordusu açıklamasına dayanır."
+            },
+            {
+              "id": "r22",
+              "text": "ABD'ye ait savaş gemisi Küba açıklarında görüntülendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/abd-donanmasina-ait-savas-gemisi-kuba-aciklarinda-goruntulendi-1757339"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+                }
+              ],
+              "time": "12:35",
+              "summary": "Al Jazeera'ya göre gemi, Trump'ın son tehdidinin ardından Küba yakınlarında görüldü. Çin de ABD'nin Küba'yı tehdit etmeyi bırakması gerektiğini söyledi."
             }
           ]
         },
         {
-          "id": "politika",
-          "title": "Politika",
+          "id": "gundem",
+          "title": "Gündem",
           "items": [
             {
-              "id": "o17",
-              "text": "İran Dışişleri Bakanı Erakçi: Ateşkes konusunda ABD'den ciddi girişim görülmedi",
+              "id": "r23",
+              "text": "Sudan, Etiyopya sınırındaki çatışmaları 'savaş ilanı' olarak niteledi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-ateskes-konusunda-abdden-ciddi-bir-girisim-gorulmedi/4171521"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+                },
+                {
+                  "title": "DW",
+                  "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-xml-mrss"
                 }
               ],
-              "time": "10:51",
-              "summary": "İran Dışişleri Bakanı Erakçi, ateşkes konusunda ABD tarafından ciddi bir girişim görmediklerini söyledi."
+              "time": "13:10",
+              "summary": "Al Jazeera'ya göre Sudan, Etiyopya'nın RSF üzerinden saldırganlığını savaş ilanı olarak niteledi. DW, iki ordunun Etiyopya sınırı yakınında çatıştığını ve her iki tarafın da zafer iddia ettiğini yazdı."
+            },
+            {
+              "id": "r24",
+              "text": "İran Dışişleri Bakanı Arakçi: ABD'den ateşkes için ciddi girişim görülmedi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/iran-disisleri-bakani-arakci-abdden-ateskes-icin-ciddi-bir-girisim-gorulmedi-1757345"
+                }
+              ],
+              "time": "13:44",
+              "summary": "NTV'ye göre İran Dışişleri Bakanı Arakçi, ABD'den ateşkes için ciddi bir girişim görmediklerini söyledi."
+            },
+            {
+              "id": "r25",
+              "text": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin mayına çarptığını açıkladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-3937981"
+                }
+              ],
+              "time": "12:13",
+              "summary": "Habertürk'e göre İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankerinde patlama olduğunu bildirdi."
+            },
+            {
+              "id": "r26",
+              "text": "Finlandiya, Rusya'ya ait olduğu şüphelenilen askeri uçağın hava sahasını ihlal ettiğini bildirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/finlandiyada-rusyaya-ait-oldugu-suphelenilen-askeri-ucak-hava-sahasini-ihlal-etti-1757309"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/kanada-dan-finlandiya-hava-sahasini-ihlal-ettigi-ileri-surulen-rusya-ya-kinama-3937970"
+                }
+              ],
+              "time": "10:43",
+              "summary": "NTV'ye göre Finlandiya hava sahası ihlal edildi. Habertürk'e göre Kanada, ihlalin Rusya'ya ait olduğu ileri sürülen uçaktan kaynaklandığını belirterek Rusya'yı kınadı."
+            },
+            {
+              "id": "r27",
+              "text": "İtalya arılara yasal hak tanıyacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/galeri-avrupada-bir-ilk-italya-arilara-yasal-hak-taniyacak-1757324"
+                }
+              ],
+              "time": "12:28",
+              "summary": "NTV'ye göre İtalya, Avrupa'da bir ilk olarak arılara yasal hak tanıyacak."
             }
           ]
         },
@@ -364,34 +657,25 @@
           "title": "Spor",
           "items": [
             {
-              "id": "o18",
-              "text": "Premier Lig'de Boxing Day: Hull City–Liverpool ve Newcastle–Manchester City bu akşam",
+              "id": "r28",
+              "text": "Premier League kulüplerine lisanssız bahis sponsorluğu yasaklanıyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live"
-                }
-              ],
-              "time": "10:37",
-              "summary": "İngiltere'de Boxing Day programı Premier Lig'in yanı sıra Championship maçlarını da kapsıyor. Hürriyet'e göre Hull City sahasında Liverpool'u, Newcastle United ise Manchester City'yi ağırlayacak."
-            },
-            {
-              "id": "o19",
-              "text": "Avustralya–Yeni Zelanda Boxing Day Testi'nde yağmur yüzünden ilk gün 29 over oynandı",
-              "unverified": false,
-              "sources": [
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
+                },
                 {
                   "title": "The Guardian",
-                  "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates"
+                  "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
                 }
               ],
-              "time": "09:30",
-              "summary": "The Guardian'a göre MCG'deki üçüncü kriket Testi'nin ilk gününde aralıksız hafif yağmur oyunu kısıtladı."
+              "time": "12:00",
+              "summary": "BBC ve The Guardian'a göre lisanssız bahis şirketlerinin Premier League kulüplerine sponsor olması yasaklanacak."
             },
             {
-              "id": "o20",
-              "text": "Sydney-Hobart yat yarışında Tribeca Loyal fırtınanın ardından lider çıktı",
+              "id": "r29",
+              "text": "Sydney-Hobart yat yarışında Tribeca Loyal ilk sırada",
               "unverified": false,
               "sources": [
                 {
@@ -400,20 +684,30 @@
                 }
               ],
               "time": "06:25",
-              "summary": "The Guardian'a göre 91 teknelik filo limandan çıkarken Wild Thing 100 ve InfoTrack liderin ardından geliyor. Kötü hava nedeniyle Melbourne-Hobart rotası doğu kıyısına çevrildi."
-            },
+              "summary": "The Guardian'a göre kötü hava geçtikten sonra yarışta Tribeca Loyal limandan çıkışta öne geçti."
+            }
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Ekonomi",
+          "items": [
             {
-              "id": "o21",
-              "text": "BBC: F1 Academy şampiyonu Alisha Palmowski Race of Champions'a hazırlanıyor",
+              "id": "r32",
+              "text": "Çin, ABD'nin çip ihracatı yasasının küresel kaosa yol açacağı uyarısını yaptı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/abdnin-cip-ihracati-yasasina-cinden-kuresel-kaos-uyarisi-1757347"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/ekonomi/abd-cin-teknoloji-savasinda-yeni-cephe-trump-cip-yasasini-imzalayacak-2567997"
                 }
               ],
-              "time": "10:54",
-              "summary": "BBC'ye göre Palmowski, F1 Academy şampiyonluğunu ikinci tam sezonunda kazandı. Genç pilot, bir zamanlar hayranı olarak izlediği Race of Champions'ta yarışacak."
+              "time": "13:46",
+              "summary": "NTV'ye göre Çin, ABD'nin çip ihracatı yasasına tepki gösterdi. Cumhuriyet'e göre Trump yasayı imzalayacak."
             }
           ]
         },
@@ -422,21 +716,34 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
-              "id": "o22",
-              "text": "İngiltere'de yetişkinlerin yüzde 60'ı çevresinde akıllı gözlük kullanılmasından rahatsız",
+              "id": "r30",
+              "text": "Hollanda'da bir mahkeme Meta akıllı gözlüklerinin satışını yasakladı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/akilli-gozluklere-ingiltere-de-tepki-3937941"
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss"
                 },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/hollanda-dan-akilli-gozluk-karari-satisi-durduruldu-3937560"
                 }
               ],
-              "time": "09:42",
-              "summary": "Habertürk'e göre İngiltere'de yapılan ankette katılımcıların yüzde 66'sı siyasilerin bu cihazları kullanmasını tamamen kabul edilemez buldu."
+              "time": "11:46",
+              "summary": "Al Jazeera'ya göre Hollanda'daki mahkeme kararı, gizlilik endişelerinin arttığı bir dönemde Meta akıllı gözlüklerinin satışını yasakladı."
+            },
+            {
+              "id": "r31",
+              "text": "Uluslararası Uzay İstasyonu'nda ikinci uzay yürüyüşü yarın yapılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/uluslararasi-uzay-istasyonunda-ariza-mesaisi-ikinci-uzay-yuruyusu-yarin-1757338"
+                }
+              ],
+              "time": "13:45",
+              "summary": "NTV'ye göre istasyonda arıza giderme çalışmaları sürüyor ve ikinci uzay yürüyüşü yarın yapılacak."
             }
           ]
         },

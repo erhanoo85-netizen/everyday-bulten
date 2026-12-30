@@ -853,6 +853,21 @@
           "title": "Günün köşesi",
           "items": [
             {
+              "id": "k1",
+              "text": "Günün sözü: Hakikatin ışığı, fikirlerin çarpışmasından doğar. — Namık Kemal",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Vikisöz",
+                  "url": "https://tr.wikiquote.org/wiki/Nam%C4%B1k_Kemal"
+                },
+                {
+                  "title": "Vikipedi",
+                  "url": "https://tr.wikipedia.org/wiki/Nam%C4%B1k_Kemal"
+                }
+              ]
+            },
+            {
               "id": "k2",
               "text": "Bugünün rakamı: NASA verisine göre Mars, Güneş'ten ortalama yaklaşık 228 milyon km uzaklıkta.",
               "unverified": false,
@@ -860,6 +875,17 @@
                 {
                   "title": "NASA",
                   "url": "https://science.nasa.gov/mars/facts/"
+                }
+              ]
+            },
+            {
+              "id": "k3",
+              "text": "Bugünün kelimesi: dingin — sakin, durgun olan.",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "TDK",
+                  "url": "https://sozluk.gov.tr/kelime/dingin"
                 }
               ]
             }

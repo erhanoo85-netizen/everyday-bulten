@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "id": "2026-12-29-ogle",
-    "date": "2026-12-29",
+    "id": "2026-12-30-ogle",
+    "date": "2026-12-30",
     "slot": "ogle",
-    "generatedAt": "2026-12-29T17:10:00+03:00",
-    "publishedAt": "2026-12-29T17:10:00+03:00"
+    "generatedAt": "2026-12-30T11:10:00+03:00",
+    "publishedAt": "2026-12-30T11:10:00+03:00"
   },
   "regions": [
     {
@@ -18,45 +18,99 @@
           "items": [
             {
               "id": "n1",
-              "text": "Danıştay, Şahap Kavcıoğlu ve 4 yöneticinin soruşturma izni itirazını reddetti",
+              "text": "MSB: S-400 hava savunma sistemleri Türkiye'den ayrıldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/danistaydan-sahap-kavcioglu-karari-1757830"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-p394683"
-                },
-                {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/danistaydan-kararini-verdi-sahap-kavcioglu-ve-4-yoneticinin-sorusturma-izinleri-kesinlesti-43430920"
+                  "url": "https://www.hurriyet.com.tr/gundem/son-dakika-msb-duyurdu-s-400ler-ulkemizden-ayrildi-43431572"
                 },
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/fon-sorusturmasinda-yeni-gelisme-danistay-dan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-2568970"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-msb-s-400-sistemleri-turkiyeden-ayrildi-3938883"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/msb-s400-hava-savunma-sistemi-turkiyeden-ayrildi-1757943"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/msb-s-400-uzun-menzilli-hava-ve-fuze-savunma-sistemleri-ulkemizden-ayrildi/4175401"
                 }
               ],
-              "time": "15:52",
-              "summary": "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve dört kurum yöneticisi hakkında verilen soruşturma iznine yapılan itirazı reddetti. Kararla izinler oy birliğiyle kesinleşti. Kesinleşmiş bir karar yoktur."
+              "time": "10:48",
+              "summary": "Milli Savunma Bakanlığı, S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri'nin Türkiye'den ayrıldığını duyurdu. Açıklama bugün öğleye doğru yapıldı."
             },
             {
               "id": "n2",
-              "text": "Konya'da çöken Talha Sitesi soruşturmasında 3 kişi daha gözaltına alındı",
+              "text": "Zonguldak'ta kaçak maden ocağında göçük: 1 işçi hayatını kaybetti",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/konyadaki-bina-faciasinda-sorusturma-genisledi-3-kisi-daha-gozaltinda-43430985"
+                  "url": "https://www.hurriyet.com.tr/gundem/zonguldakta-maden-ocaginda-gocuk-1-isciye-ulasilmaya-calisiliyor-1-kisi-hayatini-kaybetti-43431551"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/3-kisiye-mezar-olmustu-konya-da-coken-binaya-iliskin-yeni-gozaltilar-p394699"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-maden-ocaginda-gocuk-1-isci-hayatini-kaybetti-2569213"
                 }
               ],
-              "time": "16:48",
-              "summary": "Konya Karatay'daki 6 katlı Talha Sitesi'nin A bloğunun kısmen çökmesinde 3 kişi ölmüş, 10 kişi yaralanmıştı. Gözaltına alınanlar arasında şantiye şefi ve fenni mesul de var. Kesinleşmiş bir karar yoktur."
+              "time": "10:41"
+            },
+            {
+              "id": "n3",
+              "text": "Fon soruşturmasında eski BDDK dairesi başkanı dahil 4 kişi tahliye edildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/sermaye-piyasasi-sorusturmasinda-yeni-gelisme-4-kisi-tahliye-edildi-43431542"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/fon-sorusturmasinda-yeni-gelisme-eski-bddk-4-daire-baskani-tas-dahil-4-supheli-tahliye-edildi-1757909"
+                }
+              ],
+              "time": "10:44",
+              "summary": "Sermaye piyasası işlemlerine yönelik fon soruşturması kapsamında tutuklu bulunan 4 kişi hakkında tahliye kararı verildi. Kişiler arasında eski bir BDDK daire başkanı da var. Kesinleşmiş bir karar yoktur."
+            },
+            {
+              "id": "n4",
+              "text": "Beyoğlu'nda 5 katlı otelde çıkan yangın söndürüldü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/beyoglunda-otel-yangini-mudahale-ediliyor-43431344"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/beyoglu-nda-5-katli-otelde-yangin-bina-tahliye-edildi-2569173"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/beyoglu-nda-otelde-yangin-3938843"
+                }
+              ],
+              "time": "08:39",
+              "summary": "Beyoğlu'nda 5 katlı bir otelin ikinci katında henüz belirlenmeyen bir nedenle yangın çıktı. Üst katlara duman yayıldı, bina tahliye edildi. Yangın kısa sürede söndürüldü."
+            },
+            {
+              "id": "n5",
+              "text": "Muğla'nın Datça açıklarında Ege Denizi'nde 4 büyüklüğünde deprem oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-deprem-afad-duyurdu-ege-denizi-nde-bir-deprem-daha-2569195"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/ege-denizinde-4-buyuklugunde-deprem-43431430"
+                }
+              ],
+              "time": "09:46",
+              "summary": "AFAD verilerine göre Ege Denizi'nde, Muğla'nın Datça açıklarında 4 büyüklüğünde bir deprem meydana geldi. Sarsıntı sabah saatlerinde kaydedildi."
             }
           ]
         },
@@ -65,76 +119,152 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "n3",
-              "text": "Nilperi Şahinkaya hakkında takipsizlik kararı verildi, test hatası açıklandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/uyusturucu-sorusturmasi-oyuncu-nilperi-sahinkaya-hakkinda-takipsizlik-karari-43430809"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/galeri-nilperi-sahinkayanin-uyusturucu-testiyle-ilgili-aciklama-sehven-hata-yapildi-1757826"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/bassavciliktan-nilperi-sahinkaya-aciklamasi-p394664"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999"
-                }
-              ],
-              "time": "15:25",
-              "summary": "Bakırköy Cumhuriyet Başsavcılığı, oyuncunun pozitif çıkan uyuşturucu testinde hata yapıldığını açıkladı. Oyuncu hakkında takipsizlik kararı verildi. Bilgiler Bakırköy Cumhuriyet Başsavcılığı açıklamasına dayanır."
-            },
-            {
-              "id": "n4",
-              "text": "Denizli'de çökme riski taşıyan 4 bina tahliye edildi, birine yıkım kararı verildi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/denizlide-duvarlarinda-catlaklar-olusan-ve-cokme-riski-bulunan-4-bina-tahliye-edildi-1i-icin-yikim-karari-verildi-43430980"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/catlaklar-nedeniyle-4-bina-tahliye-edildi-1-i-icin-yikim-karari-verildi-2569014"
-                }
-              ],
-              "time": "16:21",
-              "summary": "Merkezefendi ilçesinde içme suyu hattındaki çatlaktan sızan sular zemini yumuşattı. Duvarlarında çatlaklar oluşan 4 binada oturan 15 kişi tahliye edildi."
-            },
-            {
-              "id": "n5",
-              "text": "Meteoroloji: Yılbaşında hava genellikle parçalı ve az bulutlu olacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/yilbasinda-7-ile-kar-geliyor-iste-yeni-yila-kar-altinda-girecek-sehirler-p394634"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/yilbasinda-hava-nasil-olacak-2569008"
-                }
-              ],
-              "time": "15:55",
-              "summary": "Meteoroloji Genel Müdürlüğü tahminlerine göre 31 Aralık ve 1 Ocak'ta yurt genelinde sıcaklıkların mevsim normalleri civarında seyretmesi bekleniyor."
-            },
-            {
               "id": "n6",
-              "text": "İstanbul'da üniversite öğrencilerinin evlerinde su faturasına yüzde 50 indirim başladı",
+              "text": "İstanbul'da yılbaşı ve Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-yilbasi-ve-gazze-yuruyusu-nedeniyle-bu-yollar-trafige-kapatilacak-iste-guzergahlar-2569198"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/istanbullular-dikkat-yilbasinda-bu-cadde-ve-sokaklar-trafige-kapatilacak-43431371"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-ve-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4175375"
+                }
+              ],
+              "time": "09:58",
+              "summary": "İstanbul'da yılbaşı tedbirleri ve Galata Köprüsü'nde düzenlenecek Gazze yürüyüşü nedeniyle yarın ve 1 Ocak'ta bazı yollar trafiğe kapatılacak. Kapanacak güzergâhlar haberlerde ayrıntılı olarak sıralandı."
+            },
+            {
+              "id": "n7",
+              "text": "Bakan Çiftçi: Yılbaşı gecesi 81 ilde 310 bin personel görev yapacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-yilbasinda-81-ilde-310-bin-personel-sahada-olacak-43431567"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/son-dakika-bakan-ciftciden-yilbasi-tedbirleri-aciklamasi-3938880"
+                }
+              ],
+              "time": "10:47",
+              "summary": "İçişleri Bakanı Mustafa Çiftçi, yılbaşı için alınan tedbirleri açıkladı. Bakan, yılbaşı gecesi 81 ilde 310 bin personelin görev yapacağını söyledi."
+            },
+            {
+              "id": "n8",
+              "text": "Ankara'da yılbaşı tedbirleri için 32 bin 361 personel görev yapacak",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/ankara-da-yilbasi-tedbirleri-32-bin-361-personel-gorev-yapacak-2569206"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/baskentte-yilbasi-tedbirleri-32-bin-personel-gorev-yapacak-3938857"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/ankara-valiligi-yilbasi-tedbirleri-kapsaminda-32-bin-361-personel-gorev-yapacak/4175272"
+                }
+              ],
+              "time": "09:19",
+              "summary": "Ankara Valiliği, yılbaşı tedbirleri kapsamında kent genelinde 32 bin 361 personelin görev yapacağını bildirdi. Tedbirler yılbaşı kutlamaları için alındı."
+            },
+            {
+              "id": "n9",
+              "text": "Tunceli ve Van'da kar nedeniyle bazı ilçelerde eğitime ara verildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/tunceli-nin-3-ilcesinde-kar-yagisi-nedeniyle-egitime-ara-verildi-2569186"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/tunceli-ovacik-ta-okullara-kar-tatili-3938840"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/tunceli-ve-vanda-kar-yagisi-nedeniyle-bazi-ilcelerde-egitime-ara-verildi/4175225"
+                }
+              ],
+              "time": "08:53",
+              "summary": "Tunceli'de kar yağışı ve buzlanma riski nedeniyle bugün bazı ilçelerde eğitime ara verildi. Valilik, Ovacık'ta tüm eğitim kurumlarının, Pülümür ve Nazımiye'de ise taşımalı eğitimin tatil edildiğini duyurdu."
+            },
+            {
+              "id": "n10",
+              "text": "Van Muradiye'de depremzedeler için konteyner kurulumu sürüyor",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-gunaydin-muradiye-deki-tabloyu-anlatti-hasar-aciklanandan-daha-agir-2569209"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/depremden-etkilenen-muradiyede-konteyner-kurulumu-suruyor/4175329"
+                }
+              ],
+              "time": "10:05",
+              "summary": "Van'ın Muradiye ilçesinde depremlerin ardından barınma ihtiyacının karşılanması için konteyner kurulumu sürüyor. YENİ Parti heyeti bölgede hasar tespiti ve konteyner ihtiyacına dikkat çekti."
+            },
+            {
+              "id": "n11",
+              "text": "Amasra'daki maden parlamasına ilişkin bilirkişi ön raporu savcılığa sunuldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/amasrada-5-madencinin-oldugu-parlamaya-iliskin-bilirkisi-on-raporu-savciliga-sunuldu-43431561"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/5-madencinin-oldugu-faciada-bilirkisi-raporu-tehlike-bir-ay-onceden-sinyal-vermis-p394859"
+                }
+              ],
+              "time": "10:46",
+              "summary": "Bartın'ın Amasra ilçesinde 7 Aralık'ta meydana gelen ve 5 madencinin ölümüne yol açan parlamaya ilişkin bilirkişi ön raporu tamamlandı. Rapor savcılığa sunuldu."
+            },
+            {
+              "id": "n12",
+              "text": "Nilüfer Apartmanı davasının Irak'tan getirilen firari sanığı tutuklandı",
               "unverified": false,
               "sources": [
                 {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/istanbul-da-binlerce-ogrenciyi-ilgilendiriyor-su-faturalari-yari-yariya-dusecek-p394670"
+                  "url": "https://www.sozcu.com.tr/56-kisiye-mezar-olan-apartmanin-firari-sanigi-irak-tan-getirildikten-sonra-tutuklandi-p394856"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/hataydaki-nilufer-apartmani-davasinin-iraktan-getirilen-firari-sanigi-tutuklandi/4175382"
                 }
               ],
-              "time": "14:57",
-              "summary": "Uygulamadan 30 yaşını doldurmamış ve belirlenen şartları taşıyan öğrenciler yararlanabilecek. Öğrenciler gerekli belgelerle İSKİ şubelerine başvuracak."
+              "time": "10:38",
+              "summary": "Hatay'da 6 Şubat 2023 depreminde yıkılan Nilüfer Apartmanı davasının firari sanığı Irak'tan Türkiye'ye getirildi ve tutuklandı. Kesinleşmiş bir karar yoktur."
+            },
+            {
+              "id": "n13",
+              "text": "Hakkari'de yamaçtan kopan kaya kamyonetin üzerine düştü: 5 yaralı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/hakkaride-yamactan-kopan-kaya-kamyonete-isabet-etti-5-kisi-yaralandi-43431387"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/dev-kaya-aracin-uzerine-dustu-yaralilar-var-3938850"
+                }
+              ],
+              "time": "09:23",
+              "summary": "Hakkari-Yüksekova kara yolunda Gündoğdu Mağarası yakınlarında yamaçtan kopan kaya parçası bir kamyonetin üzerine düştü. Kazada biri ağır 5 kişi yaralandı."
             }
           ]
         },
@@ -143,21 +273,17 @@
           "title": "Politika",
           "items": [
             {
-              "id": "n7",
-              "text": "Erdoğan: Yapay zekanın sınırları ele alınmalı, dünya hakikat krizi yaşıyor",
+              "id": "n14",
+              "text": "Bahçeli: Barış lüks ya da tercih değil, ertelenemez bir vicdan sorumluluğu",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-yapay-zekanin-sinirlari-ele-alinmali-1757818"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/bahceli-vizyon-belgesinin-yeni-ayrintilarini-acikladi-artik-vakti-geldi-2569191"
                 }
               ],
-              "time": "15:29",
-              "summary": "Cumhurbaşkanı Erdoğan, yapay zekanın insanlığın işini kolaylaştırdığını ancak tehlikeleri de beraberinde getirdiğini söyledi. Erdoğan, dünyanın bugün bir hakikat krizi ile karşı karşıya olduğunu belirtti."
+              "time": "09:40",
+              "summary": "MHP lideri Devlet Bahçeli, 'vizyon belgesinin' yeni ayrıntılarını açıkladı. Bahçeli, barışın bir lüks ya da tercih olmadığını, insanlığın ortak geleceğine karşı ertelenemez bir vicdan sorumluluğu olduğunu söyledi."
             }
           ]
         },
@@ -166,86 +292,53 @@
           "title": "Spor",
           "items": [
             {
-              "id": "n8",
-              "text": "Mohamed Salah'ın adı Trabzon'da yaşadığı sokağa verildi",
+              "id": "n15",
+              "text": "Söylenti: Hürriyet'e göre Fenerbahçe, Monza'dan Gustavo Varela için 30 milyon euroda anlaştı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/misirli-yildiz-mohamed-salah-in-ismi-caddeye-verildi-3938594"
-                },
-                {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/trabzonda-misirli-yildiz-mohamed-salahin-ismi-caddeye-verildi-43430745"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/trabzonsporun-yildizi-muhammed-salahin-ismi-yasadigi-sokaga-verildi/4174641"
+                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-30-milyon-euroya-anlasti-varela-reddetti-43431458"
                 }
               ],
-              "time": "14:17",
-              "summary": "Trabzonspor'un Mısırlı yıldızı Salah'ın Yomra ilçesinde yaşadığı Selvi Sokak, ilçe belediye meclisi kararıyla 'Mohamed Salah Caddesi' adını aldı. Cadde, bordo-mavili posterlerle süslendi."
+              "time": "10:49"
             },
             {
-              "id": "n9",
-              "text": "2027 Buz Tırmanışı Türkiye Şampiyonası 16-17 Ocak'ta Erzurum'da yapılacak",
+              "id": "n16",
+              "text": "Alperen Şengün 28 sayı attı, Rockets Lakers'a 131-113 yenildi",
               "unverified": false,
               "sources": [
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/2027-buz-tirmanisi-turkiye-sampiyonasi-16-17-ocakta-erzurumda-yapilacak/4174278"
+                  "url": "https://www.aa.com.tr/tr/spor/alperen-sengunun-28-sayiyla-oynadigi-macta-rockets-lakersa-yenildi/4175337"
                 }
               ],
-              "time": "11:08",
-              "summary": "Türkiye Dağcılık Federasyonu'nun 2027 faaliyet programında yer alan Buz Tırmanışı Lider ve Hız Türkiye Şampiyonası Erzurum'da düzenlenecek."
+              "time": "10:15",
+              "summary": "NBA'de milli oyuncu Alperen Şengün 28 sayı kaydetti. Houston Rockets, Los Angeles Lakers'a 131-113 mağlup oldu."
             },
             {
-              "id": "n10",
-              "text": "Söylenti: Hürriyet'e göre Fenerbahçe, Diego Carlos'u göndermeye hazırlanıyor",
+              "id": "n17",
+              "text": "Söylenti: Hürriyet'e göre Galatasaray, Singo için 25 milyon euroluk teklifleri değerlendirecek",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-diego-carlos-soku-gonderiyorlar-43430702"
+                  "url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-singo-gelismesi-yerine-gelecek-isim-belli-oldu-43431372"
                 }
               ],
-              "time": "13:45"
+              "time": "09:53"
             },
             {
-              "id": "n11",
-              "text": "Söylenti: Habertürk'e göre Roma, Fenerbahçeli Oosterwolde için yeniden harekete geçti",
+              "id": "n18",
+              "text": "Söylenti: Habertürk'e göre Juventus, Kenan Yıldız ayrılırsa Greenwood'u istiyor",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/foto/roma-fenerbahceli-oosterwolde-nin-transferi-icin-yeniden-harekete-gecti-3938560"
+                  "url": "https://www.haberturk.com/spor/foto/italyanlardan-flas-iddia-juventus-ta-kenan-yildiz-in-yerine-mason-greenwood-3938858"
                 }
               ],
-              "time": "09:57"
-            },
-            {
-              "id": "n12",
-              "text": "Söylenti: Hürriyet'e göre Galatasaray'ın Sane'sine Premier Lig'den bir kulüp daha talip",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/galatasaraya-sane-piyangosu-premier-ligden-bir-kulup-daha-devreye-girdi-43430197"
-                }
-              ],
-              "time": "09:51"
-            },
-            {
-              "id": "n13",
-              "text": "Söylenti: Habertürk'e göre Galatasaray'da Arda Ünyay ve Kazımcan Karataş için ayrılık ihtimali var",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/foto/galatasaray-da-arda-unyay-ve-kazimcan-karatas-icin-ayrilik-ihtimali-3938604"
-                }
-              ],
-              "time": "11:26"
+              "time": "09:49"
             }
           ]
         },
@@ -254,150 +347,89 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "n14",
-              "text": "AA Finans anketinde yıl sonu enflasyon beklentisi yüzde 29,89'a yükseldi",
+              "id": "n19",
+              "text": "TÜİK: Kasımda işsizlik oranı yüzde 9,3 oldu",
               "unverified": false,
               "sources": [
                 {
                   "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/ekonomi/aa-finans-anketinde-yil-sonu-enflasyon-beklentisi-yuzde-29-89-a-yukseldi-2569020"
-                }
-              ],
-              "time": "16:38",
-              "summary": "Ekonomistlerin yıl sonu enflasyon tahmini, 2026 boyunca yapılan anketlerde yüzde 23,73'ten yüzde 29,89'a çıktı. Aralık anketinde aylık enflasyon beklentisi yüzde 0,75 oldu."
-            },
-            {
-              "id": "n15",
-              "text": "Bankacılık sektörünün net kârı kasım sonunda yaklaşık 963 milyar liraya ulaştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/bankaciligin-aktif-buyuklugu-57-9-trilyon-lirayi-asti-p394673"
-                }
-              ],
-              "time": "15:05",
-              "summary": "Sektörün aktif büyüklüğü 57,9 trilyon lirayı aştı. Net kâr, kasım ayı itibarıyla 962 milyar 958 milyon lira oldu."
-            },
-            {
-              "id": "n16",
-              "text": "İstanbul'da ortalama kira 47 bin 86 liraya çıktı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/ekonomi/istanbul-da-ortalama-kira-47-bin-86-tl-en-cok-bagcilar-artti-2568987"
-                }
-              ],
-              "time": "15:29",
-              "summary": "En pahalı ilçe Bakırköy, en ucuz ilçe Arnavutköy oldu; ikisi arasındaki ortalama kira farkı 75 bin 207 liraya ulaştı. Kiralık ilan sayısı en yüksek ilçe 5 bin 890 ilanla Esenyurt oldu."
-            },
-            {
-              "id": "n17",
-              "text": "Borsa İstanbul yılbaşında hafta sonuyla birlikte üç gün kapalı kalacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/31-aralik-2026-borsa-istanbul-acik-mi-yilbasi-oncesi-borsa-istanbul-islemlerinin-takasi-ne-zaman-yapilacak-2569002"
-                }
-              ],
-              "time": "15:45",
-              "summary": "31 Aralık Perşembe günü piyasalar tam gün açık olacak. 1 Ocak Cuma günü resmî tatil nedeniyle seanslara ara verilecek."
-            }
-          ]
-        },
-        {
-          "id": "bilim-teknoloji",
-          "title": "Bilim ve teknoloji",
-          "items": [
-            {
-              "id": "n18",
-              "text": "TÜBA ve TÜBİTAK Bilim Ödülleri Töreni Erdoğan'ın katılımıyla yapıldı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-bilim-odulleri-nde-konusuyor-p394667"
+                  "url": "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasimda-issizlik-oranini-yuzde-9-3-olarak-acikladi-2569201"
                 },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi/4174667"
-                }
-              ],
-              "time": "15:11",
-              "summary": "Tören Beştepe Millet Kongre ve Kültür Merkezi'nde düzenlendi. Cumhurbaşkanı Erdoğan törende konuşma yaptı."
-            },
-            {
-              "id": "n19",
-              "text": "ROKETSAN'ın TAYFUN Blok-3 füzesi TSK'ya teslim edildi",
-              "unverified": false,
-              "sources": [
-                {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/tayfun-blok-3-tsk-envanterine-girdi-hedeflenen-teslimatin-uc-katina-ulasildi-p394665"
+                  "url": "https://www.sozcu.com.tr/tuik-acikladi-kasimda-issizlik-p394832"
                 }
               ],
-              "time": "14:45",
-              "summary": "Milli balistik füze TAYFUN Blok-3, düzenlenen törenle Türk Silahlı Kuvvetleri'ne teslim edildi. Savunma Sanayii Başkanı Haluk Görgün, yıl başında öngörülen teslimatın yaklaşık üç katına ulaşıldığını açıkladı."
+              "time": "10:08",
+              "summary": "TÜİK, Kasım 2026 işgücü istatistiklerini açıkladı. İşsizlik oranı yüzde 9,3 olarak gerçekleşti."
             },
             {
               "id": "n20",
-              "text": "ASELSAN'ın çip tasarım ve üretim kabiliyeti savunmada dışa bağımlılığı azaltıyor",
+              "text": "Hizmet üretici fiyatları kasımda yıllık yüzde 35,11 arttı",
               "unverified": false,
               "sources": [
                 {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasim-2026-h-ufe-yi-acikladi-hizmet-fiyatlari-yillik-yuzde-35-11-artti-2569204"
+                },
+                {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/savunmanin-temelindeki-cipler-aselsandan/4174469"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/hizmet-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-18-azaldi-yillik-yuzde-35-11-artti/4175340"
                 }
               ],
-              "time": "13:33",
-              "summary": "AA'ya göre ASELSAN'ın çip kabiliyetleri kritik savunma teknolojilerinde dışa bağımlılığın azaltılmasına katkı sağlıyor. Çalışma, Türkiye'nin yarı iletken ekosistemini de güçlendiriyor."
+              "time": "10:13",
+              "summary": "TÜİK, Kasım 2026 Hizmet Üretici Fiyat Endeksi verilerini açıkladı. Hizmet üretici fiyatları yıllık yüzde 35,11 arttı."
             },
             {
               "id": "n21",
-              "text": "Anthropic, Claude masaüstü uygulamasındaki veri toplama testini sonlandırdı",
+              "text": "Türk-İş: Aralıkta açlık sınırı 39 bin 801 TL'ye yükseldi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi/4174220"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/turk-is-acikladi-aclik-siniri-40-bin-tl-ye-yaklasti-3938874"
                 }
               ],
-              "time": "10:34",
-              "summary": "Şirket, kullanıcıların bilgisayarlarından veri toplayan testi sonlandırdığını ve elde edilen verilerin silindiğini duyurdu. Test kullanıcılardan tepki almıştı."
-            }
-          ]
-        },
-        {
-          "id": "kultur-sanat",
-          "title": "Kültür ve sanat",
-          "items": [
+              "time": "10:20",
+              "summary": "Türk-İş'in açlık ve yoksulluk araştırmasına göre aralıkta açlık sınırı 39 bin 801 TL, yoksulluk sınırı 129 bin 646 TL oldu. Bekâr bir çalışanın aylık yaşama maliyeti 51 bin 400 TL olarak hesaplandı."
+            },
             {
               "id": "n22",
-              "text": "Uluslararası Kadın Sanat Festivali Onur Ödülü Pınar Kanber'e verildi",
+              "text": "ASELSAN ile SSB arasında 274,4 milyon dolarlık mühimmat sözleşmesi imzalandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/kultur-sanat/uluslararasi-kadin-sanat-festivali-onur-odulu-pinar-kanber-e-verildi-2568993"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/aselsan-ile-ssb-arasinda-milyonlarca-dolarlik-anlasma-p394819"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ile-ssb-arasinda-274-4-milyon-dolarlik-sozlesme-imzalandi/4175286"
                 }
               ],
-              "time": "15:31",
-              "summary": "Sanatçı ve sanat yöneticisi Pınar Kanber, 6. Uluslararası Kadın Sanat Festivali kapsamında Onur Ödülü'ne layık görüldü. Kanber ödülünü kızına ithaf etti."
+              "time": "09:30",
+              "summary": "ASELSAN ile Cumhurbaşkanlığı Savunma Sanayii Başkanlığı, farklı tiplerde güdümlü mühimmatın tedarikine yönelik sözleşme imzaladı. Sözleşmenin toplam tutarı 274 milyon 390 bin dolar."
             },
             {
               "id": "n23",
-              "text": "'40'lardan Bugüne Hep Resim' karma sergisi Ankara'da 5 Ocak'ta açılacak",
+              "text": "Türkiye-AB'de yetkilendirilmiş yükümlü programlarının karşılıklı tanınması 1 Ocak'ta başlıyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/kultur-sanat/40-lardan-bugune-hep-resim-sergisi-40-lardan-bugune-uzanan-sanat-yolculugu-2568890"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/son-dakika-turkiye-ab-ticaretinde-yeni-donem-3938846"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/bakanlik-acikladi-turkiye-ab-ticaretinde-yeni-donem-p394809"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ab-yetkilendirilmis-yukumlu-programlarinin-karsilikli-taninmasi-karari-1-ocakta-yururluge-girecek/4175312"
                 }
               ],
-              "time": "11:02",
-              "summary": "Sergide 24 sanatçının eserleri bir araya gelecek. Sergi 29 Ocak'a kadar ziyaret edilebilecek."
+              "time": "09:02",
+              "summary": "Ticaret Bakanlığı, Türkiye ile AB arasındaki Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınmasına ilişkin Gümrük İşbirliği Komitesi Kararı'nın 1 Ocak 2027'de yürürlüğe gireceğini duyurdu."
             }
           ]
         },
@@ -407,63 +439,59 @@
           "items": [
             {
               "id": "n24",
-              "text": "BBC, DW ve Al Jazeera: Hasina'nın Hindistan'dan ülkesine dönüş girişimi akamete uğradı",
+              "text": "BBC ve Euronews: Trump, Rubio'nun Küba'yla görüşmelerinin 'çok iyi' gittiğini söyledi",
               "unverified": false,
               "sources": [
-                {
-                  "title": "DW",
-                  "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-xml-mrss"
-                },
-                {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
-                },
                 {
                   "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"
-                }
-              ],
-              "time": "15:24",
-              "summary": "DW'ye göre girişim Yeni Delhi'nin hesaplarını yeniden sorgulatıyor. Al Jazeera, başarısız dönüşün Delhi ile Dakka arasındaki gerginliği derinleştirip derinleştirmediğini tartışıyor."
-            },
-            {
-              "id": "n25",
-              "text": "The Guardian: ABD'nin Küba saldırısı karşısında müttefikler bölündü, çoğu ülke kınamaktan kaçındı",
-              "unverified": false,
-              "sources": [
+                  "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+                },
                 {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
                 }
               ],
-              "time": "16:28",
-              "summary": "Gazeteye göre bazı ülkeler saldırıyı uluslararası hukuk ihlali olarak kınamak istemiyor. Bunun yerine hukukun korunması gerektiğine dair genel açıklamalar yapıyor."
+              "time": "10:55",
+              "summary": "Trump, Dışişleri Bakanı Marco Rubio'nun Kübalı isimlerle 'son derece iyi' görüşmeler yürüttüğünü söyledi. Washington saldırıyı haklı bulduğunu savunurken Havana, Küba'nın ABD için askeri tehdit oluşturduğu yönündeki iddiayı reddediyor."
             },
             {
               "id": "n26",
-              "text": "Euronews: Paraguay'da rekor nehir taşkını nedeniyle ülke çapında iklim felaketi ilan edildi",
+              "text": "Euronews: Tayvan, Trump'ın sözlerinin çip tedarik zincirine zarar verdiğini söyledi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Euronews",
-                  "url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations"
+                  "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
                 }
               ],
-              "time": "15:12",
-              "summary": "Euronews'e göre Paraguay Nehri'ndeki rekor taşkın Asunción ve Alberdi'yi vurdu. Tahliyeler yapıldı ve askeri birlikler bölgeye gönderildi."
+              "time": "08:24",
+              "summary": "Euronews'e göre Tayvan yönetimi, Trump'ın adanın Çin'e ait olduğunu ima eden tekrarlanan açıklamalarının çip üretimi tedarik çabalarına zarar verdiğini belirtti. Tartışma, Trump'ın pazar günkü paylaşımının ardından çıktı."
             },
             {
               "id": "n27",
-              "text": "Al Jazeera: Gazze'de fırtına nedeniyle 230 bin ailenin sel riski altında olduğu bildirildi",
+              "text": "The Guardian: Dune: Part Three, Dalai Lama tartışmasına rağmen Çin'de vizyona girecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+                }
+              ],
+              "time": "08:40",
+              "summary": "The Guardian'a göre filmin kostüm tasarımcısının, başrol oyuncusunun giydiği cübbede Dalai Lama'dan ilham aldığını söylemesinin ardından erken gösterimler iptal edilmişti. Film buna rağmen Çin'de vizyona girecek."
+            },
+            {
+              "id": "n28",
+              "text": "Al Jazeera: Peru, rekor El Niño yağışlarında mahsur kalanlar için helikopter görevlendirdi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
+                  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains"
                 }
               ],
-              "time": "13:59",
-              "summary": "Gazze Kış Acil Durum Komitesi, yeni yağışlarla birlikte çadırların su basma tehlikesine dikkat çekti."
+              "time": "10:20",
+              "summary": "Al Jazeera'ya göre Peru, haftalardır süren şiddetli yağış ve El Niño'ya bağlı sellerde mahsur kalan insanları kurtarmak için helikopter görevlendirdi."
             }
           ]
         },
@@ -473,38 +501,38 @@
           "items": [
             {
               "id": "k1",
-              "text": "Günün sözü: Bir gönül yapamazsan, yıkıp viran eyleme. — Yunus Emre",
+              "text": "Günün sözü: Hakikatin ışığı, fikirlerin çarpışmasından doğar. — Namık Kemal",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikisöz",
-                  "url": "https://tr.wikiquote.org/wiki/Yunus_Emre"
+                  "url": "https://tr.wikiquote.org/wiki/Nam%C4%B1k_Kemal"
                 },
                 {
                   "title": "Vikipedi",
-                  "url": "https://tr.wikipedia.org/wiki/Yunus_Emre"
+                  "url": "https://tr.wikipedia.org/wiki/Nam%C4%B1k_Kemal"
                 }
               ]
             },
             {
               "id": "k2",
-              "text": "Bugünün rakamı: NASA verisine göre Jüpiter, Güneş'ten ortalama yaklaşık 778 milyon km uzaklıkta.",
+              "text": "Bugünün rakamı: NASA verisine göre Mars, Güneş'ten ortalama yaklaşık 228 milyon km uzaklıkta.",
               "unverified": false,
               "sources": [
                 {
                   "title": "NASA",
-                  "url": "https://science.nasa.gov/jupiter/facts/"
+                  "url": "https://science.nasa.gov/mars/facts/"
                 }
               ]
             },
             {
               "id": "k3",
-              "text": "Bugünün kelimesi: ayaz — kuru ve çok soğuk hava.",
+              "text": "Bugünün kelimesi: dingin — sakin, durgun olan.",
               "unverified": false,
               "sources": [
                 {
                   "title": "TDK",
-                  "url": "https://sozluk.gov.tr/kelime/ayaz"
+                  "url": "https://sozluk.gov.tr/kelime/dingin"
                 }
               ]
             }
@@ -521,38 +549,17 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "n28",
-              "text": "Putin, Finlandiya hava sahasını ihlal eden Rus füzesinin teknik arızayla saptığını söyledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/finlandiya-rusya-hattinda-fuze-krizi-3938677"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/rusya-hatasini-kabul-etti-fuze-krizi-nato-gundemine-tasiniyor-43430894"
-                },
-                {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
-                }
-              ],
-              "time": "15:08",
-              "summary": "Putin ile Finlandiya Cumhurbaşkanı Stubb füze olayı üzerine telefonda görüştü. Putin, füzenin teknik arıza nedeniyle rotasından saptığını belirtti."
-            },
-            {
               "id": "n29",
-              "text": "ABD saldırısının ardından Küba hava sahası kapandı, seferler iptal ediliyor",
+              "text": "Hırvatistan'da bankalara ve bir market zincirine siber saldırı düzenlendi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/hava-sahasi-kapandi-kuba-seferleri-pes-pese-iptal-oluyor-1757814"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi/4175385"
                 }
               ],
-              "time": "14:27",
-              "summary": "Küba'nın sivil havacılık otoriteleri, ABD ordusunun Havana'ya yönelik saldırılarının ardından hava sahasını kapattı."
+              "time": "10:39",
+              "summary": "Hırvatistan'da bazı bankalar ve ülkenin büyük market zincirlerinden biri siber saldırıya uğradı. Saldırı, kişisel verilerin güvenliği açısından da ele alınıyor."
             }
           ]
         },
@@ -562,58 +569,50 @@
           "items": [
             {
               "id": "n30",
-              "text": "Netanyahu, halefi Eisenkot için ayrılan geçici başbakanlık konutunu boşaltmıyor",
+              "text": "BMGK, ABD'nin Küba'ya yönelik saldırısı için acil toplandı",
               "unverified": false,
               "sources": [
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/galeri-netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor-1757834"
+                  "url": "https://www.ntv.com.tr/dunya/birlesmis-milletler-guvenlik-konseyi-kuba-icin-toplandi-1757880"
                 },
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/israil-basbakani-eisenkot-evine-giremiyor-netanyahudan-tadilat-oyunu-43430837"
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/israil-basini-netanyahu-basbakanlik-konutundan-ayrilmiyor-3938693"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201"
                 }
               ],
-              "time": "16:42",
-              "summary": "Koltuğunu kaybeden eski Başbakan Netanyahu, halefi Gadi Eisenkot için tahsis edilen geçici konuttan ayrılmayı reddediyor."
+              "time": "08:00",
+              "summary": "Birleşmiş Milletler Güvenlik Konseyi, ABD'nin Küba'ya yönelik saldırısı nedeniyle acil olarak toplandı. Küba yönetimi, oturumun saldırının geniş çapta kınandığını ortaya koyduğunu bildirdi."
             },
             {
               "id": "n31",
-              "text": "Nijerya'da 112 kişi taşıyan kamyon kaza yaptı, en az 41 kişi öldü",
+              "text": "Finlandiya, hava sahası ihlalinin ardından anti dron radar sistemi alacak",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/112-kisi-tasiyan-kamyon-kaza-yapti-41-olu-71-yarali-1757812"
-                },
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/112-kisi-tasiyordu-olum-kamyonu-faciaya-neden-oldu-43430631"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/finlandiya-rusyanin-hava-sahasi-ihlalinin-ardindan-anti-dron-radar-sistemi-satin-aliyor/4175333"
                 }
               ],
-              "time": "14:21",
-              "summary": "Kaza Nijer eyaletinde oldu; 71 kişi de yaralandı. Kazanın nedeni henüz tam olarak belirlenemedi. Bilgiler Federal Karayolu Güvenliği Kurumu açıklamasına dayanır."
+              "time": "10:11",
+              "summary": "Finlandiya, Rusya'ya ait bir seyir füzesinin ülke hava sahasını ihlal ederek düşürülmesinin ardından insansız hava araçlarına karşı radar sistemi satın alacağını bildirdi."
             },
             {
               "id": "n32",
-              "text": "Nijerya'da inişe hazırlanan yolcu uçağı düştü, Ukraynalı pilot dahil 4 kişi öldü",
+              "text": "Pentagon: Çin askeri kapasitesini genişletiyor, Tayvan çevresinde baskıyı artırıyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-43430795"
-                },
-                {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/pentagondan-cinin-askeri-kapasitesini-genislettigi-ve-tayvanda-baskiyi-artirdigi-uyarisi/4175297"
                 }
               ],
-              "time": "14:41",
-              "summary": "Uçak, Imo eyaletinde Owerri yakınlarındaki bir köye düştü. Yardımcı pilot kazadan sağ kurtulan tek kişi oldu. Bilgiler Nijerya Havacılık Bakanı açıklamasına dayanır."
+              "time": "09:34",
+              "summary": "ABD Savunma Bakanlığı Pentagon, Çin'in askeri kapasitesini genişlettiğini bildirdi. Pentagon'a göre Çin, Tayvan çevresinde operasyonlarını yoğunlaştırarak baskıyı artırıyor."
             }
           ]
         },
@@ -623,42 +622,37 @@
           "items": [
             {
               "id": "n33",
-              "text": "Kremlin: Putin, ABD'nin Küba saldırısı hakkında önceden bilgilendirilmedi",
+              "text": "Demokrat senatörler Trump'tan Küba'ya yeni askeri müdahalelerden kaçınmasını istedi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/kremlin-acikladi-kuba-saldirisinda-putinin-haberi-yoktu-43430946"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/dunya/demokrat-senatorlerden-trump-a-kuba-ya-yonelik-yeni-askeri-mudahalelerden-kacinma-cagrisi-3938875"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/demokrat-senatorlerden-trumpa-kubaya-yonelik-yeni-askeri-mudahalelerden-kacinma-cagrisi/4175311"
                 }
               ],
-              "time": "16:15",
-              "summary": "Kremlin Sözcüsü Peskov, ABD yönetiminin saldırıdan önce Putin'i bilgilendirmediğini söyledi."
+              "time": "10:25",
+              "summary": "ABD'de Demokrat senatörler, Başkan Donald Trump'tan Küba'ya yönelik olası yeni askeri müdahalelerden kaçınmasını talep etti. Senatörler ayrıca düzenlenen saldırıların gerekçesinin açıklanmasını istedi."
             },
             {
               "id": "n34",
-              "text": "Çin, Küba'nın ulusal egemenliğini koruması için destek mesajı verdi",
+              "text": "Arap Birliği, çatışma bölgelerinde ramazan boyunca ateşkes önerdi",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/cinden-kubaya-destek-43430674"
-                }
-              ],
-              "time": "14:13",
-              "summary": "Çin, ABD saldırısının ardından Küba'nın egemenliğini ve onurunu korumasına destek verdiğini duyurdu."
-            },
-            {
-              "id": "n35",
-              "text": "İsrail eski Başbakanı Bennett, Katar'ın 'düşman devlet' ilan edilmesi için yasa teklifi verdi",
-              "unverified": false,
-              "sources": [
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937"
+                },
                 {
-                  "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi/4175319"
                 }
               ],
-              "time": "16:03",
-              "summary": "Bennett, Katar'ın İsrail'e karşı dünya çapında propaganda kampanyası yürüttüğünü savunuyor. Al Jazeera, teklifte bu iddiaya dair kanıt sunulmadığını yazıyor."
+              "time": "10:58",
+              "summary": "Arap Birliği Genel Sekreteri Nebil Fehmi, kalıcı siyasi çözümlere zemin hazırlamak için çatışma bölgelerinde ramazan ayı boyunca ateşkes yapılmasını önerdi. Öneri Arap ülkelerini ve çevresindeki çatışma bölgelerini kapsıyor."
             }
           ]
         },
@@ -667,60 +661,34 @@
           "title": "Spor",
           "items": [
             {
-              "id": "n36",
-              "text": "Güney Afrika, ikinci kriket Testi'nde İngiltere'yi 191 run farkla yendi",
+              "id": "n35",
+              "text": "Avustralya-Yeni Zelanda üçüncü kriket Testi yağmur nedeniyle berabere bitti",
               "unverified": false,
               "sources": [
                 {
                   "title": "The Guardian",
-                  "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live"
+                  "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates"
                 },
                 {
-                  "title": "BBC",
-                  "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o"
-                }
-              ],
-              "time": "16:34",
-              "summary": "Maç dördüncü günde sona erdi. BBC, İngiltere'nin ağır bir yenilgi aldığını bildirdi."
-            },
-            {
-              "id": "n38",
-              "text": "Melbourne'de sıcaklık 40 dereceyi aşmasına rağmen Avustralya-Yeni Zelanda Testi sürdü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg"
-                }
-              ],
-              "time": "08:43",
-              "summary": "The Guardian'a göre MCG'deki üçüncü Test'te sıcaklık 40 derecenin üzerine çıktı. Buna rağmen oyunun devam etmesine izin verildi."
-            },
-            {
-              "id": "n39",
-              "text": "Chelsea'li Wesley Fofana, yuhalandığı taraftarlardan röportajı nedeniyle özür diledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview"
-                }
-              ],
-              "time": "16:30",
-              "summary": "The Guardian'a göre Fofana, verdiği röportaj nedeniyle Chelsea taraftarlarının yuhalamasının ardından özür diledi."
-            },
-            {
-              "id": "n40",
-              "text": "Cristiano Ronaldo, dünya liderlerine 'savaşları durdurun' çağrısı yaptı",
-              "unverified": false,
-              "sources": [
-                {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss"
+                  "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket"
                 }
               ],
-              "time": "12:08",
-              "summary": "Al Jazeera, Ronaldo'nun dünya barışı için çağrı yaptığını bildirdi."
+              "time": "09:35",
+              "summary": "Melbourne'daki Boxing Day Testi'nin son gününde yağış oyunu durdurdu ve karşılaşma berabere bitti. Adelaide'deki galibiyetle seride 1-0 öne geçen Yeni Zelanda'nın Avustralya'da 1985-86'dan beri seri kazanamadığı belirtildi."
+            },
+            {
+              "id": "n36",
+              "text": "BCI Origami, Sydney-Hobart yat yarışının genel birinciliğini kazandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/sport/2026/dec/30/bci-origami-sydney-to-hobart-overall-crown"
+                }
+              ],
+              "time": "09:02",
+              "summary": "The Guardian'a göre Yeni Kaledonyalı yat, erzağı azalmasına rağmen beklenmedik biçimde Sydney-Hobart yarışının genel birinciliğini kazandı."
             }
           ]
         },
@@ -729,17 +697,47 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "n41",
-              "text": "Belçika'da bazı bankalar siber saldırı tehdidi nedeniyle dijital hizmetlerini durdurdu",
+              "id": "n37",
+              "text": "Kuzey Kore 2026'da 7 milyar dolarlık kripto para çaldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/belcika-da-bankalara-siber-saldiri-3938684"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/kuzey-koreden-2026da-7-milyar-dolarlik-rekor-kripto-para-hirsizligi-1757899"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says"
                 }
               ],
-              "time": "14:46",
-              "summary": "Degroof Petercam ve Nagelmackers dijital platformlarını erişime kapattı. Beobank ise anlık para transferlerine kısıtlama getirdi."
+              "time": "09:49",
+              "summary": "Güney Kore istihbarat kurumu, Kuzey Kore'nin 2026'da aralarında Binance'in de bulunduğu platformlardan 7 milyar dolar değerinde kripto para çaldığını duyurdu."
+            },
+            {
+              "id": "n38",
+              "text": "Brent petrol varil fiyatı 88,50 dolar seviyesinde",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/brent-petrol-88-dolara-geriledi-p394823"
+                }
+              ],
+              "time": "09:42",
+              "summary": "Brent petrolün şubat vadeli varil fiyatı uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor."
+            },
+            {
+              "id": "n39",
+              "text": "Küresel piyasalarda gözler Fed'in toplantı tutanaklarında",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-fedin-toplanti-tutanaklarina-cevrildi/4175270"
+                }
+              ],
+              "time": "09:19",
+              "summary": "Küresel piyasalar jeopolitik ve ticari gerilimler, yapay zeka sektörüne yönelik siber saldırı endişeleri ve tahvil piyasalarındaki satış baskısıyla dalgalı seyretti. Yatırımcıların gözü FOMC toplantı tutanaklarında."
             }
           ]
         },
@@ -748,17 +746,25 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
-              "id": "n42",
-              "text": "Astronotlar, ISS'in soğutma pompasını onarmak için üçüncü uzay yürüyüşünü yaptı",
+              "id": "n40",
+              "text": "Microsoft AI CEO'su Süleyman, 2027 için yapay zeka öngörülerini paylaştı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/microsoft-ai-ceo-sundan-2027-ongorusu-3938847"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/dunya/yapay-zekada-kirilma-yili-2027-mi-microsofttan-carpici-ongoruler-insanligin-karsilastigi-en-buyuk-sinav-43431370"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ai-ceosu-suleyman-2027ye-iliskin-yapay-zeka-ongorulerini-paylasti/4175044"
                 }
               ],
-              "time": "16:55",
-              "summary": "Euronews'e göre istasyonun iki soğutma sisteminden birindeki pompa 21 Aralık'ta arızalandı. Acil onarım için uzay yürüyüşleri düzenleniyor."
+              "time": "08:55",
+              "summary": "Microsoft AI'ın Üst Yöneticisi Mustafa Süleyman, yapay zekanın 2027 sonuna kadar herhangi bir insandan çok daha zeki ve yetenekli hale gelebileceğini belirtti."
             }
           ]
         },
@@ -767,17 +773,21 @@
           "title": "Kültür ve sanat",
           "items": [
             {
-              "id": "n43",
-              "text": "Nijerya'da Calabar Karnavalı sokakları renklendirdi",
+              "id": "n41",
+              "text": "Avustralya'da bir dergi, yapay zekayla yazıldığı kaygısıyla bir yazarın iki hikâyesini kaldırdı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/video/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party"
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/avustralyali-yazarin-yapay-zeka-kullandigi-iddialarinin-ardindan-hikayeleri-yayimlandigi-dergiden-kaldirildi/4175360"
                 }
               ],
-              "time": "13:17",
-              "summary": "Euronews'e göre kostümlü dansçılar karnavalda müzik ve dans gösterisi yaptı. Etkinlik Afrika'nın en büyük sokak partisi olarak anılıyor."
+              "time": "10:29",
+              "summary": "Avustralya'da Jacaranda dergisi, bir yazarın eserlerinin yapay zekayla üretildiği yönündeki iddialar üzerine yazarın dergide yayımlanan iki eserini kaldırdığını duyurdu. Dergi, iddiaları 'endişe verici' olarak niteledi."
             }
           ]
         },
@@ -787,31 +797,31 @@
           "items": [
             {
               "id": "b1",
-              "text": "1845: Teksas, ABD'nin 28. eyaleti oldu.",
+              "text": "1922: Sovyet Sosyalist Cumhuriyetler Birliği (SSCB) kuruldu.",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/December_29"
+                  "url": "https://en.wikipedia.org/wiki/December_30"
                 },
                 {
                   "title": "History",
-                  "url": "https://www.history.com/this-day-in-history/december-29"
+                  "url": "https://www.history.com/this-day-in-history/december-30"
                 }
               ]
             },
             {
               "id": "b2",
-              "text": "1778: İngiliz kuvvetleri Savannah limanını Amerikan birliklerinden aldı.",
+              "text": "1853: ABD, Gadsden Satın Alması ile Meksika'dan toprak satın aldı.",
               "unverified": false,
               "sources": [
                 {
                   "title": "Vikipedi",
-                  "url": "https://en.wikipedia.org/wiki/December_29"
+                  "url": "https://en.wikipedia.org/wiki/December_30"
                 },
                 {
                   "title": "History",
-                  "url": "https://www.history.com/this-day-in-history/december-29"
+                  "url": "https://www.history.com/this-day-in-history/december-30"
                 }
               ]
             }

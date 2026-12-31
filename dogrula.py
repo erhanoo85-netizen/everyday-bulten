@@ -161,8 +161,6 @@ def ozet_temizle(m, kategori):
         neden = "söylentide özet yok"
     elif ingilizce_mi(ozet):
         neden = "Türkçe değil"
-    elif ozet_yeni_bilgi(m) < OZET_EN_AZ_YENI:
-        neden = "başlığı tekrarlıyor; kaynaklardaki doğrulanmış ayrıntılarla (kim, ne kadar, ne zaman, neden) yeniden yaz"
     if neden:
         del m["summary"]
     return neden
@@ -364,6 +362,9 @@ def denetle(b):
                 if (s.get("id") not in OZETSIZ and not m.get("summary") and not HASSAS.search(m.get("text", ""))
                         and not m.get("text", "").lower().startswith("söylenti")):
                     uyari.append(f"{ad}: özet yok")
+                elif m.get("summary") and ozet_yeni_bilgi(m) < OZET_EN_AZ_YENI:
+                    # Silinmez: özet kalır, görev bu uyarıyı kaynağı okuyup özeti genişleterek giderir.
+                    uyari.append(f"{ad}: özet başlığı tekrarlıyor, kaynaktan ayrıntı ekleyerek genişlet")
     haberler = [m for r in b.get("regions", []) for s in r.get("sections", []) if s.get("id") not in OZETSIZ
                 for m in s.get("items", [])]
     yalniz_aa = [m for m in haberler if {alan(k.get("url", "")) for k in m.get("sources", [])} == {"aa.com.tr"}]

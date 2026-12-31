@@ -17,7 +17,7 @@ BOLGELER = ["turkiye", "dunya"]
 KATEGORILER = ["son-dakika", "gundem", "politika", "spor", "ekonomi", "bilim-teknoloji", "kultur-sanat", "yabanci-basin", "tarihte-bugun", "gunun-kosesi"]
 SLOTLAR = ["sabah", "ogle", "aksam"]
 EN_UZUN = 100
-OZET_EN_UZUN = 400
+OZET_EN_UZUN = 600  # kural 550; biraz pay
 OZETSIZ = {"tarihte-bugun", "gunun-kosesi"}
 EN_ESKI = timedelta(hours=72)
 SON_DAKIKA_SAAT = 6      # "son-dakika" yalnızca bu kadar saat içindeki haberi taşır
@@ -117,6 +117,32 @@ def kural_hatalari(m, kategori):
     return hata
 
 
+# Özetin başlığa eklediği bilgi: başlıkta ve kaynak adlarında olmayan içerik kelimesi kökleri.
+OZET_EN_AZ_YENI = 4
+_DOLGU = set("""ve ile bir bu şu da de için olarak olan oldu göre ise ki gibi daha en çok yeni yıl yılı
+yılında tarafından üzerine bildirildi bildirdi açıkladı duyurdu açıklandı belirtti ifade etti yaptı
+yapıldı edildi etti verdi aktardı haber habere haberine""".split())
+
+
+def _kokler(metin):
+    metin = metin.replace("İ", "i").replace("I", "ı").lower()
+    kokler = set()
+    for k in re.findall(r"[0-9a-zçğıöşüâîû,.']+", metin):
+        k = k.split("'")[0].strip(".,")
+        if len(k) < 3 or k in _DOLGU:
+            continue
+        kokler.add(k if k[0].isdigit() else k[:5])
+    return kokler
+
+
+def ozet_yeni_bilgi(m):
+    """Özette başlıkta olmayan kaç içerik kökü var (kaynak adları sayılmaz)."""
+    kaynak = set()
+    for k in m.get("sources", []):
+        kaynak |= _kokler(k.get("title", ""))
+    return len(_kokler(m.get("summary", "")) - _kokler(m.get("text", "")) - kaynak)
+
+
 def ozet_temizle(m, kategori):
     """Kurala uymayan özeti siler (madde kalır). Silindiyse nedeni döner."""
     ozet = m.get("summary")
@@ -135,6 +161,8 @@ def ozet_temizle(m, kategori):
         neden = "söylentide özet yok"
     elif ingilizce_mi(ozet):
         neden = "Türkçe değil"
+    elif ozet_yeni_bilgi(m) < OZET_EN_AZ_YENI:
+        neden = "başlığı tekrarlıyor; kaynaklardaki doğrulanmış ayrıntılarla (kim, ne kadar, ne zaman, neden) yeniden yaz"
     if neden:
         del m["summary"]
     return neden

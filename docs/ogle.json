@@ -4,8 +4,8 @@
     "id": "2027-01-01-ogle",
     "date": "2027-01-01",
     "slot": "ogle",
-    "generatedAt": "2027-01-01T14:13:10+03:00",
-    "publishedAt": "2027-01-01T14:13:10+03:00"
+    "generatedAt": "2027-01-01T17:05:00+03:00",
+    "publishedAt": "2027-01-01T17:05:00+03:00"
   },
   "regions": [
     {
@@ -17,21 +17,42 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "n2",
-              "text": "Hatay'daki çorbacı saldırısında gözaltına alınan 7 şüpheliden 5'i tutuklandı",
+              "id": "n1",
+              "text": "Zonguldak'ta ruhsatsız maden ocağında mahsur kalan işçiyi kurtarma çalışmaları sürüyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/corbacida-2-kisinin-oldugu-saldirida-iddia-baskalarini-vurmak-isterken-ates-acmis-43434423"
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/zonguldak-ta-maden-ocaginda-bir-isci-gocuk-altinda-3939420"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/emekli-imam-ve-uzman-cavus-hayatini-kaybetmisti-corbacidaki-silahli-saldirida-5-supheli-tutuklandi-3939399"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-gocuk-faciasi-bir-isci-oldu-bir-isciyi-kurtarma-calismalari-suruyor-2569822"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/gocuk-altinda-kalan-maden-iscisini-kurtarma-calismalari-suruyor-p395451"
                 }
               ],
-              "time": "13:34",
-              "summary": "Kırıkhan ilçesinde 28 Aralık'ta yaşanan saldırıda 2 kişi ölmüş, 4 kişi yaralanmıştı. Şüpheliler 3 günlük işlemin ardından 31 Aralık'ta adliyeye sevk edildi; ikisi adli kontrolle serbest bırakıldı. Habertürk ve Hürriyet, saldırganın başka kişileri hedef alırken çorbacıdaki kişileri vurduğunun öne sürüldüğünü yazdı. Kesinleşmiş bir karar yoktur."
+              "time": "14:42",
+              "summary": "Kilimli ilçesi Bölüm Mahallesi'nde önceki gün 06.30 sıralarında meydana gelen göçükte bir işçi hayatını kaybetti, 47 yaşındaki Kerim Pehlivanoğlu ise ocakta mahsur kaldı; kurtarma çalışmaları ikinci gününde sürüyor. Ocağın sahibi olduğu öne sürülen kişi tutuklandı. Bilgiler DHA'nın aktardığı yetkili açıklamasına dayanır."
+            },
+            {
+              "id": "n2",
+              "text": "İstanbul Eyüpsultan'da bir araçta 145 ruhsatsız tabanca ele geçirildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/istanbul-da-silah-kacakciligi-operasyonu-145-ruhsatsiz-tabanca-ele-gecirildi-3939450"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/eyupsultan-da-araca-operasyon-145-ruhsatsiz-tabanca-ele-gecirildi-2569864"
+                }
+              ],
+              "time": "16:50",
+              "summary": "Silivri Cumhuriyet Başsavcılığı koordinesinde jandarma, silah kaçakçılığı şüphesiyle durdurduğu araçta 145 tabanca buldu. Gözaltına alınan bir şüpheli adliyeye sevk edilip tutuklandı; kimlikleri belirlenen iki şüphelinin yakalanması için çalışma sürüyor. Kesinleşmiş bir karar yoktur."
             }
           ]
         },
@@ -41,7 +62,32 @@
           "items": [
             {
               "id": "n3",
-              "text": "Erzurum'daki otobüs kazasında ölenler memleketlerinde toprağa verildi",
+              "text": "İstanbul'da Galata Köprüsü'nde Filistin için yüz binlerce kişi toplandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/galeri-istanbuldan-dunyaya-gazze-mesaji-yuz-binlerce-kisi-galata-koprusunde-1758193"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/herkes-sussa-biz-susmayiz-670-bin-kisi-yeni-yilin-ilk-sabahinda-filistin-icin-galatada-43434175"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/spor-camiasi-filistin-icin-tek-yurek-oldu-buyuk-filistin-yuruyusu-ne-katildi-3939319"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusunde-bulustu/4177872"
+                }
+              ],
+              "time": "12:54",
+              "summary": "Yeni yılın ilk sabahı saat 08.30'da İnsanlık İttifakı ve Milli İrade Platformu çatısı altında \"Herkes sussa biz susmayız\" sloganıyla başlayan yürüyüşe Türkiye'nin birçok kentinden katılım oldu. Habertürk ve Hürriyet yaklaşık 670 bin kişinin katıldığını yazdı; NTV'ye göre Bilal Erdoğan \"Biz yine Filistin'in yanındayız\" dedi."
+            },
+            {
+              "id": "n4",
+              "text": "Erzurum'daki tur otobüsü kazasında ölenler için cenaze törenleri sürüyor",
               "unverified": false,
               "sources": [
                 {
@@ -50,19 +96,53 @@
                 },
                 {
                   "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/galeri-yilbasi-tatili-icin-yola-cikmislardi-kiz-kardeslere-aci-veda-1758235"
+                  "url": "https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasinda-olenlere-gozyaslariyla-veda-1758235"
                 },
                 {
                   "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/otobus-kazasinda-olen-4-kisinin-cenazesi-diyarbakir-ve-mardin-de-defnedildi-2569789"
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-otobus-kazasinda-hayatini-kaybeden-baskomiser-son-yolculuguna-ugurlandi-2569869"
                 }
               ],
-              "time": "11:17",
-              "summary": "Tortum ilçesinde tur otobüsünün devrildiği kazada hayatını kaybeden 23 kişiden iki kız kardeş Şırnak'ta, bir çift Diyarbakır'da, sağlık çalışanı bir yolcu ise Mardin'in Kızıltepe ilçesinde defnedildi. Kazada yaralanan 26 kişinin bir bölümünün tedavisi hastanede sürüyor. Bilgiler DHA ve İHA'nın aktardığı yetkili ve aile açıklamasına dayanır."
+              "time": "16:59",
+              "summary": "Tortum'da tur otobüsünün devrildiği kazada hayatını kaybeden 23 kişiden iki kız kardeş Şırnak'ta, başka yolcular Diyarbakır ve Mardin'de toprağa verildi. Kazada eşiyle birlikte ölen bir başkomiser de İstanbul'da uğurlandı. Bilgiler DHA'nın aktardığı adli tıp ve aile açıklamasına dayanır."
             },
             {
-              "id": "n4",
-              "text": "Sapanca Gölü'nden Çark Deresi'ne 3 yıl sonra kontrollü su tahliyesi başladı",
+              "id": "n5",
+              "text": "AFAD: Türkiye ve çevresinde 2026'da 38 bin 156 deprem kaydedildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/afad-dan-2026-yili-deprem-bilancosu-38-bini-askin-sarsinti-kaydedildi-2569823"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/turkiye-ve-yakin-cevresinde-2026da-buyuklukleri-0-5-ile-5-9-arasinda-degisen-38-bin-156-deprem-kaydedildi/4177946"
+                }
+              ],
+              "time": "14:03",
+              "summary": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) verilerine göre geçen yıl kaydedilen depremlerin büyüklüğü 0,5 ile 5,9 arasında değişti. Bilanço, yıl sonu değerlendirmesi olarak kamuoyuyla paylaşıldı; depremlerin tamamı Türkiye ve yakın çevresinde kaydedildi."
+            },
+            {
+              "id": "n6",
+              "text": "Van'da kar nedeniyle 158 yerleşim yerinin yolu ulaşıma kapandı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/van-da-beyaz-esaret-158-yerlesim-yerinin-yolu-ulasima-kapandi-2569804"
+                },
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/gundem/van-da-kar-esareti-158-yerlesim-yerinin-yolu-ulasima-kapandi-3939408"
+                }
+              ],
+              "time": "13:50",
+              "summary": "Günlerdir etkili olan kar yağışı nedeniyle 43 mahalle ve 115 mezranın yolu kapandı. Karla mücadele ekipleri kapalı yolları açmak için çalışıyor."
+            },
+            {
+              "id": "n7",
+              "text": "Sapanca Gölü'nden Çark Deresi'ne 3 yıl sonra su tahliyesi başladı",
               "unverified": false,
               "sources": [
                 {
@@ -74,64 +154,42 @@
                   "url": "https://www.aa.com.tr/tr/gundem/sapanca-golunden-cark-deresine-su-tahliyesi-basladi/4177924"
                 }
               ],
-              "time": "13:31",
-              "summary": "Son yağışlar ve yüksek kesimlerden gelen kar suları nedeniyle göl seviyesi 32,10 metreye çıktı. AA'ya göre gölün maksimum işletme sınırına yaklaşması üzerine yaklaşık üç yıl aradan sonra dereye yeniden su akışı sağlandı; gölün Marmara Bölgesi'nin önemli içme suyu kaynaklarından biri olduğu belirtildi."
-            },
-            {
-              "id": "n5",
-              "text": "Van'da kar nedeniyle 158 yerleşim yerinin yolu ulaşıma kapandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/van-da-beyaz-esaret-158-yerlesim-yerinin-yolu-ulasima-kapandi-2569804"
-                }
-              ],
-              "time": "13:10",
-              "summary": "Günlerdir etkili olan kar yağışı nedeniyle kapanan yolların 43 mahalle ve 115 mezrayı kapsadığı bildirildi. Karla mücadele ekiplerinin kapalı yolları açmak için çalışmaları sürüyor."
-            },
-            {
-              "id": "n6",
-              "text": "İçişleri Bakanlığı Kıyı Ege için sağanak uyarısı yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/son-dakika-haberi-mgm-den-4-il-icin-sari-kodlu-uyari-3939391"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/icisleri-bakanligi-ndan-sari-kodlu-saganak-uyarisi-bu-bolgelere-dikkat-2569798"
-                }
-              ],
-              "time": "12:52",
-              "summary": "Yarın Kıyı Ege'de etkili olması beklenen sağanak ve gök gürültülü sağanağın İzmir ve Aydın'ın batı kesimleri, Edremit Körfezi ve Muğla'nın kıyı kesimlerinde yerel olarak kuvvetli olacağı belirtildi. Bakanlık sel, su baskını, yıldırım ve ulaşımda aksamalara karşı vatandaşları uyardı."
-            },
-            {
-              "id": "n7",
-              "text": "Anadolu Otoyolu'ndaki Bolu Dağı Tüneli'nde seyir halindeki otomobil yandı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/bolu-dagi-tuneli-nde-korkutan-yangin-seyir-halindeki-otomobil-bir-anda-alev-aldi-2569801"
-                }
-              ],
-              "time": "13:04",
-              "summary": "Yangın otomobilin motor kısmında çıktı. İtfaiye ekiplerinin müdahalesiyle söndürülen yangında araçta hasar oluştu."
+              "time": "13:57",
+              "summary": "Sakarya'da son yağışlar ve yüksek kesimlerden gelen kar suları gölün seviyesini 32,10 metreye çıkardı. Bunun üzerine 3 yıl aradan sonra Çark Deresi'ne kontrollü su tahliyesi başlatıldı."
             },
             {
               "id": "n8",
-              "text": "Çubuklu-İstinye arabalı vapur hattı yeniden hizmete alınıyor",
+              "text": "Meteoroloji İzmir'in 23 ilçesi için kuvvetli yağış uyarısı yaptı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/merakla-bekleniyordu-cubuklu-istinye-hatti-yeniden-aciliyor-1758261"
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-saat-vererek-uyardi-izmir-in-23-ilcesi-icin-kuvvetli-yagis-alarmi-2569844"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/meteoroloji-saat-verdi-izmir-in-23-ilcesinde-kuvvetli-yagis-alarmi-p395496"
                 }
               ],
-              "time": "13:32",
-              "summary": "Hatta seferler, ihalenin sonuçsuz kalması üzerine 31 Temmuz 2025'te durdurulmuştu. Beykoz Belediyesi'nin açıklamasına göre hat, ilçenin Avrupa Yakası ulaşımı için önem taşıyor; seferlerin durmasından sonra ilçede trafik yoğunluğu artmıştı."
+              "time": "16:35",
+              "summary": "Yarın sabah saatlerinden itibaren yerel olarak kuvvetli sağanak ve gök gürültülü sağanak bekleniyor; yağışın Pazar günü saat 10.00'a kadar sürmesi öngörülüyor. Meteoroloji ani sel, su baskını ve fırtınaya karşı dikkatli olunmasını istedi."
+            },
+            {
+              "id": "n9",
+              "text": "Bozcaada'da fırtına nedeniyle yarınki 8 feribot seferi iptal edildi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-p395483"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/bozcaada-feribot-hattinda-bazi-seferler-iptal-edildi-2569841"
+                }
+              ],
+              "time": "15:45",
+              "summary": "Çanakkale'nin Bozcaada ilçesinde etkili olan fırtına nedeniyle yarın yapılması planlanan 8 sefer iptal edildi. Hat için yeni sefer programı hava koşullarına göre belirlenecek."
             }
           ]
         },
@@ -140,38 +198,46 @@
           "title": "Politika",
           "items": [
             {
-              "id": "n9",
-              "text": "Cumhurbaşkanı Erdoğan cuma namazını Rize Sahil Camii'nde kıldı",
+              "id": "n10",
+              "text": "Erdoğan, Bahçeli'nin 79. doğum gününü 79 kırmızı gülle kutladı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-cuma-namazini-rize-sahil-camii-nde-kildi-3939404"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-bahceliye-dogum-gunu-icin-79-gul-1758288"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/erdogan-bahceli-nin-dogum-gununu-79-kirmizi-gulle-kutladi-p395489"
+                },
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/turkiye/erdogan-dan-bahceli-ye-dogum-gunu-jesti-79-kirmizi-gul-gonderdi-2569842"
+                }
+              ],
+              "time": "15:45",
+              "summary": "MHP Genel Başkanı Devlet Bahçeli bugün 79 yaşına girdi. MHP'nin açıklamasına göre Cumhurbaşkanı Recep Tayyip Erdoğan, 79 kırmızı gülden oluşan bir çiçek göndererek doğum gününü kutladı."
+            },
+            {
+              "id": "n11",
+              "text": "Erdoğan Rize'de il koordinasyon toplantısına başkanlık etti",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-rizede-valilikteki-toplantiya-baskanlik-etti-1758298"
                 },
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-cuma-namazi-icin-sahil-camiine-geldi-43434404"
+                  "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-rize-valiligini-ziyaret-etti-43434531"
                 },
                 {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-cuma-namazini-rize-de-sahil-camii-nde-kildi-p395453"
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-rizede-valilik-ve-belediyeye-ziyarette-bulundu/4178035"
                 }
               ],
-              "time": "13:08",
-              "summary": "Erdoğan geceyi Rize'de Güneysu ilçesindeki konutunda geçirdi. Habertürk'ün İHA'ya dayandırdığı habere göre namazın ardından Rize Valiliği'ne geçti ve burada İl Koordinasyon Kurulu Toplantısı'na katılması bekleniyor."
-            },
-            {
-              "id": "n10",
-              "text": "13. Yargı Paketi, TBMM'nin 5 Ocak'ta başlayacak yeni dönem mesaisinde gündemde olacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/nafaka-infaz-ve-sigara-duzenlemesinde-neler-degisecek-13-yargi-paketi-meclis-e-geliyor-p395441"
-                }
-              ],
-              "time": "13:24",
-              "summary": "Sözcü'ye göre pakette nafaka ve infaz sisteminden sigara kullanımına, dijital telif haklarından Hal Kanunu'na kadar çeşitli başlıklarda yeni düzenlemeler gündemde."
+              "time": "16:23",
+              "summary": "Yeni yılı memleketi Rize'de karşılayan Cumhurbaşkanı Erdoğan, Rize İl Koordinasyon Toplantısı'na başkanlık etti. Erdoğan ayrıca Rize Valiliği'ni ve Rize Belediyesi'ni ziyaret etti."
             }
           ]
         },
@@ -180,8 +246,76 @@
           "title": "Spor",
           "items": [
             {
-              "id": "n11",
-              "text": "Voleybolcu Melissa Vargas: Fenerbahçe'de kupalar kazanmaya odaklandık",
+              "id": "n12",
+              "text": "Trabzonspor, Tottenham'dan aldığı Richarlison'u Trabzon'a getirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/son-dakika-richarlison-trabzon-a-geldi-3939382"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/richarlison-trabzona-vardi-43434513"
+                }
+              ],
+              "time": "16:02",
+              "summary": "Brezilyalı golcü 2,5+1 yıllık anlaşmayla Trabzonspor'a katıldı. Habertürk'e göre Tottenham'a 12 taksitle 8 milyon Euro bonservis ödenecek; oyuncu özel uçakla saat 15.00 sıralarında Trabzon Havalimanı'na indi."
+            },
+            {
+              "id": "n13",
+              "text": "Basketbolda Fenerbahçe Tarfin-Galatasaray MCT Technic derbisi yarın",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/potada-derbi-heyecani-fenerbahce-tarfin-galatasaray-mct-technic-3939417"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-yilin-ilk-derbisi-yarin-oynanacak/4177989"
+                }
+              ],
+              "time": "15:00",
+              "summary": "Basketbol Süper Ligi'nin 14. haftasındaki derbi yarın saat 15.30'da Ülker Spor ve Etkinlik Salonu'nda oynanacak. Fenerbahçe 10 galibiyetle ikinci, Galatasaray 7 galibiyetle altıncı sırada."
+            },
+            {
+              "id": "n14",
+              "text": "Voleybolda Fenerbahçe Medicana, yarın Beşiktaş'ı konuk edecek",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/sultanlar-ligi-nde-derbi-heyecani-yasanacak-fenerbahce-medicana-besiktas-3939432"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/spor/voleybol-vodafone-sultanlar-liginde-yarin-derbi-heyecani-yasanacak/4177984"
+                }
+              ],
+              "time": "15:33",
+              "summary": "Vodafone Sultanlar Ligi'nin 15. haftasındaki derbi TVF Burhan Felek Vestel Voleybol Salonu'nda saat 19.00'da başlayacak. Bir maçı eksik Fenerbahçe, oynadığı 13 maçı da kazandı."
+            },
+            {
+              "id": "n15",
+              "text": "Kasımpaşa, teknik direktörlük için Nicky Hayen ile görüşmelere başladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414"
+                },
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/kasimpasa-nicky-hayen-ile-gorusmelere-basladi-43434445"
+                }
+              ],
+              "time": "14:10",
+              "summary": "Kulüp açıklamasına göre A takım teknik direktörlüğü için Belçikalı teknik adamla resmî görüşmeler başladı. Son olarak Burnley'yi çalıştıran Hayen'in bugün İstanbul'a gelmesi bekleniyor."
+            },
+            {
+              "id": "n16",
+              "text": "Melissa Vargas: Fenerbahçe'de yapacağımız daha çok şey var",
               "unverified": false,
               "sources": [
                 {
@@ -189,19 +323,15 @@
                   "url": "https://www.hurriyet.com.tr/sporarena/melissa-vargas-fenerbahcede-yapacagimiz-daha-cok-sey-var-43434286"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/fenerbahce-medicana-kadin-voleybol-takimi-nin-yildiz-ismi-melissa-varga-kupalar-kazanmak-istiyoruz-3939372"
-                },
-                {
                   "title": "AA",
                   "url": "https://www.aa.com.tr/tr/spor/melissa-vargasin-evi-istanbul-ailesi-fenerbahce/4177759"
                 }
               ],
-              "time": "11:14",
-              "summary": "Fenerbahçe Medicana'nın yıldızı Vargas, kulübün hayatında büyük bir yer kapladığını söyledi. Hürriyet'e göre \"Fenerbahçe'de yapacağımız daha çok şey var\" diyen oyuncu, İstanbul'u evi, kulübü ise ailesi olarak tanımladı."
+              "time": "11:47",
+              "summary": "Fenerbahçe Medicana'nın yıldız voleybolcusu, kulübün hayatında büyük bir yer kapladığını söyledi. AA'ya göre Vargas İstanbul'u \"evi\", Fenerbahçe'yi ise \"ailesi\" olarak tanımlıyor; odağı kupa kazanmak."
             },
             {
-              "id": "n12",
+              "id": "n17",
               "text": "Spor camiası Filistin için Galata Köprüsü'nde buluştu",
               "unverified": false,
               "sources": [
@@ -215,57 +345,10 @@
                 }
               ],
               "time": "12:14",
-              "summary": "Büyük Filistin Yürüyüşü'ne spor camiasından önemli isimler de katıldı; Habertürk'e göre aralarında Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor kulüplerinden temsilciler vardı. Yürüyüş sabah 08.30'da başlamıştı."
+              "summary": "Yeni yılın ilk sabahı düzenlenen Büyük Filistin Yürüyüşü'ne spor camiasından isimler de katıldı. Yürüyüş saat 08.30'da Galata Köprüsü'nde başladı ve \"Herkes sussa biz susmayız\" sloganıyla yapıldı."
             },
             {
-              "id": "n13",
-              "text": "Galatasaray ocak ayında Süper Kupa finaline çıkarsa 8 resmî maç oynayacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/galatasarayi-ocak-ayinda-yogun-fikstur-bekliyor-43434385"
-                },
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/galatasaray-ocak-ayinda-zorlu-virajda-3939384"
-                }
-              ],
-              "time": "12:49",
-              "summary": "Sarı-kırmızılılar yeni yıldaki ilk maçına 4 Ocak Pazartesi günü Adana'da Süper Kupa yarı finalinde Konyaspor'la çıkacak. Ocakta Süper Lig'in yanı sıra Şampiyonlar Ligi, Süper Kupa ve Türkiye Kupası'nda da mücadele edecek; takım dört maçı deplasmanda oynayacak."
-            },
-            {
-              "id": "n14",
-              "text": "Fenerbahçe ocak ayında dört kulvarda en az 7 maça çıkacak",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/fenerbahce-nin-ocak-fiksturu-en-az-7-mac-3939390"
-                }
-              ],
-              "time": "12:52",
-              "summary": "Sarı-lacivertliler Turkcell Süper Kupa'da finale yükselirse ocak ayını 8 maçla tamamlayacak. Haberturk'e göre takım ocakta dört farklı kulvarda sahaya çıkacak."
-            },
-            {
-              "id": "n15",
-              "text": "Ankara'daki 1920 Koşusu'nun kayıtları başladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/turkiye/ankara-da-duzenlenecek-1920-kosusu-nun-kayitlari-basladi-2569805"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/1920-kosusunun-kayitlari-basladi/4177893"
-                }
-              ],
-              "time": "13:02",
-              "summary": "AA'nın kuruluşunun 107. yılı etkinlikleri kapsamında 4 Nisan 2027 Pazar günü düzenlenecek koşu, Anıtkabir çevresini de kapsayan 10 kilometrelik parkurda yapılacak. Cumhuriyet'e göre yarışa 1920 sporcu katılabilecek."
-            },
-            {
-              "id": "n16",
+              "id": "n18",
               "text": "Söylenti: Habertürk'e göre PSG, Kenan Yıldız için girişimlerini yoğunlaştırdı",
               "unverified": false,
               "sources": [
@@ -277,16 +360,16 @@
               "time": "13:26"
             },
             {
-              "id": "n17",
-              "text": "Söylenti: Hürriyet'e göre Fenerbahçe'deki Asensio'ya talip çıktı, resmî teklif yolda",
+              "id": "n19",
+              "text": "Söylenti: Hürriyet'e göre Fenerbahçe, Julio Enciso için harekete geçti",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceli-asensioya-talip-cikti-resmi-teklif-yolda-43434288"
+                  "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-julio-enciso-hamlesi-emre-belozoglu-onay-verdi-43434193"
                 }
               ],
-              "time": "11:43"
+              "time": "11:00"
             }
           ]
         },
@@ -295,127 +378,111 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "n18",
-              "text": "İTO: İstanbul'da aralık ayı enflasyonu aylık yüzde 1,73 oldu",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/istanbul-enflasyonu-aralikta-yuzde-1-73-artti-3939388"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/istanbul-un-aralik-enflasyonu-belli-oldu-p395422"
-                },
-                {
-                  "title": "Cumhuriyet",
-                  "url": "https://www.cumhuriyet.com.tr/ekonomi/ito-acikladi-istanbul-un-aralik-enflasyonu-belli-oldu-2569807"
-                }
-              ],
-              "time": "12:45",
-              "summary": "İstanbul Ticaret Odası'nın açıkladığı verilere göre İstanbul'da perakende fiyatlar yıllık bazda yüzde 32,98 arttı."
-            },
-            {
-              "id": "n19",
-              "text": "Gümüş 2026'yı son 45 yılın en sert düşüşüyle kapattı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/gumus-2026-yi-son-45-yilin-en-sert-dususuyle-kapatti-3939381"
-                },
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/gumus-yatirimcisina-ters-kose-yapti-45-yil-sonra-bir-ilk-yasandi-p395399"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti/4177758"
-                }
-              ],
-              "time": "11:14",
-              "summary": "Gümüşün ons fiyatı, yüksek enflasyon ve faizler, güçlü dolar ve küresel büyümeye ilişkin endişelerin etkisiyle geçen yıl yüzde 40,6 geriledi; bu, 1981'den bu yana en sert yıllık düşüş oldu."
-            },
-            {
               "id": "n20",
-              "text": "Demir yollarında 2026'da yaklaşık 294 milyon yolcu taşındı",
+              "text": "Bakan Şimşek: 2027'de emeklinin alım gücü ve yatırım öncelikli",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/2026-da-294-milyon-yolcu-3939370"
+                  "url": "https://www.haberturk.com/ekonomi/hazine-ve-maliye-bakani-simsek-2026-ve-2027-yili-ekonomik-gorunumunu-degerlendirdi-3939442"
                 },
                 {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/turkiye/2026da-en-yogun-hat-marmaray-oldu-1758262"
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/emeklileri-yakindan-ilgilendiriyor-bakan-simsek-ten-2027-icin-dikkat-ceken-mesaj-p395462"
                 },
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782"
+                  "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-onceliklerimiz-yatirimi-istihdami-uretimi-ve-ihracati-desteklemek/4178046"
                 }
               ],
-              "time": "11:29",
-              "summary": "Ulaştırma ve Altyapı Bakanı Uraloğlu, TCDD Taşımacılık'ın 10. kuruluş yıl dönümü dolayısıyla açıkladığı verilerde hızlı trenlerle 12 milyondan fazla yolcu seyahat ettiğini belirtti. NTV'ye göre en yoğun yüksek hızlı tren hattı Ankara-İstanbul oldu, kent içi hatlarda ise Marmaray öne çıktı."
+              "time": "16:04",
+              "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek sosyal medya hesabından yaptığı paylaşımda 2026'nın zor bir yıl olduğunu belirtti. 2027 öncelikleri arasında emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerin istihdamını artırmak, yatırımı, üretimi ve ihracatı desteklemek yer aldı."
             },
             {
               "id": "n21",
-              "text": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/trafikte-yeni-donem-basladi-o-motosikletlere-sigorta-sarti-geldi-p395400"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi/4177735"
-                }
-              ],
-              "time": "11:08",
-              "summary": "Uygulama 50 cc ve altı benzinli ile 4 kilovata kadar elektrikli motorlu bisikletleri kapsıyor. Sözcü'ye göre poliçesi olmayan sürücüleri para cezası bekliyor, primlerde ise özel indirimler devrede."
-            },
-            {
-              "id": "n22",
-              "text": "Türkiye'nin avroyla dış ticareti yaklaşık 5 yılda 1 trilyon avroyu aştı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/euro-ticaretinde-1-trilyon-baraji-asildi-p395426"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-avroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-avroyu-asti/4177737"
-                }
-              ],
-              "time": "11:08",
-              "summary": "Bu dönemde Türkiye'nin avroyla ihracatı toplam 560,1 milyar avro, ithalatı ise 461,2 milyar avro oldu."
-            },
-            {
-              "id": "n23",
-              "text": "Engelli vatandaşların ÖTV istisnalı araç alımında üst limit 3 milyon 673 bin 700 liraya çıktı",
+              "text": "Bayraktar: Petrol ve doğal gaz aramaları yurt içinde ve dışında sürecek",
               "unverified": false,
               "sources": [
                 {
                   "title": "Habertürk",
-                  "url": "https://www.haberturk.com/ekonomi/otv-siz-aracta-limitler-degisti-3939393"
+                  "url": "https://www.haberturk.com/ekonomi/bayraktar-karadeniz-den-netice-aldik-baska-cografyalarda-da-alacagiz-3939447"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/bakan-bayraktar-petrol-ve-dogal-gaz-aramalari-surecek-p395490"
                 }
               ],
-              "time": "13:04",
-              "summary": "Habertürk'e göre yeni yılda uygulanacak üst limit yüzde 27,83 oranında artırıldı."
+              "time": "16:28",
+              "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, yeni yılı yurt içinde ve yurt dışında görev yapan ekiplerle video konferansla kutladı. Bakanlık açıklamasına göre Bayraktar, \"Karadeniz'den netice aldık, başka coğrafyalarda da alacağız\" dedi."
+            },
+            {
+              "id": "n22",
+              "text": "Motorlu bisikletlerde zorunlu trafik sigortası bugün başladı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-3939445"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/trafikte-yeni-donem-basladi-o-motosikletlere-sigorta-sarti-geldi-p395400"
+                }
+              ],
+              "time": "16:18",
+              "summary": "Düzenleme 50 cc ve altındaki benzinli motorlu bisikletleri ile 4 kilovata kadar elektrikli motorlu bisikletleri kapsıyor. Ankara'dan bir esnaf odası başkanına göre 1,2 milyonu aşkın araç sigorta sistemine dahil edilecek."
+            },
+            {
+              "id": "n23",
+              "text": "Gümüşün ons fiyatı 2026'da yüzde 40,6 düştü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/gumus-yatirimcisina-kotu-haber-son-45-yilin-en-sert-kaybi-3939424"
+                }
+              ],
+              "time": "15:17",
+              "summary": "Gümüş, 1981'den bu yana en sert yıllık düşüşünü yaşadı. Habertürk'e göre yüksek enflasyon ve faizler, güçlü dolar ve küresel büyümeye ilişkin endişeler fiyatı aşağı çekti."
             },
             {
               "id": "n24",
-              "text": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+              "text": "Garanti BBVA, müşteri verisi sızdığı iddialarını yalanladı",
               "unverified": false,
               "sources": [
                 {
                   "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/bddk-kapital-faktoring-in-faaliyet-iznini-iptal-etti-p395381"
+                  "url": "https://www.sozcu.com.tr/garanti-bbva-dan-veri-sizintisi-iddialarina-yanit-p395500"
                 }
               ],
-              "time": "10:23",
-              "summary": "Karar, şirketin kendi talebi üzerine alındı ve Resmi Gazete'nin 5. mükerrer sayısında yayımlanarak resmîleşti."
+              "time": "16:43",
+              "summary": "Banka, sosyal medyada ve bazı internet sitelerinde yer alan iddiaların gerçeği yansıtmadığını duyurdu. Yapılan incelemelerde paylaşılan verilerin banka müşterileriyle örtüşmediği ve banka kaynaklı bir sızıntı bulunmadığı belirlendi."
+            },
+            {
+              "id": "n25",
+              "text": "Tavuk eti üreticileri 1 Ocak itibarıyla üretimi durdurma kararı aldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Habertürk",
+                  "url": "https://www.haberturk.com/ekonomi/tavuk-eti-ureticilerinden-uretimi-durdurma-karari-3939440"
+                }
+              ],
+              "time": "15:46",
+              "summary": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği Başkanı Abdullah Koç, gelirlerin belirsizliği ve artan maliyetler nedeniyle üretimi durdurma kararı aldıklarını açıkladı. Koç kararın ayın 26'sında alındığını söyledi."
+            },
+            {
+              "id": "n26",
+              "text": "Göcek Tüneli'nde otomobil geçiş ücreti 100 lira oldu",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Cumhuriyet",
+                  "url": "https://www.cumhuriyet.com.tr/ekonomi/gocek-tuneli-ne-zam-otomobil-gecis-ucreti-100-lira-oldu-2569814"
+                }
+              ],
+              "time": "13:53",
+              "summary": "Otomobil geçiş ücreti 75 liradan 100 liraya yükseltildi; zam yeni yılın ilk gününden itibaren geçerli."
             }
           ]
         },
@@ -424,8 +491,33 @@
           "title": "Bilim ve teknoloji",
           "items": [
             {
-              "id": "n25",
-              "text": "Anthropic, veri koruma sorunları nedeniyle özür diledi",
+              "id": "n27",
+              "text": "BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde Kekova batığı ilk sırada",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/gundem/bbcnin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-43434432"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/turkiye/galeri-turkiyedeki-kesif-nasayi-gecti-zirveye-yerlesti-1758273"
+                },
+                {
+                  "title": "Sözcü",
+                  "url": "https://www.sozcu.com.tr/bbc-nin-bilim-listesinde-turkiye-den-kekova-surprizi-ilk-siraya-yerlesti-p395460"
+                },
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951"
+                }
+              ],
+              "time": "13:31",
+              "summary": "Antalya'nın Kekova Adası açıklarında bulunan batığın geçmişi yaklaşık 4 bin 700 yıl öncesine uzanıyor ve dünyanın bilinen en eski gemi batığı olarak anılıyor. BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldı."
+            },
+            {
+              "id": "n28",
+              "text": "Anthropic, kullanıcıları veri olayları konusunda geç bilgilendirdiğini kabul etti",
               "unverified": false,
               "sources": [
                 {
@@ -437,21 +529,8 @@
                   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi/4177689"
                 }
               ],
-              "time": "10:06",
-              "summary": "ABD merkezli yapay zeka şirketi, kullanıcı verilerinin korunması ve dolandırıcılığın önlenmesine yönelik sistemlerinde tespit edilen hatalar için özür diledi ve veri toplama uygulamalarını gözden geçireceğini bildirdi. Cumhuriyet'e göre hangi verilerin neden toplandığı da açıklanacak."
-            },
-            {
-              "id": "n26",
-              "text": "Antalya'daki 4 bin 700 yıllık batık, BBC'nin 2026 bilimsel keşifler listesinin başında",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/gundem/bbcnin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-43434432"
-                }
-              ],
-              "time": "13:31",
-              "summary": "Hürriyet'e göre Kekova Adası açıklarında bulunan batık, dünyanın bilinen en eski gemi batığı. BBC'nin yılın en önemli 7 bilimsel keşfini derlediği listede NASA'nın tarihî Ay yolculuğu da yer alıyor."
+              "time": "10:17",
+              "summary": "Şirket, bir haftada kamuoyuna yansıyan iki veri gizliliği olayından sonra özür diledi. Veri toplama uygulamalarını gözden geçireceğini ve hangi verilerin ne amaçla toplandığını açıklayacağını duyurdu."
             }
           ]
         },
@@ -460,8 +539,8 @@
           "title": "Kültür ve sanat",
           "items": [
             {
-              "id": "n27",
-              "text": "Bakan Ersoy, Devlet Tiyatroları ve Devlet Opera ve Balesi'nin 2026 verilerini açıkladı",
+              "id": "n29",
+              "text": "Bakan Ersoy, Devlet Tiyatroları ve Opera ve Bale'nin 2026 verilerini açıkladı",
               "unverified": false,
               "sources": [
                 {
@@ -471,36 +550,14 @@
                 {
                   "title": "Hürriyet",
                   "url": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-sahne-sanatlarinda-2026-yilinin-karnesini-acikladi-43434303"
-                }
-              ],
-              "time": "11:41",
-              "summary": "Devlet Tiyatroları 2025-2026 sezonunda 1 milyon 684 bin 765 seyirciye ulaştı. Devlet Opera ve Balesi ise 2026'da 1.078 temsille 572 bin 265 sanatseveri ağırladı; Devlet Tiyatroları'nın sahne sayısı 70'e yükseldi."
-            },
-            {
-              "id": "n28",
-              "text": "Türkiye Yazarlar Birliği 2026 \"Yılın Yazar, Fikir Adamı ve Sanatçıları\" ödüllerini açıkladı",
-              "unverified": false,
-              "sources": [
+                },
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/kultur/turkiye-yazarlar-birligi-yilin-yazar-fikir-adami-ve-sanatcilari-odullerini-acikladi/4177829"
+                  "url": "https://www.aa.com.tr/tr/kultur/bakan-ersoydan-gecen-yil-yapilan-sahne-sanatlari-calismalarina-iliskin-paylasim/4177824"
                 }
               ],
-              "time": "12:00",
-              "summary": "AA Kitap'tan çıkan \"Filistin Sözlüğü\", Yayıncılık Jüri Özel Ödülü'ne layık görüldü."
-            },
-            {
-              "id": "n29",
-              "text": "Çanakkale'de 123 yıllık tarihî konak bilim ve kültür müzesine dönüştürüldü",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/gundem/canakkale-de-123-yillik-konak-bilim-ve-kultur-muzesine-donusturuldu-3939398"
-                }
-              ],
-              "time": "13:12",
-              "summary": "Fevzipaşa Mahallesi'ndeki iki katlı konakta açılan müze, 700 metrekarelik kapalı alanda seramik, tekstil ve zooloji koleksiyonları ile sanal gerçeklik simülasyon merkezini ziyaretçilerle buluşturuyor. Müze, ÇOMÜ'nün 35. yıl kurumsal hafıza sergisiyle 2026 yazında açıldı."
+              "time": "11:46",
+              "summary": "Devlet Tiyatroları 2025-2026 sezonunda 1 milyon 684 bin 765 seyirciye ulaştı; sahne sayısı 70'e, ödül sayısı 121'e yükseldi. Devlet Opera ve Balesi 2026'da 1.078 temsille 572 bin 265 sanatseveri ağırladı."
             }
           ]
         },
@@ -510,58 +567,6 @@
           "items": [
             {
               "id": "n30",
-              "text": "Euronews: Raúl Castro, ABD saldırısından sonra Küba'nın engelleri aşacağını söyledi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
-                }
-              ],
-              "time": "12:03",
-              "summary": "Euronews'e göre 2018'de devlet başkanlığını bırakan Castro, devlet medyasında yayımlanan yeni yıl mesajında \"daha iyi bir 2027'nin mümkün olduğuna\" inandığını belirtti. Mesaj, Trump'ın Havana'daki bir tersaneye hava saldırısı emri vermesinin ardından geldi."
-            },
-            {
-              "id": "n31",
-              "text": "Euronews: Rusya ile Ukrayna, yeni yıl ateşkesinde 700 esir takas etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Euronews",
-                  "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
-                }
-              ],
-              "time": "12:27",
-              "summary": "Euronews'in videosuna göre takas, ABD'nin arabuluculuğundaki anlaşma kapsamında yeni yıl ateşkesinin başlamasıyla birlikte yapıldı. Görüntülerde serbest bırakılan askerlerin eve dönüşü yer alıyor."
-            },
-            {
-              "id": "n32",
-              "text": "The Guardian: DR Kongo, isyancı gruplarla bir aylık \"insani\" ateşkes yaptı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
-                }
-              ],
-              "time": "13:45",
-              "summary": "Hükümet ile FRN isyancı ittifakı arasındaki ateşkes 31 Aralık 2026'nın geç saatlerinde yürürlüğe girdi ve ülkenin doğusunu kapsıyor. Guardian'a göre bölgedeki çatışma, Ebola salgınının denetim altına alınmasını zorlaştırmıştı."
-            },
-            {
-              "id": "n33",
-              "text": "The Guardian: Chemist Warehouse müşteri verilerinin çalındığını açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "The Guardian",
-                  "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
-                }
-              ],
-              "time": "09:58",
-              "summary": "Siber saldırıda Avustralya ve Yeni Zelanda'daki yaklaşık 4 bin 300 müşterinin bilgilerine erişildi. Şirket, etkilenen kayıtların reddedilen çevrimiçi ödeme denemeleriyle ilgili olduğunu bildirdi ve internet sitesini kapattı."
-            },
-            {
-              "id": "n34",
               "text": "DW: Türkiye'de LGBTQ+ topluluğu 2027'de baskının artmasından endişe ediyor",
               "unverified": false,
               "sources": [
@@ -571,7 +576,50 @@
                 }
               ],
               "time": "09:00",
-              "summary": "DW'nin haberine göre aktivistler 2026'nın zor bir yıl olduğunu, Ankara, İstanbul ve İzmir'de gece kulüplerine baskınlar düzenlendiğini ve etkinliklerin yasaklandığını söylüyor. Aktivistler durumun kötüleşmesinden korkuyor ama direnişe hazır olduklarını belirtiyor."
+              "summary": "DW'ye göre geçen yıl LGBTQ+ bireyler için zor geçti. Aktivistler durumun 2027'de kötüleşmesinden korkuyor, ancak dirence hazır olduklarını söylüyor."
+            },
+            {
+              "id": "n31",
+              "text": "The Guardian: DR Kongo isyancı gruplarla bir aylık insani ateşkes yaptı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+                }
+              ],
+              "time": "13:45",
+              "summary": "Anlaşma, çatışmaların ebola salgınını kontrol altına almayı zorlaştırdığı doğu bölgelerini kapsıyor."
+            },
+            {
+              "id": "n32",
+              "text": "The Guardian: Crans-Montana'daki bar yangınının birinci yılında İsviçre'de anma töreni düzenlendi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire"
+                }
+              ],
+              "time": "16:49",
+              "summary": "Törene hayatta kalanlar, ölenlerin yakınları ve acil durum çalışanları katıldı; yangında 41 kişi hayatını kaybetmişti. The Guardian'a göre İsviçre Cumhurbaşkanı, yakınlarını kaybedenlerin adalet hakkı olduğunu söyledi. Bilgiler İsviçre Cumhurbaşkanı'nın açıklamasına dayanır."
+            },
+            {
+              "id": "n33",
+              "text": "Euronews: Macron son yeni yıl konuşmasında \"tarih görev yıllarımı yargılayacak\" dedi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+                }
+              ],
+              "time": "08:57",
+              "summary": "2017'de seçilen ve 2022'de yeniden görev alan Macron'un görevi Mayıs'ta bir halefe devretmesi bekleniyor. Fransa'da cumhurbaşkanlığı seçimi 11 ve 25 Nisan 2027'de yapılacak."
             }
           ]
         },
@@ -580,7 +628,7 @@
           "title": "Günün köşesi",
           "items": [
             {
-              "id": "n53",
+              "id": "n34",
               "text": "Günün sözü: Ben gelmedim dâvi için, benim işim sevgi için. — Yunus Emre",
               "sources": [
                 {
@@ -595,7 +643,7 @@
               "unverified": false
             },
             {
-              "id": "n54",
+              "id": "n35",
               "text": "Bugünün rakamı: NASA verisine göre Satürn, Güneş'ten ortalama yaklaşık 1,4 milyar km uzaklıkta.",
               "sources": [
                 {
@@ -606,7 +654,7 @@
               "unverified": false
             },
             {
-              "id": "n55",
+              "id": "n36",
               "text": "Bugünün kelimesi: yazgı — önceden belirlenmiş sayılan olaylar, kader.",
               "sources": [
                 {
@@ -629,46 +677,63 @@
           "title": "Son dakika",
           "items": [
             {
-              "id": "n35",
-              "text": "İsrail'in yeni yılın ilk saatlerinde Gazze'ye düzenlediği saldırılarda 15 Filistinli öldü",
+              "id": "n37",
+              "text": "Fransa'da yılbaşı kutlamasında patlama: 36 kişi yaralandı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/israil-in-yeni-yilin-ilk-saatlerinde-gazze-ye-duzenledigi-saldirilarda-15-filistinli-hayatini-kaybetti-3939375"
-                },
-                {
-                  "title": "NTV",
-                  "url": "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214"
-                },
-                {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/israilin-yeni-yilin-ilk-saatlerinde-gazzeye-duzenledigi-saldirilarda-15-filistinli-hayatini-kaybetti/4177641"
+                  "url": "https://www.aa.com.tr/tr/dunya/fransada-yilbasi-kutlamasi-sirasinda-meydana-gelen-patlamada-36-kisi-yaralandi/4178092"
                 }
               ],
-              "time": "12:05",
-              "summary": "Ateşkese rağmen sabaha karşı Gazze kentinin doğusundaki bir eve topçu saldırısı düzenlendi; ölenler arasında kadın ve çocuklar da var. NTV'ye göre Nusayrat Mülteci Kampı'nın kuzeybatısında sivil bir araç da hedef alındı ve 3 kişi öldü. Bilgiler Anadolu Ajansı'nın aktardığı hastane kaynaklarının açıklamasına dayanır."
+              "time": "16:52",
+              "summary": "Patlama Oise iline bağlı Montataire'de yılbaşı kutlaması sırasında meydana geldi; yaralılardan 6'sı ağır. Bilgiler AA'nın aktardığı yetkili açıklamasına dayanır."
             },
             {
-              "id": "n36",
-              "text": "Trump, Küba'ya ait İHA'ların Mar-a-Lago'yu hedef alabileceği konusunda bilgilendirildiğini söyledi",
+              "id": "n38",
+              "text": "Keşmir'de çığın gömdüğü köyde arama kurtarma çalışmaları sürüyor",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/trump-ilk-kez-acikladi-evimi-vuracaklardi-43434195"
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o"
                 },
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/trump-kuba-nin-mar-a-lago-yu-hedef-alabilecegi-konusunda-bilgilendirildigini-soyledi-3939334"
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+                },
+                {
+                  "title": "Euronews",
+                  "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
                 },
                 {
                   "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/trump-kubanin-mar-a-lagoyu-hedef-alabilecegi-konusunda-bilgilendirildigini-soyledi/4177646"
+                  "url": "https://www.aa.com.tr/tr/dunya/hindistanda-cig-altinda-kalan-koyde-arama-kurtarma-calismalari-suruyor/4177776"
                 }
               ],
-              "time": "10:34",
-              "summary": "Trump, İsrail istihbaratından aldığı bilgiye göre Küba'ya ait insansız hava araçlarının Florida'daki Mar-a-Lago konutunu hedef alabileceğini açıkladı. AA ve Hürriyet haberlerine göre Trump olası saldırının ciddi bir güvenlik riski oluşturmadığını belirtti."
+              "time": "16:10",
+              "summary": "Gurez Vadisi'ndeki köyde evler çığ altında kaldı ve iletişim koptu. BBC'ye göre yerel halk, cep telefonu şebekeleri ve yollar kapalı olduğu için günlerce kendi imkânlarıyla arama yaptı; The Guardian derin karın kurtarma çalışmalarını zorlaştırdığını yazdı. Bilgiler BBC ve Euronews'in aktardığı yerel halk açıklamasına dayanır."
+            },
+            {
+              "id": "n39",
+              "text": "Ukrayna, Rusya'nın yılbaşı ateşkesini ihlal ettiğini ve 6 sivilin öldüğünü bildirdi",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-yilbasi-ateskesini-ihlal-etmesi-sonucu-6-sivil-hayatini-kaybetti/4178023"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+                },
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+                }
+              ],
+              "time": "15:28",
+              "summary": "Ukrayna ordusu cephe hattında yerel saldırılar bildirdi. Al Jazeera'ya göre Ukrayna yönetimi, Rusya'nın hedefleri sivillere ve askerlere rahat vermeyecek biçimde seçtiğini söylüyor; Euronews ise taraflar arasında 700 esir takası yapıldığını yazdı. Bilgiler Ukrayna yönetiminin açıklamasına dayanır."
             }
           ]
         },
@@ -677,34 +742,93 @@
           "title": "Gündem",
           "items": [
             {
-              "id": "n38",
-              "text": "ABD'de bir hastanenin yabancı hastalara organ nakli için yüksek ücretli anlaşma yaptığı ortaya çıktı",
+              "id": "n40",
+              "text": "Gazze'ye yönelik İsrail saldırıları yeni yılın ilk gününde de sürdü",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+                },
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214"
+                }
+              ],
+              "time": "14:03",
+              "summary": "BBC'ye göre İsrail Başbakanı Eisenkot'un göreve gelip Hamas yönetimini sona erdirme sözü vermesinden bu yana neredeyse her gün saldırı yapılıyor. Al Jazeera, ölenler arasında kendi Gazze muhabirinin yedi akrabasının bulunduğunu yazdı. Bilgiler BBC'nin aktardığı kurtarma ekibi açıklamasına dayanır."
+            },
+            {
+              "id": "n41",
+              "text": "Papa Leo yeni yıl mesajında \"güce tapınmaya\" karşı uyardı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/papa-leodan-yeni-yil-mesaji-guce-tapinmak-baris-getirmez-1758285"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address"
+                }
+              ],
+              "time": "16:25",
+              "summary": "NTV'ye göre Papa, güce tapınmanın barış getirmeyeceğini söyledi. Konuşma, yeni yıl mesajı olarak yapıldı ve Al Jazeera tarafından da aktarıldı."
+            },
+            {
+              "id": "n42",
+              "text": "İngiltere'de 2009 ve sonrasında doğanlara tütün satışını yasaklayan yasa yürürlüğe girdi",
               "unverified": false,
               "sources": [
                 {
                   "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/abdde-organ-nakli-skandali-anlasmalar-mercek-altinda-43434394"
+                  "url": "https://www.hurriyet.com.tr/dunya/avrupada-bir-ilk-omur-boyu-yasak-basladi-43434569"
                 },
                 {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abdde-bir-hastanenin-yabanci-hastalara-organ-nakli-icin-yuksek-ucretli-anlasma-yaptigi-ortaya-cikti/4177838"
+                  "title": "NTV",
+                  "url": "https://www.ntv.com.tr/dunya/ingilterede-dumansiz-nesil-yasasi-yururlukte-omur-boyu-sigara-alamayacaklar-1758220"
+                },
+                {
+                  "title": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
                 }
               ],
-              "time": "12:07",
-              "summary": "New York'taki hastanenin yüksek ücretler karşılığında yabancı hastalar için yurt dışında anlaşma yaptığı belirlendi. Hürriyet'e göre ABD Kongresi konuya ilişkin iddiaların üzerine harekete geçti."
+              "time": "16:05",
+              "summary": "Yasa, 1 Ocak 2009 ve sonrasında doğan herkese sigara ve tütün ürünü satışını ömür boyu yasaklıyor. Al Jazeera'ya göre düzenleme \"dumansız nesil\" oluşturmayı amaçlıyor."
             },
             {
-              "id": "n39",
-              "text": "Küba, ABD ile \"ciddi ve sorumlu\" diyaloga açık olduğunu açıkladı",
+              "id": "n43",
+              "text": "Endonezya'da Sulawesi'deki ani selde ölenler var, 13 kişi kayıp",
               "unverified": false,
               "sources": [
                 {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/endonezyada-meydana-gelen-sellerde-4-kisi-oldu-13-kisi-kayboldu/4177823"
+                },
+                {
                   "title": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want"
+                  "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi"
                 }
               ],
-              "time": "13:37",
-              "summary": "Al Jazeera'ya göre Küba Dışişleri Bakan Yardımcısı Carlos Fernandez de Cossio, ABD ile diyalog olasılığı bulunduğunu söyledi. Açıklama, Trump'ın Havana'da bir askerî tesis ve tersaneyi yok eden \"hassas saldırısından\" günler sonra geldi; Küba ABD'ye askerî tehdit oluşturmadığını savunuyor."
+              "time": "14:50",
+              "summary": "Al Jazeera ve AA'ya göre selde en az 4 kişi hayatını kaybetti. Olay Sulawesi adasında yaşandı. Bilgiler AA ve Al Jazeera'nın aktardığı yetkili açıklamasına dayanır."
+            },
+            {
+              "id": "n44",
+              "text": "Fransa'da Eric Fırtınası nedeniyle 52 bin hane elektriksiz kaldı",
+              "unverified": false,
+              "sources": [
+                {
+                  "title": "AA",
+                  "url": "https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-52-bin-hane-elektriksiz-kaldi/4178084"
+                }
+              ],
+              "time": "16:40",
+              "summary": "Fırtına Fransa'da etkili oluyor; yetkililere göre 52 bin haneye elektrik verilemiyor. Bilgiler AA'nın aktardığı yetkili açıklamasına dayanır."
             }
           ]
         },
@@ -713,8 +837,8 @@
           "title": "Politika",
           "items": [
             {
-              "id": "n40",
-              "text": "İran, Türkiye dahil beş ülkenin dışişleri bakanını Tahran'da ağırlayacak",
+              "id": "n45",
+              "text": "İran, Türkiye'nin de aralarında olduğu 5 ülkenin dışişleri bakanlarını Tahran'a davet etti",
               "unverified": false,
               "sources": [
                 {
@@ -727,46 +851,7 @@
                 }
               ],
               "time": "13:17",
-              "summary": "İran Dışişleri Bakanlığı'na göre Türkiye, Pakistan, Mısır, Suudi Arabistan ve Katar dışişleri bakanları önümüzdeki günlerde bölgesel güvenlik konusunu ele almak için bir araya gelecek. Al Jazeera, girişimin Washington ile Tahran arasındaki gerilimin ve yeni bir ABD saldırısı endişelerinin arttığı dönemde geldiğini yazdı."
-            },
-            {
-              "id": "n41",
-              "text": "Trump: İran'a yönelik yakın zamanda planlanan bir saldırı yok",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/trump-tan-iran-mesaji-tahran-dan-sert-yanit-3939380"
-                }
-              ],
-              "time": "12:21",
-              "summary": "Florida'daki Mar-a-Lago'da gazetecilere konuşan Trump, \"uslu durmuyorlar\" dedi. Habertürk'e göre Tahran ise bölge ülkeleriyle diplomatik görüşmeler yapmayı planladığını duyurdu."
-            },
-            {
-              "id": "n42",
-              "text": "Macron veda konuşmasında halkı ikna edemediği konuları açıkladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Hürriyet",
-                  "url": "https://www.hurriyet.com.tr/dunya/macrondan-veda-konusmasinda-itiraf-hatalarini-kabul-etti-43434386"
-                }
-              ],
-              "time": "12:56",
-              "summary": "Fransa Cumhurbaşkanı Macron, 10 yıllık iktidarı boyunca halkı ikna edemediği konulardan söz etti. Hürriyet'e göre yaklaşan seçimler öncesinde birlik ve sandığa katılım çağrısı yaptı."
-            },
-            {
-              "id": "n43",
-              "text": "Rusya: Ukrayna, yılbaşı ateşkesini 4 bin 7 kez ihlal etti",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/dunya/rusya-dan-kiev-e-suclama-ukrayna-yilbasi-ateskesini-4-bin-7-kez-ihlal-etti-3939405"
-                }
-              ],
-              "time": "13:40",
-              "summary": "Rusya Savunma Bakanlığı, Ukrayna ordusunun yılbaşı dolayısıyla ilan edilen geçici ateşkesi ihlal ettiğini öne sürdü. Bilgi Rus tarafının açıklamasına dayanıyor."
+              "summary": "İran Dışişleri Bakanlığı, Türkiye, Pakistan, Mısır, Suudi Arabistan ve Katar dışişleri bakanlarını bölgesel güvenlik görüşmelerine davet etti. Al Jazeera'ya göre hamle, Washington ile Tahran arasındaki gerginliğin ve ABD'nin yeni askerî eylem ihtimaline dair endişelerin arttığı bir dönemde geldi."
             }
           ]
         },
@@ -775,13 +860,13 @@
           "title": "Spor",
           "items": [
             {
-              "id": "n44",
+              "id": "n46",
               "text": "NBA'de Spurs, Hornets'ı 115-93 yenerek üst üste 7. galibiyetini aldı",
               "unverified": false,
               "sources": [
                 {
-                  "title": "Habertürk",
-                  "url": "https://www.haberturk.com/spor/san-antonio-spurs-deplasmanda-charlotte-hornets-i-maglup-etti-victor-wembanyama-yildizlasti-3939346"
+                  "title": "Hürriyet",
+                  "url": "https://www.hurriyet.com.tr/sporarena/spurstan-ust-uste-7-galibiyet-43434402"
                 },
                 {
                   "title": "Al Jazeera",
@@ -790,31 +875,31 @@
                 {
                   "title": "AA",
                   "url": "https://www.aa.com.tr/tr/spor/nbade-spurstan-ust-uste-7-galibiyet-/4177692"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/spor/nbade-spurstan-ust-uste-7-galibiyet-/4177692"
                 }
               ],
-              "time": "10:08",
-              "summary": "San Antonio deplasmanda Charlotte Hornets'ı mağlup etti. Habertürk, Victor Wembanyama'nın maça damgasını vurduğunu, Al Jazeera ise Fransız yıldızın Spurs tarihine geçtiğini yazdı."
+              "time": "13:06",
+              "summary": "San Antonio Spurs deplasmanda Charlotte Hornets'ı yendi. Al Jazeera, Victor Wembanyama'nın maçta Spurs tarihine geçen bir performans sergilediğini yazdı."
             },
             {
-              "id": "n45",
-              "text": "BBC: Bengals, Ravens'ı uzatmada yenerek play-off biletini aldı",
+              "id": "n47",
+              "text": "NFL'de Bengals, uzatmada Ravens'ı yenerek play-off bileti aldı",
               "unverified": false,
               "sources": [
                 {
                   "title": "BBC",
                   "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o"
+                },
+                {
+                  "title": "The Guardian",
+                  "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble"
                 }
               ],
               "time": "12:36",
-              "summary": "Cincinnati Bengals, Joe Burrow'un öne çıktığı maçta Baltimore Ravens'ı uzatmada yendi. Guardian'a göre Bengals AFC North'u da garantiledi."
+              "summary": "BBC'ye göre Cincinnati Bengals, Joe Burrow'un öne çıktığı maçta Baltimore Ravens'ı uzatmada yendi. The Guardian, Bengals'ın AFC North'u garantilediğini yazdı."
             },
             {
-              "id": "n46",
-              "text": "BBC: Anthony Davis Warriors'a, Draymond Green Wizards'a gitti",
+              "id": "n48",
+              "text": "NBA'de Anthony Davis Warriors'a, Draymond Green Wizards'a geçti",
               "unverified": false,
               "sources": [
                 {
@@ -823,20 +908,24 @@
                 }
               ],
               "time": "12:32",
-              "summary": "On kez NBA All-Star seçilen Anthony Davis, dört kez şampiyon olan Draymond Green'in de içinde bulunduğu takasla Washington Wizards'tan Golden State Warriors'a geçti."
+              "summary": "BBC'ye göre 10 kez All-Star olan Davis, Washington Wizards'tan Golden State Warriors'a takasın parçası olarak transfer oldu; dört kez NBA şampiyonu Green de takasta yer alıyor."
             },
             {
-              "id": "n47",
-              "text": "The Guardian: Cheltenham'daki yılbaşı yarışı yağmur ve kar nedeniyle iptal edildi",
+              "id": "n49",
+              "text": "Cheltenham'daki yeni yıl yarış günü su baskını nedeniyle iptal edildi",
               "unverified": false,
               "sources": [
+                {
+                  "title": "BBC",
+                  "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o"
+                },
                 {
                   "title": "The Guardian",
                   "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment"
                 }
               ],
-              "time": "12:50",
-              "summary": "Tüm biletleri satılan 1 Ocak yarış programı yağmur ve kar yüzünden durduruldu; Guardian'a göre organizatörler iptalin maliyetini hesaplıyor."
+              "time": "14:01",
+              "summary": "BBC'ye göre 46 bin bileti satılmış organizasyon zemindeki su birikmesi nedeniyle iptal edildi. The Guardian, Cheltenham'ın maliyeti hesaplamaya çalıştığını yazdı."
             }
           ]
         },
@@ -845,25 +934,8 @@
           "title": "Ekonomi",
           "items": [
             {
-              "id": "n48",
-              "text": "ABD borsaları 2026'yı son dört yılın en zayıf artışlarıyla tamamladı",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "Sözcü",
-                  "url": "https://www.sozcu.com.tr/abd-borsalari-2026-yi-en-zayif-seyirle-tamamladi-p395408"
-                },
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abd-borsalari-dalgali-gecen-2026yi-son-dort-yilin-en-zayif-artislariyla-tamamladi/4177752"
-                }
-              ],
-              "time": "11:13",
-              "summary": "AA'ya göre ABD'de pay piyasaları yükselen enerji maliyetleri ve enflasyon baskılarının yanı sıra tarihî halka arzların damga vurduğu yılı yükselişle kapattı ancak endeksler son dört yılın en zayıf performansını gösterdi."
-            },
-            {
-              "id": "n49",
-              "text": "Çin'de emlak devi Evergrande'nin ana şirketi Hengda'nın iflası açıklandı",
+              "id": "n50",
+              "text": "Çin yargısı, Evergrande'nin ana şirketi Hengda'nın iflasını açıkladı",
               "unverified": false,
               "sources": [
                 {
@@ -872,20 +944,7 @@
                 }
               ],
               "time": "13:37",
-              "summary": "NTV'ye göre Çin yargısı iflası duyurdu; 1,2 trilyon yuanlık borca karşılık şirketin kasasında 380 milyon yuan kaldı."
-            },
-            {
-              "id": "n50",
-              "text": "AB'nin Rus LNG'si yasağı küresel gaz ticaretinde rotaları değiştiriyor",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/dunya/abnin-rus-lngsi-yasagi-kuresel-gaz-ticaretinde-rotalari-degistiriyor/4177732"
-                }
-              ],
-              "time": "11:08",
-              "summary": "Uzun vadeli sözleşmeler kapsamındaki Rus LNG ithalatına getirilen yasak 1 Ocak'ta yürürlüğe girdi. AA'ya göre Avrupa'nın alternatif tedarikçilere, Rusya'nın ise lojistik kısıtlara rağmen Asya pazarlarına yönelmesi bekleniyor."
+              "summary": "NTV'ye göre şirketin 1,2 trilyon yuanlık borcuna karşılık kasada 380 milyon yuan kaldı; alacaklıların paralarının yüzde 1'ine bile ulaşamayacağı belirtiliyor."
             }
           ]
         },
@@ -895,7 +954,7 @@
           "items": [
             {
               "id": "n51",
-              "text": "Yunanistan 15 yaş altına sosyal medya yasağını başlattı",
+              "text": "Yunanistan, 15 yaş altına sosyal medya yasağını başlattı",
               "unverified": false,
               "sources": [
                 {
@@ -903,21 +962,8 @@
                   "url": "https://www.haberturk.com/ekonomi/ilk-ab-ulkesi-oldu-yunanistan-da-15-yas-altina-sosyal-medya-yasagi-resmen-basladi-3939387"
                 }
               ],
-              "time": "12:46",
-              "summary": "Düzenleme 1 Ocak 2027'de yürürlüğe girdi ve Yunanistan AB'de ülke genelinde 15 yaş sınırı uygulayan ilk ülke oldu. Instagram, Facebook, TikTok ile kısa video hizmetleri yasak kapsamında; yaş sınırının uygulanmasından platformlar sorumlu olacak."
-            },
-            {
-              "id": "n52",
-              "text": "ABD, Starcloud'a yörüngede 88 bin veri merkezi işletme izni verdi",
-              "unverified": false,
-              "sources": [
-                {
-                  "title": "AA",
-                  "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdden-starcloud-sirketine-yorungede-88-bin-veri-merkezi-isletme-izni/4177611"
-                }
-              ],
-              "time": "04:05",
-              "summary": "ABD Federal İletişim Komisyonu (FCC), şirkete alçak Dünya yörüngesinde 88 bine kadar veri merkezinden oluşan bir uydu ağını işletme izni verdi."
+              "time": "13:56",
+              "summary": "Düzenleme 1 Ocak 2027'de yürürlüğe girdi; Yunanistan böylece AB'de ülke genelinde 15 yaş sınırını uygulayan ilk ülke oldu. Başbakan Miçotakis, AB'nin de yakında yaş doğrulamasına ilişkin ortak kurallar getirmesini beklediğini söylemişti."
             }
           ]
         },
@@ -926,7 +972,7 @@
           "title": "Tarihte bugün",
           "items": [
             {
-              "id": "n56",
+              "id": "n52",
               "text": "1801: Giuseppe Piazzi, cüce gezegen Ceres'i keşfetti.",
               "sources": [
                 {
@@ -941,7 +987,7 @@
               "unverified": false
             },
             {
-              "id": "n57",
+              "id": "n53",
               "text": "1999: Avro, on bir Avrupa ülkesinde tek para birimi olarak yürürlüğe girdi.",
               "sources": [
                 {

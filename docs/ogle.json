@@ -4,8 +4,8 @@
   "id": "2027-01-02-ogle",
   "date": "2027-01-02",
   "slot": "ogle",
-  "generatedAt": "2027-01-02T11:15:00+03:00",
-  "publishedAt": "2027-01-02T11:15:00+03:00"
+  "generatedAt": "2027-01-02T14:25:00+03:00",
+  "publishedAt": "2027-01-02T14:25:00+03:00"
  },
  "regions": [
   {
@@ -18,13 +18,38 @@
      "items": [
       {
        "id": "n1",
-       "text": "Dışişleri: Türkiye'nin Havana Büyükelçiliği olağan şekilde faaliyetini sürdürüyor",
-       "time": "10:44",
-       "summary": "Dışişleri Bakanlığı kaynakları, büyükelçiliğin bölgedeki gelişmeler nedeniyle tahliye edildiğine ilişkin bazı sosyal medya hesaplarındaki paylaşımların gerçeği yansıtmadığını bildirdi. Kaynaklar, Havana'daki temsilciliğin faaliyetlerini olağan biçimde yürüttüğünü aktardı.",
+       "text": "MSB kaynakları: ABD ve İsrail'in saldırılarında Türk hava sahası kullanılmadı",
+       "time": "12:25",
+       "summary": "MSB kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin bazı yayınlarda dolaşan ve uçakların Türk hava sahasını kullandığını gösterdiği öne sürülen görsellerin gerçeği yansıtmadığını açıkladı. Açıklamada gelişmelerin yakından takip edildiği belirtildi. Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi de konuya ilişkin ayrı bir açıklama yaptı.",
+       "sources": [
+        {
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/gundem/msb-kaynaklarindan-abd-ucaklari-turkiye-hava-sahasini-kullandi-iddialarina-net-aciklama-gorseller-gercegi-yansitmiyor-43435124"
+        },
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/gundem/msb-kaynaklari-turk-hava-sahasinin-kullanildigina-dair-gorseller-gercek-disi-3939598"
+        },
+        {
+         "title": "Cumhuriyet",
+         "url": "https://www.cumhuriyet.com.tr/turkiye/saray-dan-ve-msb-kaynaklarindan-iddialara-yanit-geldi-abd-ve-israil-in-saldirilarinda-turk-hava-sahasi-kullanildi-mi-2570039"
+        },
+        {
+         "title": "AA",
+         "url": "https://www.aa.com.tr/tr/gundem/abd-ve-israilin-irana-yonelik-saldirilarinda-turk-hava-sahasi-kullanilmadi/4179661"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n2",
+       "text": "Kilis Valiliği: Duyulan patlama sesi havai fişekten kaynaklandı",
+       "time": "13:45",
+       "summary": "Valilik, dün akşam 21.25 sıralarında Ekrem Çetin Mahallesi'ndeki boş bir alandan yüksek patlama sesi duyulduğu yönünde ihbar alındığını bildirdi. İl Emniyet Müdürlüğü uzman birimlerinin incelemesine göre ses, ülkede satışı yapılan yüksek sesli bir havai fişekten çıktı. Olayda yaralanma ya da maddi hasar olmadı.",
        "sources": [
         {
          "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/havana-daki-buyukelcilik-iddiasina-disisleri-nden-aciklama-p395615"
+         "url": "https://www.sozcu.com.tr/kilis-te-patlama-panigi-valilikten-aciklama-geldi-p395657"
         }
        ],
        "unverified": false
@@ -36,61 +61,44 @@
      "title": "Gündem",
      "items": [
       {
-       "id": "n2",
-       "text": "Bursa'da komşusunu öldüren kadın için ağırlaştırılmış müebbet istendi",
-       "time": "10:05",
-       "summary": "Mudanya'da evinde boğazı kesilmiş halde bulunan 79 yaşındaki kadının komşusu olan 52 yaşındaki sanık hakkında ağırlaştırılmış müebbet ve 20 yıla kadar hapis istendi. Sanık, ifadesinde aşure bırakmak için kadının evine gittiğini söyledi. Hürriyet ve Cumhuriyet iddianame açıklamasına dayanır; kesinleşmiş bir yargı kararı yoktur.",
-       "sources": [
-        {
-         "title": "Hürriyet",
-         "url": "https://www.hurriyet.com.tr/gundem/asure-vermek-icin-gittigi-komsusunu-oldurmustu-tutuklu-saniktan-kan-donduran-ifade-gozum-dondu-ol-be-kadin-43434944"
-        },
-        {
-         "title": "Cumhuriyet",
-         "url": "https://www.cumhuriyet.com.tr/turkiye/asure-goturdugu-komsusunu-oldurdu-kadina-agirlastirilmis-muebbet-istemi-2570004"
-        },
-        {
-         "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/asureyle-girdigi-evden-cinayetle-cikti-istenen-ceza-belli-oldu-p395610"
-        }
-       ],
-       "unverified": false
-      },
-      {
        "id": "n3",
-       "text": "Kars'ta sıcaklık eksi 22 dereceye kadar düştü",
-       "time": "10:12",
-       "summary": "Doğu Anadolu'da etkili olan soğuk hava Kars'ta sabah erken saatlerde sıfırın altında 22 dereceyi gördü. Dondurucu soğukta kent merkezine çıkan vatandaşlar zor anlar yaşadı, ağaçlar kırağıyla kaplandı. Soğuk hava günlük yaşamı olumsuz etkilemeyi sürdürüyor.",
+       "text": "AFAD: Van'daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı",
+       "time": "13:12",
+       "summary": "AFAD, Muradiye ilçesindeki depremlerin ardından bölgedeki hanelere toplam 53 milyon 285 bin lira nakdi yardım yapıldığını bildirdi. Türkiye Afet Müdahale Planı kapsamındaki çalışmalara kamu kurumları, akredite sivil toplum kuruluşları ve AFAD gönüllüleri katılıyor; bölgede 2 bin 768 personel ve 734 araç görev yapıyor.",
        "sources": [
         {
-         "title": "Cumhuriyet",
-         "url": "https://www.cumhuriyet.com.tr/turkiye/kars-ta-hava-buz-kesti-termometreler-eksi-22-yi-gosterdi-yuzler-buz-tuttu-2570005"
+         "title": "AA",
+         "url": "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-4-bin-68-haneye-nakdi-yardim-yapildi/4179673"
         }
        ],
        "unverified": false
       },
       {
        "id": "n4",
-       "text": "Şanlıurfa'da devrilen minibüsteki 9 kişi yaralandı",
-       "time": "10:12",
-       "summary": "Kaza Siverek'in Kırsal Beyali Mahallesi yakınında oldu; minibüs sürücüsünün direksiyon hakimiyetini kaybetmesi sonucu devrildi. Yaralılar ambulanslarla Siverek ve Viranşehir'deki hastanelere kaldırıldı. Hayati tehlikesi bulunan bir yaralı, ilk müdahalenin ardından Şanlıurfa'ya sevk edildi.",
+       "text": "Hakkari'de jandarma operasyonunda 201 kilogram uyuşturucu ele geçirildi",
+       "time": "12:18",
+       "summary": "İçişleri Bakanlığına göre Jandarma Genel Komutanlığı ve Yüksekova Cumhuriyet Başsavcılığı koordinesinde yürütülen operasyonda 177 kilogram skunk ile 24 kilogram metamfetamin ele geçirildi. Dört şüpheli yakalandı. Bilgiler İçişleri Bakanlığı açıklamasına dayanır.",
        "sources": [
         {
-         "title": "Cumhuriyet",
-         "url": "https://www.cumhuriyet.com.tr/turkiye/sanliurfa-da-feci-kaza-minibus-devrildi-biri-agir-9-kisi-yaralandi-2570006"
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/gundem/icisleri-bakanligi-201-kilogram-farkli-turde-uyusturucu-madde-ele-gecirildi-43435106"
+        },
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/gundem/hakkari-de-201-kilo-uyusturucu-ele-gecirildi-4-gozalti-3939602"
         }
        ],
        "unverified": false
       },
       {
        "id": "n5",
-       "text": "Tahran'da halk ABD ve İsrail saldırılarını protesto etti",
-       "time": "10:46",
-       "summary": "Gece boyu süren ABD ve İsrail saldırılarının ardından İran'ın başkenti Tahran'da halk sokaklara çıktı. Gösteriler, ülkenin farklı kentlerini hedef alan saldırılara tepki olarak düzenlendi; Habertürk görüntüyü Anadolu Ajansı'ndan aktardı.",
+       "text": "Gaziantep Büyükşehir Belediyesi 2027'yi 'Gaziantep Yılı' ilan etti",
+       "time": "12:56",
+       "summary": "Belediyenin açıklamasına göre kentin plaka kodu 27'den hareketle hazırlanan projede yıl boyunca tanıtım, etkinlik ve yatırımlar yapılacak. Her ayın 27'sinde belediyeye bağlı müzeler, Doğal Yaşam Parkı ve Işık Parkı ücretsiz olacak; Mutfak Sanatları Merkezi'nde aynı günlerde yüzde 27 indirim uygulanacak.",
        "sources": [
         {
          "title": "Habertürk",
-         "url": "https://www.haberturk.com/dunya/tahran-sokakta-abd-ve-israil-in-iran-a-yonelik-saldirilari-protesto-edildi-3939564"
+         "url": "https://www.haberturk.com/gundem/gaziantep-te-2027-gaziantep-yili-ilan-edildi-3939604"
         }
        ],
        "unverified": false
@@ -103,25 +111,39 @@
      "items": [
       {
        "id": "n6",
-       "text": "AK Parti Sözcüsü Çelik: Gazze'de masum sivillere yapılan saldırıları lanetliyoruz",
-       "time": "09:42",
-       "summary": "Ömer Çelik, sosyal medya hesabından yaptığı açıklamada Gazze'de kadınlara, çocuklara ve sivillere yönelik saldırıları kınadı. Çelik, Gazze Barış Planı'nın hayata geçirilebilmesi için saldırıların bir an önce durdurulması gerektiğini söyledi. Çağrı, İsrail'in yeni yılın ilk gününde Gazze'ye düzenlediği saldırıların ardından geldi.",
+       "text": "AK Parti'li Zorlu'dan Miçotakis'in 'Konstantinopolis' ifadesine tepki",
+       "time": "13:48",
+       "summary": "AK Parti Genel Başkan Yardımcısı Kürşad Zorlu, Yunanistan Başbakanı Miçotakis'in İstanbul'daki açıklamalarında kullandığı 'Konstantinopolis' ifadesini ve 'kadim yurt' söylemini kabul edilemez bularak tepki gösterdi. Zorlu, İstanbul'un 574 yıldır Türk şehri olduğunu söyledi ve Fener Rum Patrikhanesi'nin Lozan Antlaşması çerçevesindeki konumuna değindi.",
        "sources": [
         {
-         "title": "Hürriyet",
-         "url": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-gazzede-masum-sivillere-yapilan-saldirilari-lanetliyoruz-43434926"
-        },
-        {
-         "title": "NTV",
-         "url": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-gazzede-masum-sivillere-yapilan-saldirilari-lanetliyoruz-43434926"
-        },
-        {
-         "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/omer-celik-ten-gazze-aciklamasi-saldirilar-durdurulmali-p395601"
-        },
-        {
          "title": "AA",
-         "url": "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-israilin-gazzeye-yonelik-saldirilarina-tepki/4179249"
+         "url": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-yunanistan-basbakani-micotakise-tepki/4179744"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n7",
+       "text": "Kılıçdaroğlu, ABD ve İsrail'in İran'a saldırılarını kınadı",
+       "time": "11:58",
+       "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, X hesabından yaptığı paylaşımda saldırıları en sert biçimde kınadığını bildirdi. Washington ve Tel Aviv'in kendilerini uluslararası hukukun üzerinde gördüğünü savunan Kılıçdaroğlu, 'Bu pervasızlık kabul edilemez' dedi ve saldırıyı Küba'ya yönelik saldırının üzerinden bir hafta geçmeden yapılan yeni bir adım olarak niteledi.",
+       "sources": [
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/gundem/kemal-kilicdaroglu-ndan-abd-ve-israil-e-tepki-bu-pervasizlik-kabul-edilemez-3939589"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n8",
+       "text": "Fatih Erbakan: İncirlik ve Kürecik üsleri kapatılmalı",
+       "time": "12:51",
+       "summary": "Yeniden Refah Partisi Genel Başkanı Fatih Erbakan, ABD ve İsrail'in İran'a yönelik saldırılarını kınadı. Türkiye'nin güvenlik politikalarını ve S-400 sistemlerine ilişkin belirsizliği eleştiren Erbakan, İncirlik ve Kürecik üslerinin kapatılmasını istedi ve Büyük Orta Doğu Projesi'ne değindi.",
+       "sources": [
+        {
+         "title": "Cumhuriyet",
+         "url": "https://www.cumhuriyet.com.tr/turkiye/fatih-erbakan-dan-abd-ve-israil-in-iran-a-saldirilarina-tepki-incirlik-ve-kurecik-usleri-kapatilmali-2570045"
         }
        ],
        "unverified": false
@@ -133,79 +155,61 @@
      "title": "Ekonomi",
      "items": [
       {
-       "id": "n7",
-       "text": "Motorine salı günü 1,66 liralık zam bekleniyor",
-       "time": "10:36",
-       "summary": "Sektör kaynaklarından edinilen bilgiye göre motorinin litre fiyatına salı günü 1 lira 66 kuruş zam gelmesi bekleniyor. Motorin grubunda yeni yılın ilk gününde 1 lira 60 kuruşluk indirim yapılmıştı. Sözcü, yeni artışın tarihini sektör kaynaklarına dayandırdı.",
-       "sources": [
-        {
-         "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/motorine-yeni-zam-icin-tarih-verildi-p395611"
-        }
-       ],
-       "unverified": false
-      },
-      {
-       "id": "n8",
-       "text": "Brent petrol 2026'yı 90,33 dolardan kapattı, 100 dolar eşiği konuşuluyor",
-       "time": "10:50",
-       "summary": "Cumhuriyet'e göre Brent petrol, 2026'nın son işlem gününü yüzde 7,1 artışla varil başına 90,33 dolardan kapattı. ABD ve İsrail'in İran'a saldırılarının ardından piyasalar Hürmüz Boğazı'ndaki sevkiyat riskine ve İran'ın olası yanıtına odaklandı. Piyasalar pazartesi günü yeniden açılacak.",
-       "sources": [
-        {
-         "title": "Cumhuriyet",
-         "url": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-100-dolar-olur-mu-hurmuz-bogazi-riski-ve-2027-petrol-beklentileri-2570013"
-        }
-       ],
-       "unverified": false
-      },
-      {
        "id": "n9",
-       "text": "Bakan Şimşek: 2027'de emekli, kiracı ve esnafa destek öncelikli",
-       "time": "08:44",
-       "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2026 değerlendirmesini ve 2027 hedeflerini sosyal medya hesabından paylaştı. Emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak ve genç istihdamını artırmak öncelikler arasında. Şimşek, uzun dönemli bakım sigortası altyapısının kurulduğunu ve yatırım, üretim, ihracat desteklerinin süreceğini bildirdi.",
+       "text": "İTO: Aralıkta İstanbul'da en çok artan ürün salatalık, en çok düşen uçak bileti oldu",
+       "time": "12:47",
+       "summary": "İstanbul Ticaret Odasına göre aralıkta indeksteki 336 ana üründen 184'ünün fiyatı arttı, 68'inin fiyatı düştü. Salatalık yüzde 56,92 ile ilk sırada, karnabahar yüzde 54,04 ve patlıcan yüzde 50,65 ile onu izledi. En çok düşen ürün yüzde 33,82 ile uçak bileti oldu; şehirler arası otobüs bileti yüzde 8,69 ile ikinci sırada yer aldı.",
        "sources": [
         {
-         "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/bakan-simsek-2027-yol-haritasini-duyurdu-emekli-kiraci-ve-esnafa-uclu-destek-paketi-p395588"
+         "title": "AA",
+         "url": "https://www.aa.com.tr/tr/ekonomi/aralik-ayinda-fiyati-en-cok-artan-urun-salatalik-en-cok-dusen-ise-ucak-bileti-oldu/4179625"
+        },
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/ekonomi/aralik-ayinda-fiyati-en-cok-artan-urun-salatalik-en-cok-dusen-ise-ucak-bileti-oldu-3939607"
         }
        ],
        "unverified": false
       },
       {
        "id": "n10",
-       "text": "Ticaret Bakanlığı 2027 ithalat ürün güvenliği denetim tebliğlerini yayımladı",
-       "time": "10:05",
-       "summary": "Tebliğler Resmî Gazete'de yayımlandı; anne-bebek ürünleri, tekstil, elektronik eşya ve kimyasallar dahil pek çok ürün grubunda gümrük kontrolleri sıkılaştı. Kurallara uymayanlara kesilecek idari para cezaları da güncellendi. Bakanlığa göre tebliğler kamu ve özel sektör görüşleri alınarak her yıl yeniden yayımlanıyor.",
+       "text": "İstanbul'daki gıda toptancıları ramazan boyunca fiyatları sabitledi",
+       "time": "11:23",
+       "summary": "İstanbul Gıda Toptancıları Çarşısı Yönetim Kurulu Başkanı Mustafa Karlı'ya göre yağ, mercimek, pirinç ve kuru fasulye gibi temel gıdalarda ramazanın sonuna kadar zam yapılmayacak. Esnaf geçen yıl da sabit fiyat uygulamasını yapmıştı; toptancılar uygulamanın diğer sektörlerde de yaygınlaşması için çağrıda bulundu.",
        "sources": [
         {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/ekonomi/istanbul-daki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi-3939576"
+        },
+        {
          "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/bu-urunler-gumrukten-artik-kolay-kolay-gecemeyecek-p395607"
+         "url": "https://www.haberturk.com/ekonomi/istanbul-daki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi-3939576"
         }
        ],
        "unverified": false
       },
       {
        "id": "n11",
-       "text": "Türk Tay Group'un Sırbistan'daki Eurotay fabrikası kapanıyor",
-       "time": "08:49",
-       "summary": "Kraljevo yakınlarındaki Adrani'de 2018'de açılan ve ağırlıklı olarak kot üreten tesiste 400'den fazla çalışan işini kaybetti. Şirket yönetimi, kapatma gerekçesi olarak Avrupa'daki talep düşüşünü ve artan üretim maliyetlerini gösterdi. Sırbistan devlet televizyonuna göre fabrikada 2025'te de yaklaşık 1.100 kişi işten çıkarılmıştı.",
+       "text": "İstanbul'da aylık öğrenci abonmanı 200 liraya düştü",
+       "time": "12:09",
+       "summary": "İBB Meclisinin geçen ay oy birliğiyle aldığı karar doğrultusunda aylık öğrenci abonmanı 1 Ocak 2027'den itibaren 653 liradan 200 liraya indi. 200 geçiş hakkı korunurken her binişin maliyeti 1 liraya geriledi; öğrenciler yaklaşık yüzde 69,4 oranında, aylık 453 lira tasarruf edecek.",
        "sources": [
         {
          "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/turk-tekstil-devi-avrupa-daki-fabrikasini-kapatti-yuzlerce-kisi-issiz-kaldi-p395590"
+         "url": "https://www.sozcu.com.tr/toplu-tasimada-200-tl-donemi-basladi-p395637"
         }
        ],
        "unverified": false
       },
       {
        "id": "n12",
-       "text": "ATM'den IBAN'a para gönderenler için yeni ücret tarifesi başladı",
-       "time": "08:12",
-       "summary": "Tarife 1 Ocak 2027 itibarıyla yürürlüğe girdi. EFT, FAST ve havale işlemlerinde bankaların uygulayabileceği azami ücretler güncellendi; ATM üzerinden yapılan para transferlerinde kesilebilecek tutarlar da yeniden belirlendi.",
+       "text": "Tarım Bakanlığı, organize tarım bölgelerine 2027'de 10 milyar lira ayıracak",
+       "time": "11:28",
+       "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 2027'de organize tarım bölgeleri için 10 milyar liralık ödenek ayırdıklarını açıkladı; tutar 2026'daki 5 milyar 275 milyon liranın neredeyse iki katı. Bakanlık 11 bölgenin daha altyapısını tamamlamayı ve 28 bölgede üretime geçmeyi hedefliyor.",
        "sources": [
         {
-         "title": "Sözcü",
-         "url": "https://www.sozcu.com.tr/iban-la-para-gonderenleri-ilgilendiriyor-atm-lerde-yeni-ucret-tarifesi-basladi-p395580"
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/ekonomi/tarim-ve-orman-bakanligi-otb-de-hedef-buyuttu-3939580"
         }
        ],
        "unverified": false
@@ -218,66 +222,109 @@
      "items": [
       {
        "id": "n13",
-       "text": "NBA'de Rockets, Alperen Şengün'ün 21 sayısına rağmen Mavericks'e yenildi",
-       "time": "10:33",
-       "summary": "Houston Rockets, konuk ettiği Dallas Mavericks'e 114-104 yenildi. Alperen Şengün 21 sayı, 7 ribaunt, 3 asist ve 1 blokla takımının en skorer oyuncusu oldu. Rockets üst üste 4. mağlubiyetini alıp Batı Konferansı'nda 4. sıraya geriledi; Mavericks 6. galibiyetiyle 3. sıraya çıktı.",
+       "text": "Süper Kupa yarı finallerini Ozan Ergün ve Oğuzhan Çakır yönetecek",
+       "time": "12:05",
+       "summary": "Merkez Hakem Kurulunun açıklamasına göre Galatasaray-Konyaspor maçı 4 Ocak Pazartesi saat 20.30'da Yeni Adana Stadyumu'nda Ozan Ergün'ün yönetiminde oynanacak. Trabzonspor-Fenerbahçe maçı ise 5 Ocak Salı saat 20.30'da Gürsel Aksel Spor ve Sağlıklı Yaşam Merkezi'nde Oğuzhan Çakır'ın yönetiminde oynanacak.",
        "sources": [
         {
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/sporarena/super-kupa-yari-final-maclarinin-hakemleri-aciklandi-43435095"
+        },
+        {
          "title": "Habertürk",
-         "url": "https://www.haberturk.com/spor/nba-de-rockets-alperen-sengun-un-21-sayi-attigi-macta-mavericks-e-yenildi-3939570"
+         "url": "https://www.haberturk.com/spor/son-dakika-super-kupa-yari-final-maclarinin-hakemleri-belli-oldu-3939590"
         },
         {
          "title": "AA",
-         "url": "https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-21-sayi-attigi-macta-maverickse-yenildi-/4179291"
+         "url": "https://www.aa.com.tr/tr/spor/turkcell-super-kupada-yari-final-maclarini-yonetecek-hakemler-aciklandi/4179552"
         }
        ],
        "unverified": false
       },
       {
        "id": "n14",
-       "text": "Fenerbahçe, Antalya kampında Süper Kupa yarı finali için Trabzonspor maçına hazırlanıyor",
-       "time": "00:18",
-       "summary": "Devre arasında çalışmalarını Antalya'da sürdüren Fenerbahçe, Turkcell Süper Kupa yarı finalinde Trabzonspor ile karşılaşacak. Teknik direktör Emre Belözoğlu yönetiminde takımın kampını yaptığı otelin sahasında akşam idmanı yapıldı; antrenman koşu, ısınma ve koordinasyon hareketleriyle başladı, pas çalışmasıyla sürdü.",
+       "text": "Keçiörengücü Başkanı: Barış Alper için Galatasaray'a bir rakam söyledik",
+       "time": "12:47",
+       "summary": "Keçiörengücü Başkanı Sedat Tahiroğlu, Galatasaray Başkanı Dursun Özbek ile milli futbolcu Barış Alper Yılmaz transferi konusunda görüştüklerini söyledi. Özbek hangi rakama razı olacaklarını sordu; Tahiroğlu bir rakam telaffuz ettiklerini, Galatasaray yönetimiyle görüşüp dönüş yapılacağını aktardı.",
        "sources": [
         {
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/sporarena/keciorengucu-baskani-sedat-tahiroglundan-baris-alper-yilmaz-aciklamasi-dursun-ozbeke-bir-rakam-soyledik-43435125"
+        },
+        {
          "title": "Habertürk",
-         "url": "https://www.haberturk.com/spor/fenerbahce-trabzonspor-maci-hazirliklarini-surdurdu-3939521"
+         "url": "https://www.haberturk.com/spor/ankara-keciorengucu-baskani-tahiroglu-ndan-baris-alper-yilmaz-aciklamasi-galatasaray-a-bir-rakam-soyledik-3939578"
+        },
+        {
+         "title": "AA",
+         "url": "https://www.aa.com.tr/tr/spor/galatasaray-baris-alper-yilmaz-ile-ilgili-keciorengucu-yonetimiyle-gorustu/4179383"
         }
        ],
        "unverified": false
       },
       {
        "id": "n15",
-       "text": "Söylenti: Hürriyet'e göre Galatasaray, Leroy Sane için kiralama formülünü gündeme aldı",
-       "time": "10:33",
+       "text": "NBA'de Rockets, Alperen Şengün'ün 21 sayısına rağmen Mavericks'e yenildi",
+       "time": "10:29",
+       "summary": "Houston Rockets, konuk ettiği Dallas Mavericks'e 114-104 yenildi; Alperen 21 sayıya 7 ribaunt, 3 asist ve 1 blok ekledi. Rockets üst üste 4. mağlubiyetini alarak Batı Konferansı'nda 4. sıraya geriledi. Mavericks'te Santi Aldama 23 sayı attı.",
        "sources": [
         {
-         "title": "Hürriyet",
-         "url": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-leroy-sane-icin-b-plani-kiralama-formulu-gundemde-43434967"
+         "title": "AA",
+         "url": "https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-21-sayi-attigi-macta-maverickse-yenildi-/4179291"
+        },
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/spor/nba-de-rockets-alperen-sengun-un-21-sayi-attigi-macta-mavericks-e-yenildi-3939570"
         }
        ],
        "unverified": false
       },
       {
        "id": "n16",
-       "text": "Söylenti: Habertürk'e göre Fenerbahçe, Frankfurt'lu Can Uzun için bonservis indirimi bekliyor",
-       "time": "10:15",
+       "text": "Selçuk İnan: Berkan Kutlu için resmî bir teklif gelmedi",
+       "time": "13:47",
+       "summary": "Kocaelispor Teknik Direktörü Selçuk İnan, Fenerbahçe ile adı anılan Berkan Kutlu için kendilerine ulaşan resmî bir teklif olmadığını söyledi. Süper Lig'de 16 haftada 30 puan toplayıp devreyi 5. sırada kapatan Kocaelispor, Ziraat Türkiye Kupası son 16 turunda 13 Ocak'ta deplasmanda Fenerbahçe ile oynayacak.",
        "sources": [
         {
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/sporarena/selcuk-inandan-berkan-kutlu-aciklamasi-resmi-bir-teklif-olmadi-43435181"
+        },
+        {
          "title": "Habertürk",
-         "url": "https://www.haberturk.com/spor/foto/fenerbahce-can-uzun-devrede-transferde-indirim-bekliyor-3939557"
+         "url": "https://www.haberturk.com/spor/kocaelispor-da-berkan-kutlu-fenerbahce-ye-gidecek-mi-selcuk-inan-acikladi-3939600"
         }
        ],
        "unverified": false
       },
       {
        "id": "n17",
-       "text": "Söylenti: Hürriyet'e göre Fenerbahçe, Monaco'nun golcüsü Balogun ile büyük oranda anlaştı",
-       "time": "09:40",
+       "text": "Norwich'e kiralanan Musaba, Championship'te 1 gol ve 1 asist yaptı",
+       "time": "12:29",
+       "summary": "Norwich City, Lincoln City'yi 3-0 yenerek ligdeki yenilmezlik serisini 14 maça çıkardı; Fenerbahçe'den kiralık Anthony Musaba 53. dakikada gol attı ve bir gole asist yaptı. Hollandalı kanat oyuncusu bu sezon ligde 23 maçta 8 gol ve 5 asist kaydetti; son 5 maçta 4 gol attı.",
+       "sources": [
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/spor/ingiltere-championship-te-musaba-firtinasi-son-5-macta-4-gol-atti-3939594"
+        },
+        {
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-norwiche-kiraladigi-musaba-son-5-macta-4-gol-atti-43435159"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n18",
+       "text": "Söylenti: Hürriyet'e göre Beşiktaş'ın oyuncusu Olaitan'a Avrupa'dan 6 kulüp talip",
+       "time": "11:40",
        "sources": [
         {
          "title": "Hürriyet",
-         "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-balogun-ile-anlasti-yonetimden-monaco-plani-43434906"
+         "url": "https://www.hurriyet.com.tr/sporarena/besiktasta-olaitana-avrupadan-6-talip-kararini-verdi-43435061"
+        },
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/spor/foto/junior-olaitan-a-avrupa-dan-6-talip-kararini-verdi-3939552"
         }
        ],
        "unverified": false
@@ -289,22 +336,40 @@
      "title": "Bilim ve teknoloji",
      "items": [
       {
-       "id": "n18",
-       "text": "AKINCI, ASELSAN'ın MORFOZ XR güdüm kitiyle 113 kilometrede hedefi tam isabetle vurdu",
-       "time": "10:45",
-       "summary": "Baykar'ın açıklamasına göre Sinop'ta yapılan atış testinde AKINCI'dan bırakılan MK-82 sınıfı bomba, MORFOZ XR güdüm kitiyle ilk kez 113 kilometre menzile ulaşarak yeni bir rekor kırdı. MORFOZ XR, ASELSAN'ın Modüler Güdüm Kiti Ürün Ailesi'nin yeni üyesi olarak ilk atışlı testini tamamladı.",
+       "id": "n19",
+       "text": "Türkiye'de fiber internet abone sayısı yaklaşık 11,2 milyona ulaştı",
+       "time": "11:14",
+       "summary": "Bilgi Teknolojileri ve İletişim Kurumu verilerinden derlenen bilgiye göre fiber abone sayısı 2021'in üçüncü çeyreğinde 4,6 milyonken 2026'nın üçüncü çeyreğinde ilk kez 11 milyonun üzerine çıktı. 'Eve kadar fiber' abone sayısı 3,3 milyondan 10 milyonun üzerine yükselirken, 'binaya kadar fiber' aboneler 1,3 milyondan 1,1 milyona geriledi.",
        "sources": [
         {
-         "title": "NTV",
-         "url": "https://www.ntv.com.tr/turkiye/galeri-akincidan-morfoz-xr-ile-tam-isabet-1758374"
-        },
-        {
-         "title": "Sözcü",
-         "url": "https://www.aa.com.tr/tr/bilim-teknoloji/akincidan-morfoz-xr-ile-tam-isabet/4179300"
-        },
+         "title": "AA",
+         "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyede-5-yilda-yaklasik-6-6-milyon-yeni-abone-fiberle-tanisti/4179370"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n20",
+       "text": "TÜBİSAD: Veri merkezi ve bulut bilişim pazarının 2027'de büyümesi bekleniyor",
+       "time": "11:23",
+       "summary": "TÜBİSAD Yönetim Kurulu Başkanı Mehmet Ali Tombalak, AA'ya yaptığı değerlendirmede yatırımların somutlaşmasını, uluslararası yatırım girişimlerinin artmasını ve pazarın büyümesini beklediklerini söyledi. CONTEXT Türkiye distribütör paneli verilerine göre ocak-kasım döneminde dolar bazında yüzde 13,5 büyüme gerçekleşti.",
+       "sources": [
         {
          "title": "AA",
-         "url": "https://www.aa.com.tr/tr/bilim-teknoloji/akincidan-morfoz-xr-ile-tam-isabet/4179300"
+         "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-veri-merkezi-ve-bulut-bilisim-pazarinda-2027de-buyumesi-bekleniyor/4179374"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n21",
+       "text": "TUSAŞ, KAAN P1 prototipinin test uçuşundan yeni görüntüler paylaştı",
+       "time": "13:57",
+       "summary": "'Ufkun ötesine' notuyla yayımlanan videoda prototipin test uçuşundan anlar yer alıyor. Seri üretime esas ilk prototip olan KAAN P1, 2026'nın son günlerinde ilk uçuşunun ardından ikinci test uçuşunu yaptı; prototip bir hafta içinde iki test uçuşu gerçekleştirdi.",
+       "sources": [
+        {
+         "title": "Sözcü",
+         "url": "https://www.sozcu.com.tr/tusas-kaan-a-ait-yeni-goruntuler-paylasti-p395661"
         }
        ],
        "unverified": false
@@ -316,14 +381,18 @@
      "title": "Kültür ve sanat",
      "items": [
       {
-       "id": "n19",
-       "text": "Bakan Ersoy, kütüphanecilik ve yayıncılıkta 2026'nın verilerini açıkladı",
-       "time": "10:23",
-       "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, '2026BöyleGeçti' başlığıyla yaptığı paylaşımda Türkiye genelindeki 1.302 halk kütüphanesinde kitap sayısının 27,6 milyona, üye sayısının 7,5 milyona ulaştığını bildirdi. Ersoy, kütüphane yatırımlarına ve dijital dönüşüme de değindi.",
+       "id": "n22",
+       "text": "Bakan Ersoy: Güzel Sanatlar 2026'da 948 sezon etkinliğiyle 296 bin izleyiciye ulaştı",
+       "time": "12:37",
+       "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un paylaştığı verilere göre Güzel Sanatlar Genel Müdürlüğü 2026'da 948 sezon etkinliğinde 296 bin 438 izleyiciye ulaştı, kurumlar arası iş birlikleriyle 926 etkinlik daha yaptı. Yurt dışında 45 ülkede 834 sanatçı görev aldı; özel tiyatrolara 116 milyon liradan fazla destek verildi.",
        "sources": [
         {
          "title": "Hürriyet",
-         "url": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-kutuphanecilik-ve-yayincilikta-2026-yilinin-karnesini-acikladi-43434962"
+         "url": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-guzel-sanatlar-alaninda-2026-yilinin-karnesini-acikladi-1-yilda-bin-874-etkinlik-43435114"
+        },
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/kultur-sanat/bakan-ersoy-guzel-sanatlarda-2026-nin-karnesini-acikladi-3939601"
         }
        ],
        "unverified": false
@@ -335,66 +404,53 @@
      "title": "Yabancı basından",
      "items": [
       {
-       "id": "n20",
-       "text": "Al Jazeera: Demokratlar İran saldırılarına karşı Kongre'de girişim başlatacak",
-       "time": "09:01",
-       "summary": "Al Jazeera'ya göre Temsilciler Meclisi üyeleri Ro Khanna ve Gonzales-Torres azil maddeleri sunmaya hazırlanıyor. Kongre'nin ayrıca savaş finansmanını engellemeyi değerlendirdiği belirtildi. Girişim, ABD ve İsrail'in İran'a yeniden saldırı başlatmasının ardından geldi.",
-       "sources": [
-        {
-         "title": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
-        }
-       ],
-       "unverified": false
-      },
-      {
-       "id": "n21",
-       "text": "Euronews: Kolombiya Cumhurbaşkanı, hava saldırısında en az 31 kişinin öldüğünü duyurdu",
-       "time": "10:02",
-       "summary": "Euronews'e göre Cumhurbaşkanı Abelardo De La Espriella, La Guajira bölgesinde uyuşturucu kaçakçılığı yapan silahlı gruba yönelik saldırıya onay verdiğini X hesabından duyurdu. Operasyonda iki kişi yakalandı ve silahlara el konuldu. Bilgiler Kolombiya Cumhurbaşkanlığı açıklamasına dayanır.",
-       "sources": [
-        {
-         "title": "Euronews",
-         "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group"
-        }
-       ],
-       "unverified": false
-      },
-      {
-       "id": "n22",
-       "text": "Al Jazeera: Bağdat'taki Yeşil Bölge'de Haşdi Şabi karargâhına saldırı sonrası patlamalar duyuldu",
-       "time": "05:47",
-       "summary": "Al Jazeera'nın görüntülerinde Bağdat üzerinde duman yükseliyor, Irak başkentinin Yeşil Bölge'sinde patlama sesleri ve sirenler duyuluyor. Patlamalar, ağırlıklı olarak Şii silahlı gruplardan oluşan Halk Seferberlik Güçleri'nin karargâhına yönelik saldırıların ardından yaşandı.",
-       "sources": [
-        {
-         "title": "Al Jazeera",
-         "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
-        }
-       ],
-       "unverified": false
-      },
-      {
        "id": "n23",
-       "text": "Al Jazeera: California'da kış fırtınası Los Angeles'ta sele ve çamur kaymasına yol açtı",
-       "time": "04:07",
-       "summary": "Al Jazeera'ya göre güçlü bir kış fırtınası California'da sokakları su altında bıraktı, güney California'da çamur kaymalarına neden oldu. Sierra Nevada dağlarına ise yoğun kar yağdı. Fırtına, yılbaşı gününde etkili oldu.",
+       "text": "BBC: ABD ve İsrail, İran'a yönelik saldırılarla savaşı yeniden alevlendirdi",
+       "time": "06:30",
+       "summary": "BBC'ye göre Trump 'füze, hava ve insansız hava aracı saldırısı'nı doğruladı; İsrail ordusu hedefler arasında askerî komutanlar, füze fırlatma noktaları ve hava savunma sistemleri olduğunu bildirdi. ABD, 'tüm bombaların anası' olarak bilinen bombayı kullandığını açıkladı. Tahran bölgedeki ülkelere saldırarak karşılık verdi; savaş yaklaşık bir yıl önce başlamıştı.",
        "sources": [
         {
-         "title": "Al Jazeera",
-         "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
+         "title": "BBC",
+         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
         }
        ],
        "unverified": false
       },
       {
        "id": "n24",
-       "text": "Al Jazeera: Birleşik Krallık'a küçük teknelerle geçişler 2026'da altı yılın en düşük düzeyine indi",
-       "time": "01:52",
-       "summary": "Al Jazeera'ya göre 2026'da küçük teknelerle yaklaşık 25.600 kişi Manş Denizi'ni geçti; bu sayı 2025'e göre yüzde 38 daha az. Kaçakçıların daha büyük tekneler ve yeni güzergâhlar kullandığı belirtildi.",
+       "text": "Al Jazeera: İran, yeni ABD-İsrail saldırıları sonrası askerî karşılık vereceğini açıkladı",
+       "time": "12:03",
+       "summary": "Al Jazeera'ya göre cumartesi sabahının erken saatlerindeki saldırıların hedefleri arasında Dini Lider Mücteba Hamaney, Devrim Muhafızları komutanları ve seçilmiş hükümetin üst düzey isimleri vardı. Saldırılar askerî ve nükleer tesisler ile ulaşım ve sanayi altyapısına da isabet etti; İran'da internet kesildi. Yetkililer yönetimin teslim olmayacağını söyledi.",
        "sources": [
         {
          "title": "Al Jazeera",
-         "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+         "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n25",
+       "text": "BBC: Miliband, 2027'nin 'tehlikeli bir yıl' olacağı uyarısında bulundu",
+       "time": "09:01",
+       "summary": "Eski Dışişleri Bakanı David Miliband, İran saldırılarından önce kaydedilen BBC Radio 4 Today röportajında kimsenin gerçekten yönetimde olmadığını söyledi. Miliband ABD'nin Küba'ya saldırısını ve Rusya'nın Ukrayna işgalini güçlüler üzerinde 'korkuluk' kalmamasının örnekleri olarak gösterdi; geçici genel sekreterle yönetilen BM'yi 'lidersiz' olarak niteledi.",
+       "sources": [
+        {
+         "title": "BBC",
+         "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n26",
+       "text": "Euronews: Küba, ABD'nin vurduğu tesisteki insansız araçların savunma amaçlı olduğunu söyledi",
+       "time": "12:50",
+       "summary": "Granma Askerî Sanayi Kompleksi başkanı Yüzbaşı Lázaro Raúl Hernández Gómez, cuma günü basın mensuplarına tesisi gezdirdi; küçük insansız araçlar geliştirildiğini kabul etti ve cihazların 'küçük elektrik motorlu' olup saldırgan kullanıma uygun olmadığını söyledi. ABD güçleri bu hafta Havana'daki bir tersaneye 'hassas saldırı' düzenlemişti.",
+       "sources": [
+        {
+         "title": "Euronews",
+         "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive"
         }
        ],
        "unverified": false
@@ -455,31 +511,80 @@
      "title": "Son dakika",
      "items": [
       {
-       "id": "n25",
-       "text": "İran Cumhurbaşkanı Pezeşkiyan: İran'ın ABD ve İsrail'e yanıtı ezici olacak",
-       "time": "10:32",
-       "summary": "Pezeşkiyan ulusa sesleniş konuşmasında saldırıyı 'dayatılan 12 günlük savaş' ve '40 günlük Ramazan savaşı'nın devamı olarak niteledi. İran lideri, saldırıların Tahran'ı teslim olmaya zorlamayı amaçladığını söyledi. Ulusal birlik çağrısı yapan Pezeşkiyan, ordu ülkeyi savunurken hükümetin halka kesintisiz hizmet vermeyi sürdüreceğini bildirdi.",
+       "id": "n27",
+       "text": "Lufthansa Grubu, Orta Doğu'da 6 noktaya uçuşlarını 72 saat askıya aldı",
+       "time": "13:59",
+       "summary": "Lufthansa Grubu, Tel Aviv, Beyrut, Dubai, Amman, Erbil ve Bağdat'a karşılıklı seferleri ilk etapta 4 Ocak Pazartesi dahil 72 saatliğine durdurdu. Karar Austrian Airlines, Brussels Airlines, Eurowings, SWISS, Air Dolomiti ve Discover Airlines'ı da kapsıyor. Uçuşu iptal edilen yolcular bir kez ücretsiz yeniden rezervasyon yaptırabilecek ya da bilet ücretini iade alabilecek.",
        "sources": [
         {
-         "title": "NTV",
-         "url": "https://www.ntv.com.tr/dunya/pezeskiyandan-abd-ve-israile-yanit-iranin-cevabi-ezici-olacak-1758360"
-        },
-        {
          "title": "AA",
-         "url": "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-ulkesini-teslim-olmaya-zorlama-girisimlerinin-basarisiz-olacagini-soyledi-/4179183"
+         "url": "https://www.aa.com.tr/tr/dunya/lufthansa-orta-doguda-6-noktaya-ucuslarini-askiya-aldi/4179774"
         }
        ],
        "unverified": false
       },
       {
-       "id": "n26",
-       "text": "ABD, Orta Doğu'daki 7 ülke için seyahat uyarısını en üst seviyeye çıkardı",
-       "time": "10:26",
-       "summary": "ABD Dışişleri Bakanlığı açıklamasına göre Bahreyn, Ürdün, Kuveyt, Umman, Katar, Suudi Arabistan ve BAE için seyahat uyarısı en üst seviyeye yükseltildi. Bu ülkelerdeki ABD'li diplomatlara bulundukları güvenli yerlerde kalmaları talimatı verildi.",
+       "id": "n28",
+       "text": "Irak'ın Kerbela kentine füze saldırısı: Ölü ve yaralılar var",
+       "time": "13:37",
+       "summary": "Irak resmî ajansı INA'ya göre Irak Silahlı Kuvvetler Başkomutanlığı Ofisi, Kerbela'ya bağlı El-Bubiyat bölgesini hedef alan ikinci saldırıda ölü ve yaralılar olduğunu duyurdu. Irak hükümetine bağlı Güvenlik Medya Ağı, El-Fırat televizyonunda görevli bir kameramanın hayatını kaybettiğini, ekip üyelerinin yaralandığını bildirdi. Bilgiler Irak Silahlı Kuvvetler Başkomutanlığı Ofisi açıklamasına dayanır.",
+       "sources": [
+        {
+         "title": "NTV",
+         "url": "https://www.ntv.com.tr/dunya/kerbelaya-fuze-saldirisi-cok-sayida-olu-ve-yarali-var-1758406"
+        },
+        {
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/dunya/irakin-kerbela-kentine-fuze-saldirisi-cok-sayida-olu-ve-yarali-var-iste-kerbelaya-saldirida-yasananlar-43435131"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n29",
+       "text": "Trump, İran'da 27 bölgede 159 noktanın işaretlendiği saldırı haritasını paylaştı",
+       "time": "13:24",
+       "summary": "Trump sosyal medya hesabından, Gulf Situation Live tarafından hazırlanan haritayı paylaştı; haritada İran'daki 27 eyalette 159 nokta işaretli. Başkent Tahran yanında İsfahan, Huzistan, Fars, Kirmanşah, Doğu Azerbaycan ve Batı Azerbaycan eyaletlerindeki noktalar da gösterildi.",
+       "sources": [
+        {
+         "title": "Hürriyet",
+         "url": "https://www.hurriyet.com.tr/dunya/trump-saldirinin-haritasini-paylasti-27-bolgede-159-yer-vurduk-43435170"
+        }
+       ],
+       "unverified": false
+      }
+     ]
+    },
+    {
+     "id": "gundem",
+     "title": "Gündem",
+     "items": [
+      {
+       "id": "n30",
+       "text": "Hindistan'da Keşmir'deki çığ felaketlerinde ölü sayısı 72'ye yükseldi",
+       "time": "13:21",
+       "summary": "Yerel basına göre polis, Gurez bölgesindeki GG Sheikh köyünde 49, bölgedeki diğer yerleşim yerlerinde 23 kişinin cansız bedenine ulaştı. Arama kurtarma çalışmaları sürerken kurtarılanlar güvenli bölgelere tahliye edildi. Bilgiler yerel polisin açıklamasına dayanır.",
        "sources": [
         {
          "title": "AA",
-         "url": "https://www.aa.com.tr/tr/dunya/abd-orta-dogudaki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi/4179283"
+         "url": "https://www.aa.com.tr/tr/dunya/hindistanda-cig-felaketlerinde-hayatini-kaybedenlerin-sayisi-72ye-yukseldi/4179686"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n31",
+       "text": "Kolombiya Cumhurbaşkanı: Uyuşturucu çetesine hava saldırısında en az 31 kişi öldü",
+       "time": "12:48",
+       "summary": "Cumhurbaşkanı Abelardo de la Espriella, cuma günkü hava kuvvetleri ve ordu operasyonunun La Guajira'daki 'Conquistadores de la Sierra Nevada' grubunu hedef aldığını bildirdi. İki kişi yakalandı, 24 silaha el konuldu; bedenlerin kimliği belirleniyor. Saldırı 2027'nin ilki ve son beş ayda ordunun 16. saldırısı. Bilgiler Kolombiya Cumhurbaşkanı açıklamasına dayanır.",
+       "sources": [
+        {
+         "title": "Al Jazeera",
+         "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
+        },
+        {
+         "title": "Euronews",
+         "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group"
         }
        ],
        "unverified": false
@@ -491,14 +596,33 @@
      "title": "Politika",
      "items": [
       {
-       "id": "n27",
-       "text": "Lübnan Cumhurbaşkanı Avn: Ülkemizin bölgedeki çatışmalara sürüklenmesine izin verilmemeli",
-       "time": "10:38",
-       "summary": "Lübnan Cumhurbaşkanlığının yazılı açıklamasına göre Joseph Avn, ABD ve İsrail'in İran'a yönelik saldırılarının ardından ülkenin çatışmanın içine çekilmemesi çağrısı yaptı. Avn, bölgedeki gerilimin herkesi en üst düzeyde milli sorumlulukla hareket etmeye zorladığını belirtti ve Lübnan toplumunun tüm kesimlerine seslendi.",
+       "id": "n32",
+       "text": "Irak Cumhurbaşkanı Amidi: Saldırılar ulusal egemenliğin açık ihlali",
+       "time": "13:35",
+       "summary": "Irak Cumhurbaşkanlığının yazılı açıklamasına göre Nizar Amidi, ülkenin çeşitli bölgelerini hedef alan saldırıları şiddetle kınadı ve bunların BM Şartı ile uluslararası hukuka aykırı olduğunu söyledi. Amidi, askeri gerilimin sürmesinin ve çatışmaların yayılmasının bölgesel ve uluslararası barış ve güvenlik açısından ciddi sonuçlar doğurabileceği uyarısında bulundu.",
        "sources": [
         {
          "title": "AA",
-         "url": "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avndan-ulkesinin-bolgedeki-catismalara-suruklenmemesi-cagrisi/4179311"
+         "url": "https://www.aa.com.tr/tr/dunya/irak-cumhurbaskani-amidi-ulkesine-yonelik-saldirilarin-ulusal-egemenligin-acik-ihlali-oldugunu-belirtti/4179725"
+        }
+       ],
+       "unverified": false
+      }
+     ]
+    },
+    {
+     "id": "ekonomi",
+     "title": "Ekonomi",
+     "items": [
+      {
+       "id": "n37",
+       "text": "Hafta sonu işlemlerinde petrol yükseldi, Bitcoin 47 bin doların altına indi",
+       "time": "13:15",
+       "summary": "Tatil ve hafta sonu nedeniyle borsalar kapalıyken alternatif piyasalarda petrol türevleri yüzde 7 ile 9'un üzerinde prim yaptı, Bitcoin 47 bin doların altına indi. ABD ve İsrail'in İran'a saldırılarının ardından asıl piyasa tablosunun pazartesi günü netleşmesi bekleniyor.",
+       "sources": [
+        {
+         "title": "Cumhuriyet",
+         "url": "https://www.cumhuriyet.com.tr/ekonomi/iran-saldirisinin-ilk-piyasa-faturasi-hafta-sonu-islemlerinde-petrol-yukseldi-bitcoin-47-bin-dolarin-altina-indi-2570054"
         }
        ],
        "unverified": false
@@ -510,27 +634,80 @@
      "title": "Spor",
      "items": [
       {
-       "id": "n28",
-       "text": "NBA'de Spurs üst üste 8. galibiyetini aldı, Wembanyama 24 sayı attı",
-       "time": "10:13",
-       "summary": "San Antonio Spurs, yeni yılı Washington Wizards'ı 120-101 yenerek açtı. Victor Wembanyama 24 sayıyla galibiyette öne çıktı. Al Jazeera'ya göre LeBron James de 76ers'ın Bucks'ı yendiği maçta kendi lig rekorunu geliştirdi.",
+       "id": "n33",
+       "text": "United Cup'ta Raducanu, Parry'yi yenerek Büyük Britanya'ya 1-0 üstünlük getirdi",
+       "time": "09:59",
+       "summary": "Raducanu, Sydney'de Fransa'dan Diane Parry'yi 7-5 6-4 yendi ve yaklaşık yedi ay sonra ilk resmî maçına çıktı. Büyük Britanya, Arthur Fery'nin Geoffrey Blancaneaux'yu 6-0 6-0 ve Olivia Nicholls-Neal Skupski ikilisinin çiftlerde 6-1 6-4 kazanmasıyla Fransa'yı 3-0 yendi.",
        "sources": [
         {
-         "title": "Al Jazeera",
-         "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss"
+         "title": "BBC",
+         "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+         "title": "The Guardian",
+         "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury"
         }
        ],
        "unverified": false
       },
       {
-       "id": "n29",
-       "text": "Barcelona'da Lamine Yamal, bir ay sonra Espanyol derbisinde oynayabilir",
-       "time": "08:37",
-       "summary": "Teknik direktör Hansi Flick, 19 yaşındaki Yamal'ın sakatlığını atlattığını ve hafta sonundaki Espanyol derbisinde forma giyebileceğini söyledi. Yamal, geçen ay sağ uyluğundan sakatlanmıştı ve bu sezon 19 maçta 15 gol, 16 asist kaydetti.",
+       "id": "n34",
+       "text": "NBA'de 76ers, Bucks'ı yendi; LeBron James triple-double yaptı",
+       "time": "10:13",
+       "summary": "Philadelphia 76ers deplasmanda Milwaukee Bucks'ı 113-101 yendi; 42 yaşına giren LeBron James 17 sayı, 11 ribaunt ve 11 asistle triple-double yaptı. Jaylen Brown 30, Tyrese Maxey 28, Joel Embiid 26 sayı attı. Boston Celtics ise Utah Jazz'ı 121-107 yenerek üst üste 14. galibiyetini aldı.",
        "sources": [
         {
          "title": "Al Jazeera",
-         "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss"
+         "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss"
+        },
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/spor/nba-de-rockets-alperen-sengun-un-21-sayi-attigi-macta-mavericks-e-yenildi-3939570"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n35",
+       "text": "Sabalenka, Brisbane'de duygularını kontrol için Federer'in eski antrenörüyle çalışıyor",
+       "time": "11:03",
+       "summary": "28 yaşındaki Belaruslu tenisçi Brisbane International'da şampiyonluğunu savunacak ve ilk turda bay geçti. Sabalenka, 2026'da Avustralya ve ABD Açık finallerinde Rybakina'ya üç sette yenildi; Grand Slam kazanamadığı sezonun ardından dünya bir numaralığını kaybetti ve Rybakina ile Mirra Andreeva'nın gerisinde.",
+       "sources": [
+        {
+         "title": "Al Jazeera",
+         "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss"
+        }
+       ],
+       "unverified": false
+      },
+      {
+       "id": "n36",
+       "text": "Travis Head, Avustralya'nın tam zamanlı Test kaptanı olmak istemediğini belirtti",
+       "time": "07:21",
+       "summary": "Head, Pat Cummins'in halefi konusunun bu yaz yeniden gündeme gelmesi üzerine fazladan iş yükü nedeniyle görevi istemediği yönünde en güçlü işareti verdi. Steve Smith, Cummins 2021'de görevi devraldığından beri 11 kez kaptanlık yaptı. Mitchell Starc ise cumartesi antrenmanında yaklaşık sekiz over atarak Sydney Testi için yolunda.",
+       "sources": [
+        {
+         "title": "The Guardian",
+         "url": "https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call"
+        }
+       ],
+       "unverified": false
+      }
+     ]
+    },
+    {
+     "id": "bilim-teknoloji",
+     "title": "Bilim ve teknoloji",
+     "items": [
+      {
+       "id": "n38",
+       "text": "ABD'de gelişmiş çip ihracatını kısıtlayan yasa Trump imzalamadan yürürlüğe girdi",
+       "time": "13:51",
+       "summary": "2026 İhracat Kontrolleri Modernizasyon yasası 1 Ocak'ta yürürlüğe girdi. Tasarı Senatoda 20 Aralık'ta, Temsilciler Meclisinde 21 Aralık'ta oy birliğiyle kabul edilmişti. Trump 27 Aralık'ta yasanın Çin ile ilişkilere zarar vereceğini savunarak imzalamayacağını ancak yasalaşmasına izin vereceğini bildirmişti.",
+       "sources": [
+        {
+         "title": "Habertürk",
+         "url": "https://www.haberturk.com/ekonomi/abd-de-gelismis-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-tasari-yasalasti-3939614"
         }
        ],
        "unverified": false
